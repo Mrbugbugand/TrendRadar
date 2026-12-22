@@ -1,4 +1,4 @@
-name: Daily Micro-Toutiao Topics
+name: Hourly Micro-Toutiao Topics
 
 on:
   schedule:
