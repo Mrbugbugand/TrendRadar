@@ -2,8 +2,8 @@ name: Daily Micro-Toutiao Topics
 
 on:
   schedule:
-    # 每天北京时间 08:00 生成当天微头条安全选题清单
-    - cron: "0 0 * * *"
+    # 每小时运行一次（第 20 分钟，避开整点的主爬虫提交）
+    - cron: "20 * * * *"
   workflow_dispatch:
 
 permissions:
