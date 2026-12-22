@@ -1,0 +1,49 @@
+name: Daily Micro-Toutiao Topics
+
+on:
+  schedule:
+    # 每天北京时间 08:00 生成当天微头条安全选题清单
+    - cron: "0 0 * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: micro-toutiao
+  cancel-in-progress: false
+
+jobs:
+  filter:
+    runs-on: ubuntu-22.04
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+        with:
+          ref: main
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+
+      - name: Generate daily report
+        run: |
+          set -euo pipefail
+          DATE=$(TZ=Asia/Shanghai date +%F)
+          python scripts/micro_toutiao_filter.py --output "micro_toutiao/${DATE}.md"
+          cp "micro_toutiao/${DATE}.md" micro_toutiao/latest.md
+
+      - name: Commit and push
+        run: |
+          set -euo pipefail
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add micro_toutiao
+          if git diff --cached --quiet; then
+            echo "No changes to commit"
+            exit 0
+          fi
+          git commit -m "Update micro-toutiao topics ($(TZ=Asia/Shanghai date +%F))"
+          git pull --rebase origin main
+          git push origin HEAD:main
