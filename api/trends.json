@@ -1,11 +1,11 @@
 {
-  "generated_at": "2026-12-24T02:56:56.761817+08:00",
-  "total_titles_processed": 309,
+  "generated_at": "2026-12-24T07:43:33.041658+08:00",
+  "total_titles_processed": 429,
   "failed_sources": [],
   "trends": [
     {
       "keyword_group": "特朗普",
-      "match_count": 4,
+      "match_count": 20,
       "titles": [
         {
           "title": "特朗普：以色列非常成功，今后不再需要美国提供资金",
@@ -15,8 +15,8 @@
             3
           ],
           "is_new": false,
-          "appearance_count": 1,
-          "time_info": "02时56分"
+          "appearance_count": 2,
+          "time_info": "[02时56分 ~ 07时43分]"
         },
         {
           "title": "科技股暴跌之际，特朗普对芯片管制法案表达“保留意见”，市场猜测“他会用否决权吗？”",
@@ -26,8 +26,41 @@
             4
           ],
           "is_new": false,
+          "appearance_count": 2,
+          "time_info": "[02时56分 ~ 07时43分]"
+        },
+        {
+          "title": "美国总统特朗普在社交平台Truth Social上发帖称：美联储才是我们最大的问题。 美联储加息很“荒谬”。",
+          "url": "https://wallstreetcn.com/livenews/3220050",
+          "source": "华尔街见闻-快讯",
+          "ranks": [
+            1
+          ],
+          "is_new": true,
           "appearance_count": 1,
-          "time_info": "02时56分"
+          "time_info": "07时43分"
+        },
+        {
+          "title": "据华盛顿邮报：美国证券交易委员会（SEC）施压Anthropic遵守美国总统特朗普将人工智能更名为SI（超级智能）的命令。",
+          "url": "https://flash.jin10.com/detail/20261224071802102800",
+          "source": "金十数据",
+          "ranks": [
+            4
+          ],
+          "is_new": true,
+          "appearance_count": 1,
+          "time_info": "07时43分"
+        },
+        {
+          "title": "美国证券交易委员会（SEC）施压Anthropic PBC，要求该公司（按总统特朗普要求）采用“超级智能”（SI，即人工智能AI）这个说法。（华盛顿邮报）",
+          "url": "https://wallstreetcn.com/livenews/3220044",
+          "source": "华尔街见闻-快讯",
+          "ranks": [
+            5
+          ],
+          "is_new": true,
+          "appearance_count": 1,
+          "time_info": "07时43分"
         },
         {
           "title": "据以色列第12频道：美国总统特朗普称，埃森科特在伊朗问题上的立场与内塔尼亚胡一致，两人都坚决反对伊朗拥有核武器。以色列国家安全顾问尼赞·阿隆预计将在未来几周前往华盛顿，与美方对应官员会谈，双方计划制定联合行动方案。",
@@ -41,6 +74,28 @@
           "time_info": "02时56分"
         },
         {
+          "title": "英伟达在投资者寻求特朗普交易信息的官司中胜诉。（彭博法律）",
+          "url": "https://wallstreetcn.com/livenews/3220036",
+          "source": "华尔街见闻-快讯",
+          "ranks": [
+            13
+          ],
+          "is_new": true,
+          "appearance_count": 1,
+          "time_info": "07时43分"
+        },
+        {
+          "title": "特朗普与众议院民主党领袖通话，释放两党合作信号",
+          "url": "https://flash.jin10.com/detail/20261224064540450800",
+          "source": "金十数据",
+          "ranks": [
+            16
+          ],
+          "is_new": true,
+          "appearance_count": 1,
+          "time_info": "07时43分"
+        },
+        {
           "title": "民主党即将掌控国会前夕，阿联酋相关投资方退出特朗普关联加密企业",
           "url": "https://wallstreetcn.com/livenews/3219940",
           "source": "华尔街见闻-快讯",
@@ -50,13 +105,239 @@
           "is_new": false,
           "appearance_count": 1,
           "time_info": "02时56分"
+        },
+        {
+          "title": "美总统特朗普签署农业法案",
+          "url": "https://wallstreetcn.com/livenews/3220028",
+          "source": "华尔街见闻-快讯",
+          "ranks": [
+            21
+          ],
+          "is_new": true,
+          "appearance_count": 1,
+          "time_info": "07时43分"
+        },
+        {
+          "title": "据CNN报道，特朗普与杰弗里斯将于1月初讨论民主党的优先事项。",
+          "url": "https://flash.jin10.com/detail/20261224063034031800",
+          "source": "金十数据",
+          "ranks": [
+            22
+          ],
+          "is_new": true,
+          "appearance_count": 1,
+          "time_info": "07时43分"
+        },
+        {
+          "title": "特朗普签署农业政策法案，批准全年销售高乙醇汽油",
+          "url": "https://flash.jin10.com/detail/20261224061959791800",
+          "source": "金十数据",
+          "ranks": [
+            24
+          ],
+          "is_new": true,
+          "appearance_count": 1,
+          "time_info": "07时43分"
+        },
+        {
+          "title": "美国总统特朗普：从霍尔木兹海峡运出的石油比战前更多。",
+          "url": "https://wallstreetcn.com/livenews/3220023",
+          "source": "华尔街见闻-快讯",
+          "ranks": [
+            24
+          ],
+          "is_new": true,
+          "appearance_count": 1,
+          "time_info": "07时43分"
+        },
+        {
+          "title": "美国总统特朗普：将降低肥料成本，在美国生产肥料。 我们正在扩大对农民的信贷，将农业贷款上限提高至100%，并在美国农业部内永久设立海鲜办公室，这是非常新的举措。 等我完成这一切时，我们的国家将变得强大、自立，且完全不可阻挡。当然，我们现在就已经很强大了。",
+          "url": "https://wallstreetcn.com/livenews/3220020",
+          "source": "华尔街见闻-快讯",
+          "ranks": [
+            25
+          ],
+          "is_new": true,
+          "appearance_count": 1,
+          "time_info": "07时43分"
+        },
+        {
+          "title": "美国总统特朗普：除了农场法案，我还签署了一项行政命令，指示开展一场“全面的联邦运动”，打击食品券欺诈。",
+          "url": "https://flash.jin10.com/detail/20261224060710361800",
+          "source": "金十数据",
+          "ranks": [
+            27
+          ],
+          "is_new": true,
+          "appearance_count": 1,
+          "time_info": "07时43分"
+        },
+        {
+          "title": "美国总统特朗普称赞众议院民主党领袖杰弗里斯。",
+          "url": "https://wallstreetcn.com/livenews/3220017",
+          "source": "华尔街见闻-快讯",
+          "ranks": [
+            27
+          ],
+          "is_new": true,
+          "appearance_count": 1,
+          "time_info": "07时43分"
+        },
+        {
+          "title": "美国总统特朗普：在我的政府下，我们将保护农民，而不是骗子。",
+          "url": "https://flash.jin10.com/detail/20261224060707852800",
+          "source": "金十数据",
+          "ranks": [
+            28
+          ],
+          "is_new": true,
+          "appearance_count": 1,
+          "time_info": "07时43分"
+        },
+        {
+          "title": "美国总统特朗普：自商务部长卢特尼克到国会山作证以来，股市出现上涨。",
+          "url": "https://wallstreetcn.com/livenews/3220016",
+          "source": "华尔街见闻-快讯",
+          "ranks": [
+            28
+          ],
+          "is_new": true,
+          "appearance_count": 1,
+          "time_info": "07时43分"
+        },
+        {
+          "title": "美国总统特朗普：我们不再想当傻瓜了。这么多年来，我们都一直都是傻瓜。",
+          "url": "https://flash.jin10.com/detail/20261224060707033800",
+          "source": "金十数据",
+          "ranks": [
+            29
+          ],
+          "is_new": true,
+          "appearance_count": 1,
+          "time_info": "07时43分"
+        },
+        {
+          "title": "美国总统特朗普：我们的军事实力将为美国人民带来经济成果。",
+          "url": "https://flash.jin10.com/detail/20261224060706113800",
+          "source": "金十数据",
+          "ranks": [
+            30
+          ],
+          "is_new": true,
+          "appearance_count": 1,
+          "time_info": "07时43分"
+        }
+      ]
+    },
+    {
+      "keyword_group": "美股",
+      "match_count": 7,
+      "titles": [
+        {
+          "title": "芯片股拖累美股下挫，纳指跌超1%终结四连涨，原油涨超3%，黄金三连跌",
+          "url": "https://wallstreetcn.com/articles/3788662",
+          "source": "华尔街见闻",
+          "ranks": [
+            2
+          ],
+          "is_new": false,
+          "appearance_count": 2,
+          "time_info": "[02时56分 ~ 07时43分]"
+        },
+        {
+          "title": "特朗普质疑芯片管制法案，芯片股带动美股指反弹，美矿产股冲高回落，原油下挫",
+          "url": "https://wallstreetcn.com/articles/3788746",
+          "source": "华尔街见闻",
+          "ranks": [
+            1
+          ],
+          "is_new": true,
+          "appearance_count": 1,
+          "time_info": "07时43分"
+        },
+        {
+          "title": "【早报】深夜，美股芯片股集体反弹；俄罗斯：24日至26日全线临时停火；原油大幅下挫、黄金反弹收涨",
+          "url": "https://www.cls.cn/detail/2571075",
+          "source": "财联社热门",
+          "ranks": [
+            4
+          ],
+          "is_new": true,
+          "appearance_count": 1,
+          "time_info": "07时43分"
+        },
+        {
+          "title": "美股期指又遇通胀压力 “圣诞老人行情”面临不确定性 | 今夜看点",
+          "url": "https://www.cls.cn/detail/2570877",
+          "source": "财联社热门",
+          "ranks": [
+            8
+          ],
+          "is_new": false,
+          "appearance_count": 2,
+          "time_info": "[02时56分 ~ 07时43分]"
+        },
+        {
+          "title": "美股收盘：英伟达领衔芯片股反弹 道指重返5万点上方 Anthropic涨约11%",
+          "url": "https://www.cls.cn/detail/2571059",
+          "source": "财联社热门",
+          "ranks": [
+            6
+          ],
+          "is_new": true,
+          "appearance_count": 1,
+          "time_info": "07时43分"
+        },
+        {
+          "title": "美银：对冲基金是全年唯一的美股股票净买方，科技等板块在年内遭遇了最大的资金流出",
+          "url": "https://wallstreetcn.com/livenews/3219928",
+          "source": "华尔街见闻-快讯",
+          "ranks": [
+            27
+          ],
+          "is_new": false,
+          "appearance_count": 1,
+          "time_info": "02时56分"
+        },
+        {
+          "title": "大豆基金收涨1.5%，与纳指ETF领跑美股大类资产类ETF，布油基金跌3%",
+          "url": "https://wallstreetcn.com/livenews/3220015",
+          "source": "华尔街见闻-快讯",
+          "ranks": [
+            29
+          ],
+          "is_new": true,
+          "appearance_count": 1,
+          "time_info": "07时43分"
         }
       ]
     },
     {
       "keyword_group": "DeepSeek 梁文锋",
-      "match_count": 3,
+      "match_count": 4,
       "titles": [
+        {
+          "title": "为什么 DeepSeek Harness 热门插件 DSH Go 作者被 GitHub 封号？有解决办法吗？",
+          "url": "https://www.zhihu.com/question/2119188461471256601",
+          "source": "知乎",
+          "ranks": [
+            2
+          ],
+          "is_new": true,
+          "appearance_count": 1,
+          "time_info": "07时43分"
+        },
+        {
+          "title": "DeepSeek将向普通用户收费",
+          "url": "https://search.bilibili.com/all?keyword=DeepSeek%E5%B0%86%E5%90%91%E6%99%AE%E9%80%9A%E7%94%A8%E6%88%B7%E6%94%B6%E8%B4%B9",
+          "source": "bilibili 热搜",
+          "ranks": [
+            11
+          ],
+          "is_new": false,
+          "appearance_count": 2,
+          "time_info": "[02时56分 ~ 07时43分]"
+        },
         {
           "title": "DeepSeek开到1000万招人",
           "url": "https://s.weibo.com/weibo?q=%23DeepSeek%E5%BC%80%E5%88%B01000%E4%B8%87%E6%8B%9B%E4%BA%BA%23&t=31&band_rank=10&Refer=top",
@@ -69,22 +350,61 @@
           "time_info": "02时56分"
         },
         {
-          "title": "DeepSeek将向普通用户收费",
-          "url": "https://search.bilibili.com/all?keyword=DeepSeek%E5%B0%86%E5%90%91%E6%99%AE%E9%80%9A%E7%94%A8%E6%88%B7%E6%94%B6%E8%B4%B9",
-          "source": "bilibili 热搜",
+          "title": "Deepseek V4.1-Flash-1214 好用吗？",
+          "url": "https://www.zhihu.com/question/2116164721233622700",
+          "source": "知乎",
           "ranks": [
             11
           ],
           "is_new": false,
           "appearance_count": 1,
           "time_info": "02时56分"
+        }
+      ]
+    },
+    {
+      "keyword_group": "伊朗",
+      "match_count": 4,
+      "titles": [
+        {
+          "title": "中东局势升级！胡塞武装称对沙特发动三轮袭击，伊朗称四艘油轮爆炸，油价大涨4%",
+          "url": "https://wallstreetcn.com/articles/3788702",
+          "source": "华尔街见闻",
+          "ranks": [
+            10
+          ],
+          "is_new": false,
+          "appearance_count": 1,
+          "time_info": "02时56分"
         },
         {
-          "title": "Deepseek V4.1-Flash-1214 好用吗？",
-          "url": "https://www.zhihu.com/question/2116164721233622700",
+          "title": "伊朗现在是什么情况，它要和美国耗到什么时候，是想放弃自己所有的盟友吗？",
+          "url": "https://www.zhihu.com/question/2117770325261919954",
           "source": "知乎",
           "ranks": [
-            11
+            16
+          ],
+          "is_new": true,
+          "appearance_count": 1,
+          "time_info": "07时43分"
+        },
+        {
+          "title": "伊朗称两艘油轮在霍尔木兹海峡触雷起火",
+          "url": "https://wallstreetcn.com/livenews/3219935",
+          "source": "华尔街见闻-快讯",
+          "ranks": [
+            21
+          ],
+          "is_new": false,
+          "appearance_count": 1,
+          "time_info": "02时56分"
+        },
+        {
+          "title": "伊朗议会议长卡利巴夫在瞻仰伊朗前最高领袖哈梅内伊陵墓时失声痛哭。",
+          "url": "https://wallstreetcn.com/livenews/3219933",
+          "source": "华尔街见闻-快讯",
+          "ranks": [
+            23
           ],
           "is_new": false,
           "appearance_count": 1,
@@ -132,104 +452,26 @@
       ]
     },
     {
-      "keyword_group": "美股",
-      "match_count": 3,
-      "titles": [
-        {
-          "title": "芯片股拖累美股下挫，纳指跌超1%终结四连涨，原油涨超3%，黄金三连跌",
-          "url": "https://wallstreetcn.com/articles/3788662",
-          "source": "华尔街见闻",
-          "ranks": [
-            2
-          ],
-          "is_new": false,
-          "appearance_count": 1,
-          "time_info": "02时56分"
-        },
-        {
-          "title": "美股期指又遇通胀压力 “圣诞老人行情”面临不确定性 | 今夜看点",
-          "url": "https://www.cls.cn/detail/2570877",
-          "source": "财联社热门",
-          "ranks": [
-            8
-          ],
-          "is_new": false,
-          "appearance_count": 1,
-          "time_info": "02时56分"
-        },
-        {
-          "title": "美银：对冲基金是全年唯一的美股股票净买方，科技等板块在年内遭遇了最大的资金流出",
-          "url": "https://wallstreetcn.com/livenews/3219928",
-          "source": "华尔街见闻-快讯",
-          "ranks": [
-            27
-          ],
-          "is_new": false,
-          "appearance_count": 1,
-          "time_info": "02时56分"
-        }
-      ]
-    },
-    {
-      "keyword_group": "伊朗",
-      "match_count": 3,
-      "titles": [
-        {
-          "title": "中东局势升级！胡塞武装称对沙特发动三轮袭击，伊朗称四艘油轮爆炸，油价大涨4%",
-          "url": "https://wallstreetcn.com/articles/3788702",
-          "source": "华尔街见闻",
-          "ranks": [
-            10
-          ],
-          "is_new": false,
-          "appearance_count": 1,
-          "time_info": "02时56分"
-        },
-        {
-          "title": "伊朗称两艘油轮在霍尔木兹海峡触雷起火",
-          "url": "https://wallstreetcn.com/livenews/3219935",
-          "source": "华尔街见闻-快讯",
-          "ranks": [
-            21
-          ],
-          "is_new": false,
-          "appearance_count": 1,
-          "time_info": "02时56分"
-        },
-        {
-          "title": "伊朗议会议长卡利巴夫在瞻仰伊朗前最高领袖哈梅内伊陵墓时失声痛哭。",
-          "url": "https://wallstreetcn.com/livenews/3219933",
-          "source": "华尔街见闻-快讯",
-          "ranks": [
-            23
-          ],
-          "is_new": false,
-          "appearance_count": 1,
-          "time_info": "02时56分"
-        }
-      ]
-    },
-    {
       "keyword_group": "chatgpt openai",
       "match_count": 2,
       "titles": [
-        {
-          "title": "OpenAI展示旗下Voyager项目中的GPT-Ada模型的动画创作能力",
-          "url": "https://wallstreetcn.com/livenews/3219942",
-          "source": "华尔街见闻-快讯",
-          "ranks": [
-            15
-          ],
-          "is_new": false,
-          "appearance_count": 1,
-          "time_info": "02时56分"
-        },
         {
           "title": "OpenAI疑似摸到RSI门槛",
           "url": "https://tieba.baidu.com/hottopic/browse/hottopic?topic_id=28376890&amp;topic_name=OpenAI%E7%96%91%E4%BC%BC%E6%91%B8%E5%88%B0RSI%E9%97%A8%E6%A7%9B",
           "source": "贴吧",
           "ranks": [
             17
+          ],
+          "is_new": false,
+          "appearance_count": 2,
+          "time_info": "[02时56分 ~ 07时43分]"
+        },
+        {
+          "title": "OpenAI展示旗下Voyager项目中的GPT-Ada模型的动画创作能力",
+          "url": "https://wallstreetcn.com/livenews/3219942",
+          "source": "华尔街见闻-快讯",
+          "ranks": [
+            15
           ],
           "is_new": false,
           "appearance_count": 1,
@@ -246,11 +488,12 @@
           "url": "https://www.cls.cn/detail/2570505",
           "source": "财联社热门",
           "ranks": [
-            7
+            7,
+            9
           ],
           "is_new": false,
-          "appearance_count": 1,
-          "time_info": "02时56分"
+          "appearance_count": 2,
+          "time_info": "[02时56分 ~ 07时43分]"
         }
       ]
     },
