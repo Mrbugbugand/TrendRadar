@@ -1,11 +1,11 @@
 {
-  "generated_at": "2026-12-23T06:56:49.375558+08:00",
-  "total_titles_processed": 424,
+  "generated_at": "2026-12-23T11:17:00.291017+08:00",
+  "total_titles_processed": 645,
   "failed_sources": [],
   "trends": [
     {
       "keyword_group": "特朗普",
-      "match_count": 16,
+      "match_count": 31,
       "titles": [
         {
           "title": "特朗普的苦日子要开始了吗？",
@@ -19,6 +19,39 @@
           "time_info": "[01时29分 ~ 06时56分]"
         },
         {
+          "title": "特朗普：以色列非常成功，今后不再需要美国提供资金",
+          "url": "https://news.ifeng.com/c/8z5DA7aT99O",
+          "source": "凤凰网",
+          "ranks": [
+            1
+          ],
+          "is_new": false,
+          "appearance_count": 2,
+          "time_info": "[11时16分 ~ 11时17分]"
+        },
+        {
+          "title": "特朗普称打伊朗是一次完美攻击",
+          "url": "https://www.toutiao.com/trending/7722199618222604809/",
+          "source": "今日头条",
+          "ranks": [
+            2
+          ],
+          "is_new": false,
+          "appearance_count": 2,
+          "time_info": "[11时16分 ~ 11时17分]"
+        },
+        {
+          "title": "以色列总理将送给特朗普一件特殊礼物",
+          "url": "https://news.ifeng.com/c/8z56YlDTCVX",
+          "source": "凤凰网",
+          "ranks": [
+            2
+          ],
+          "is_new": false,
+          "appearance_count": 2,
+          "time_info": "[11时16分 ~ 11时17分]"
+        },
+        {
           "title": "极限施压古巴，特朗普能否复制委内瑞拉模式？",
           "url": "https://news.ifeng.com/c/8z3nYHYmdoc",
           "source": "凤凰网",
@@ -30,13 +63,35 @@
           "time_info": "[01时29分 ~ 01时30分]"
         },
         {
+          "title": "内塔尼亚胡上特朗普最爱节目批以新总理",
+          "url": "https://www.toutiao.com/trending/7722305533666922047/",
+          "source": "今日头条",
+          "ranks": [
+            5
+          ],
+          "is_new": false,
+          "appearance_count": 2,
+          "time_info": "[11时16分 ~ 11时17分]"
+        },
+        {
+          "title": "泽连斯基与特朗普通话后发声：感谢",
+          "url": "https://news.ifeng.com/c/8z5Akm6loiE",
+          "source": "凤凰网",
+          "ranks": [
+            5
+          ],
+          "is_new": false,
+          "appearance_count": 2,
+          "time_info": "[11时16分 ~ 11时17分]"
+        },
+        {
           "title": "特朗普：美国国会山移交的芯片限制法案可能损害芯片股",
           "url": "https://wallstreetcn.com/livenews/3219378",
           "source": "华尔街见闻-快讯",
           "ranks": [
             1
           ],
-          "is_new": true,
+          "is_new": false,
           "appearance_count": 1,
           "time_info": "06时56分"
         },
@@ -47,7 +102,7 @@
           "ranks": [
             3
           ],
-          "is_new": true,
+          "is_new": false,
           "appearance_count": 1,
           "time_info": "06时56分"
         },
@@ -58,9 +113,20 @@
           "ranks": [
             4
           ],
-          "is_new": true,
+          "is_new": false,
           "appearance_count": 1,
           "time_info": "06时56分"
+        },
+        {
+          "title": "特朗普任命新的白宫通讯主任",
+          "url": "https://wallstreetcn.com/livenews/3219458",
+          "source": "华尔街见闻-快讯",
+          "ranks": [
+            4
+          ],
+          "is_new": true,
+          "appearance_count": 1,
+          "time_info": "11时17分"
         },
         {
           "title": "美国国会两院通过芯片出口管控法案，将提交特朗普签署",
@@ -75,13 +141,101 @@
           "time_info": "[01时29分 ~ 06时56分]"
         },
         {
+          "title": "特朗普一周两次表态，台当局操弄的“美对台政策不变”骗不下去了",
+          "url": "https://news.ifeng.com/c/8z5JFBRy0TZ",
+          "source": "凤凰网",
+          "ranks": [
+            6
+          ],
+          "is_new": false,
+          "appearance_count": 2,
+          "time_info": "[11时16分 ~ 11时17分]"
+        },
+        {
+          "title": "特朗普：以色列不再需要美国援助",
+          "url": "https://www.toutiao.com/trending/7721903111367376950/",
+          "source": "今日头条",
+          "ranks": [
+            8
+          ],
+          "is_new": false,
+          "appearance_count": 2,
+          "time_info": "[11时16分 ~ 11时17分]"
+        },
+        {
+          "title": "特朗普与以色列新总理“握手角力”",
+          "url": "https://www.toutiao.com/trending/7721634642834686015/",
+          "source": "今日头条",
+          "ranks": [
+            13
+          ],
+          "is_new": false,
+          "appearance_count": 2,
+          "time_info": "[11时16分 ~ 11时17分]"
+        },
+        {
+          "title": "特朗普：以色列今后不再需要美国援助",
+          "url": "https://www.baidu.com/s?wd=%E7%89%B9%E6%9C%97%E6%99%AE%EF%BC%9A%E4%BB%A5%E8%89%B2%E5%88%97%E4%BB%8A%E5%90%8E%E4%B8%8D%E5%86%8D%E9%9C%80%E8%A6%81%E7%BE%8E%E5%9B%BD%E6%8F%B4%E5%8A%A9",
+          "source": "百度热搜",
+          "ranks": [
+            13
+          ],
+          "is_new": false,
+          "appearance_count": 2,
+          "time_info": "[11时16分 ~ 11时17分]"
+        },
+        {
+          "title": "以色列新总理将送特朗普特殊礼物",
+          "url": "https://www.toutiao.com/trending/7722271307676519977/",
+          "source": "今日头条",
+          "ranks": [
+            20
+          ],
+          "is_new": false,
+          "appearance_count": 2,
+          "time_info": "[11时16分 ~ 11时17分]"
+        },
+        {
+          "title": "以色列新总理首访美国，特朗普能给多少“安全感”？",
+          "url": "https://m.thepaper.cn/newsDetail_forward_34762409",
+          "source": "澎湃新闻",
+          "ranks": [
+            20
+          ],
+          "is_new": false,
+          "appearance_count": 2,
+          "time_info": "[11时16分 ~ 11时17分]"
+        },
+        {
+          "title": "特朗普：尚无对伊朗立即采取行动计划",
+          "url": "https://www.toutiao.com/trending/7722279178964156938/",
+          "source": "今日头条",
+          "ranks": [
+            23
+          ],
+          "is_new": false,
+          "appearance_count": 2,
+          "time_info": "[11时16分 ~ 11时17分]"
+        },
+        {
+          "title": "特朗普对芯片出口管制法案转趋谨慎",
+          "url": "https://www.toutiao.com/trending/7722262937809453618/",
+          "source": "今日头条",
+          "ranks": [
+            28
+          ],
+          "is_new": false,
+          "appearance_count": 2,
+          "time_info": "[11时16分 ~ 11时17分]"
+        },
+        {
           "title": "当被问及以色列前总理内塔尼亚胡呼吁抗议埃森科特政府时，特朗普表示他对此“毫不知情”。",
           "url": "https://flash.jin10.com/detail/20261223062122132800",
           "source": "金十数据",
           "ranks": [
             9
           ],
-          "is_new": true,
+          "is_new": false,
           "appearance_count": 1,
           "time_info": "06时56分"
         },
@@ -92,7 +246,7 @@
           "ranks": [
             9
           ],
-          "is_new": true,
+          "is_new": false,
           "appearance_count": 1,
           "time_info": "06时56分"
         },
@@ -103,7 +257,7 @@
           "ranks": [
             16
           ],
-          "is_new": true,
+          "is_new": false,
           "appearance_count": 1,
           "time_info": "06时56分"
         },
@@ -114,7 +268,7 @@
           "ranks": [
             17
           ],
-          "is_new": true,
+          "is_new": false,
           "appearance_count": 1,
           "time_info": "06时56分"
         },
@@ -125,7 +279,7 @@
           "ranks": [
             18
           ],
-          "is_new": true,
+          "is_new": false,
           "appearance_count": 1,
           "time_info": "06时56分"
         },
@@ -141,13 +295,24 @@
           "time_info": "01时30分"
         },
         {
+          "title": "周二中东地区油轮遇袭、沙特能源设施受到威胁，两大基准原油创近三周以来的最高收盘水平，特朗普释放短期军事行动暂缓信号后，油价小幅回落，日内美油呈净多单，但小时线呈净空单，后市多空强弱如何？欢迎前往“数据库-EBC晴雨表”查看并订阅（实时数据更新）",
+          "url": "https://flash.jin10.com/detail/20261223103243312800",
+          "source": "金十数据",
+          "ranks": [
+            19
+          ],
+          "is_new": true,
+          "appearance_count": 1,
+          "time_info": "11时17分"
+        },
+        {
           "title": "特朗普拟买下美国红十字会总部物业 红十字会称事先未获告知",
           "url": "https://flash.jin10.com/detail/20261223060006583800",
           "source": "金十数据",
           "ranks": [
             20
           ],
-          "is_new": true,
+          "is_new": false,
           "appearance_count": 1,
           "time_info": "06时56分"
         },
@@ -169,7 +334,7 @@
           "ranks": [
             25
           ],
-          "is_new": true,
+          "is_new": false,
           "appearance_count": 1,
           "time_info": "06时56分"
         },
@@ -188,7 +353,7 @@
     },
     {
       "keyword_group": "美股",
-      "match_count": 3,
+      "match_count": 6,
       "titles": [
         {
           "title": "美股连涨势头被强行打断 AI产业链个股领跌 | 今夜看点",
@@ -196,11 +361,45 @@
           "source": "财联社热门",
           "ranks": [
             5,
-            4
+            4,
+            6
           ],
           "is_new": false,
-          "appearance_count": 3,
-          "time_info": "[01时29分 ~ 06时56分]"
+          "appearance_count": 5,
+          "time_info": "[01时29分 ~ 11时17分]"
+        },
+        {
+          "title": "芯片股拖累美股下挫，纳指跌超1%终结四连涨，原油涨超3%，黄金三连跌",
+          "url": "https://wallstreetcn.com/articles/3788662",
+          "source": "华尔街见闻",
+          "ranks": [
+            1
+          ],
+          "is_new": false,
+          "appearance_count": 2,
+          "time_info": "[11时16分 ~ 11时17分]"
+        },
+        {
+          "title": "【早报】深夜，英伟达信用评级遭下调；美股存储、半导体板块，全线重挫；原油大涨、黄金收跌",
+          "url": "https://www.cls.cn/detail/2569585",
+          "source": "财联社热门",
+          "ranks": [
+            1
+          ],
+          "is_new": false,
+          "appearance_count": 2,
+          "time_info": "[11时16分 ~ 11时17分]"
+        },
+        {
+          "title": "美股收盘：芯片股重挫 纳指跌逾1%终结四连涨 英伟达信用评级遭下调",
+          "url": "https://www.cls.cn/detail/2569564",
+          "source": "财联社热门",
+          "ranks": [
+            3
+          ],
+          "is_new": false,
+          "appearance_count": 2,
+          "time_info": "[11时16分 ~ 11时17分]"
         },
         {
           "title": "大豆基金收跌约2.2%，与新兴市场ETF、纳指ETF领跌美股大类资产类ETF",
@@ -209,7 +408,7 @@
           "ranks": [
             21
           ],
-          "is_new": true,
+          "is_new": false,
           "appearance_count": 1,
           "time_info": "06时56分"
         },
@@ -220,7 +419,7 @@
           "ranks": [
             26
           ],
-          "is_new": true,
+          "is_new": false,
           "appearance_count": 1,
           "time_info": "06时56分"
         }
@@ -228,8 +427,30 @@
     },
     {
       "keyword_group": "伊朗",
-      "match_count": 3,
+      "match_count": 5,
       "titles": [
+        {
+          "title": "比特币日内涨超7% 伊朗称两艘油轮在霍尔木兹海峡触雷起火 | 环球市场",
+          "url": "https://www.cls.cn/detail/2569597",
+          "source": "财联社热门",
+          "ranks": [
+            13
+          ],
+          "is_new": false,
+          "appearance_count": 2,
+          "time_info": "[11时16分 ~ 11时17分]"
+        },
+        {
+          "title": "伊朗现在是什么情况，它要和美国耗到什么时候，是想放弃自己所有的盟友吗？",
+          "url": "https://www.zhihu.com/question/2117770325261919954",
+          "source": "知乎",
+          "ranks": [
+            16
+          ],
+          "is_new": false,
+          "appearance_count": 2,
+          "time_info": "[11时16分 ~ 11时17分]"
+        },
         {
           "title": "据伊朗媒体Fars News：伊朗外长阿拉格齐称，以色列及其奉行“以色列优先”立场的支持者提出的每一项指控，都是对其自身罪行的承认。",
           "url": "https://flash.jin10.com/detail/20261223005146427800",
@@ -248,7 +469,7 @@
           "ranks": [
             30
           ],
-          "is_new": true,
+          "is_new": false,
           "appearance_count": 1,
           "time_info": "06时56分"
         },
@@ -259,7 +480,7 @@
           "ranks": [
             30
           ],
-          "is_new": true,
+          "is_new": false,
           "appearance_count": 1,
           "time_info": "06时56分"
         }
@@ -315,11 +536,12 @@
           "source": "华尔街见闻",
           "ranks": [
             10,
-            8
+            8,
+            9
           ],
           "is_new": false,
-          "appearance_count": 3,
-          "time_info": "[01时29分 ~ 06时56分]"
+          "appearance_count": 5,
+          "time_info": "[01时29分 ~ 11时17分]"
         }
       ]
     },
@@ -365,8 +587,25 @@
             11
           ],
           "is_new": false,
-          "appearance_count": 3,
-          "time_info": "[01时29分 ~ 06时56分]"
+          "appearance_count": 5,
+          "time_info": "[01时29分 ~ 11时17分]"
+        }
+      ]
+    },
+    {
+      "keyword_group": "金价",
+      "match_count": 1,
+      "titles": [
+        {
+          "title": "金十图示：2026年12月23日（周三）上海金早盘价为779.63元/克，较国际金价(777.65元/克)，高1.98元/克",
+          "url": "https://flash.jin10.com/detail/20261223102707192800",
+          "source": "金十数据",
+          "ranks": [
+            23
+          ],
+          "is_new": true,
+          "appearance_count": 1,
+          "time_info": "11时17分"
         }
       ]
     }
