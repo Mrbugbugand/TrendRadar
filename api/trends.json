@@ -1,12 +1,34 @@
 {
-  "generated_at": "2026-12-25T15:36:14.253639+08:00",
-  "total_titles_processed": 697,
+  "generated_at": "2026-12-25T23:39:10.722948+08:00",
+  "total_titles_processed": 943,
   "failed_sources": [],
   "trends": [
     {
       "keyword_group": "特朗普",
-      "match_count": 31,
+      "match_count": 37,
       "titles": [
+        {
+          "title": "特朗普称将签署芯片管制法案，虽持保留态度但“不会否决”，芯片股指跌幅扩大、稀土股拉升",
+          "url": "https://wallstreetcn.com/articles/3788855",
+          "source": "华尔街见闻",
+          "ranks": [
+            1
+          ],
+          "is_new": false,
+          "appearance_count": 4,
+          "time_info": "[15时35分 ~ 23时39分]"
+        },
+        {
+          "title": "特朗普威胁动武，古巴：误判的代价将是“地狱”",
+          "url": "https://news.ifeng.com/c/8z8qmIwW9BU",
+          "source": "凤凰网",
+          "ranks": [
+            3
+          ],
+          "is_new": false,
+          "appearance_count": 4,
+          "time_info": "[15时35分 ~ 23时39分]"
+        },
         {
           "title": "特朗普将签署芯片出口管制法案，中使馆回应",
           "url": "https://original.ifeng.com/c/8z8UUfZZESE",
@@ -20,15 +42,15 @@
           "time_info": "[08时03分 ~ 15时36分]"
         },
         {
-          "title": "特朗普称将签署芯片管制法案，虽持保留态度但“不会否决”，芯片股指跌幅扩大、稀土股拉升",
-          "url": "https://wallstreetcn.com/articles/3788855",
-          "source": "华尔街见闻",
+          "title": "特朗普拟贱卖红十字会总部，被批“疯狂之举”",
+          "url": "https://original.ifeng.com/c/8z93IJ6YtUk",
+          "source": "凤凰网",
           "ranks": [
-            1
+            2
           ],
           "is_new": false,
           "appearance_count": 2,
-          "time_info": "[15时35分 ~ 15时36分]"
+          "time_info": "[23时38分 ~ 23时39分]"
         },
         {
           "title": "特朗普称不会否决芯片管制法案，此前他表示该法案会引发大规模贸易战，原因有哪些？还可能有什么影响？",
@@ -42,15 +64,26 @@
           "time_info": "[15时35分 ~ 15时36分]"
         },
         {
-          "title": "特朗普威胁动武，古巴：误判的代价将是“地狱”",
-          "url": "https://news.ifeng.com/c/8z8qmIwW9BU",
-          "source": "凤凰网",
+          "title": "特朗普为何表态将签芯片法案",
+          "url": "https://www.toutiao.com/trending/7723235164343504420/",
+          "source": "今日头条",
           "ranks": [
-            3
+            4
           ],
           "is_new": false,
           "appearance_count": 2,
-          "time_info": "[15时35分 ~ 15时36分]"
+          "time_info": "[23时38分 ~ 23时39分]"
+        },
+        {
+          "title": "艾森科特会见内塔尼亚胡，向其同步与特朗普会谈情况",
+          "url": "https://news.ifeng.com/c/8z9TbnAlHtQ",
+          "source": "凤凰网",
+          "ranks": [
+            5
+          ],
+          "is_new": false,
+          "appearance_count": 2,
+          "time_info": "[23时38分 ~ 23时39分]"
         },
         {
           "title": "特朗普对华芯片管控态度为何生变",
@@ -177,6 +210,17 @@
           "time_info": "[03时54分 ~ 08时03分]"
         },
         {
+          "title": "特朗普将签署芯片管制法案",
+          "url": "https://www.douyin.com/hot/2833127",
+          "source": "抖音",
+          "ranks": [
+            11
+          ],
+          "is_new": false,
+          "appearance_count": 2,
+          "time_info": "[23时38分 ~ 23时39分]"
+        },
+        {
           "title": "特朗普称未来几周将评估是否对古巴采取军事行动",
           "url": "https://flash.jin10.com/detail/20261225025555635800",
           "source": "金十数据",
@@ -221,6 +265,17 @@
           "time_info": "03时54分"
         },
         {
+          "title": "以媒：艾森科特会见内塔尼亚胡，向其同步与特朗普会谈情况",
+          "url": "https://wallstreetcn.com/livenews/3221020",
+          "source": "华尔街见闻-快讯",
+          "ranks": [
+            15
+          ],
+          "is_new": true,
+          "appearance_count": 1,
+          "time_info": "23时39分"
+        },
+        {
           "title": "特朗普签署备忘录，寻求阻止美国白领工作岗位外迁的途径",
           "url": "https://wallstreetcn.com/livenews/3220550",
           "source": "华尔街见闻-快讯",
@@ -263,6 +318,17 @@
           "is_new": false,
           "appearance_count": 1,
           "time_info": "08时03分"
+        },
+        {
+          "title": "特朗普将签芯片出口管制法案，AI基建杠杆裂缝显现？ | Plus日报",
+          "url": "https://flash.jin10.com/detail/20261225222614299800",
+          "source": "金十数据",
+          "ranks": [
+            21
+          ],
+          "is_new": true,
+          "appearance_count": 1,
+          "time_info": "23时39分"
         },
         {
           "title": "特朗普态度反转！曾警告芯片出口管制冲击美国经济，如今决定签署法案放行",
@@ -355,6 +421,200 @@
       ]
     },
     {
+      "keyword_group": "伊朗",
+      "match_count": 17,
+      "titles": [
+        {
+          "title": "美媒称伊朗无人机芯片通过中国中间商供应，中方回应",
+          "url": "https://news.ifeng.com/c/8z7OOElfp3s",
+          "source": "凤凰网",
+          "ranks": [
+            1,
+            4
+          ],
+          "is_new": false,
+          "appearance_count": 2,
+          "time_info": "[03时54分 ~ 08时03分]"
+        },
+        {
+          "title": "据伊朗媒体Fars News：伊朗陆军地面部队司令称已装备各类第一人称视角（FPV）无人机。",
+          "url": "https://flash.jin10.com/detail/20261225030739070800",
+          "source": "金十数据",
+          "ranks": [
+            4
+          ],
+          "is_new": false,
+          "appearance_count": 1,
+          "time_info": "03时54分"
+        },
+        {
+          "title": "贝森特：伊朗关于“油轮在霍尔木兹海峡触雷”的说法是谎言",
+          "url": "https://wallstreetcn.com/livenews/3220564",
+          "source": "华尔街见闻-快讯",
+          "ranks": [
+            4
+          ],
+          "is_new": false,
+          "appearance_count": 1,
+          "time_info": "03时54分"
+        },
+        {
+          "title": "伊朗革命卫队：若遭袭将打击美国人工智能中心，军舰是潜在打击目标",
+          "url": "https://wallstreetcn.com/livenews/3221038",
+          "source": "华尔街见闻-快讯",
+          "ranks": [
+            4
+          ],
+          "is_new": true,
+          "appearance_count": 1,
+          "time_info": "23时39分"
+        },
+        {
+          "title": "两名安全消息人士称，伊拉克境内受伊朗支持的真主党旅的两辆车辆在朱尔夫萨哈尔遭袭，造成五人死亡。",
+          "url": "https://flash.jin10.com/detail/20261225025609162800",
+          "source": "金十数据",
+          "ranks": [
+            5
+          ],
+          "is_new": false,
+          "appearance_count": 1,
+          "time_info": "03时54分"
+        },
+        {
+          "title": "伊朗议长接受凤凰采访：为中国船只提供了特殊安排，突破美方封锁",
+          "url": "https://original.ifeng.com/c/8z8dqWJpZ1A",
+          "source": "凤凰网",
+          "ranks": [
+            6
+          ],
+          "is_new": false,
+          "appearance_count": 2,
+          "time_info": "[15时35分 ~ 15时36分]"
+        },
+        {
+          "title": "伊朗拟将能源交易所出售石油纳入2027年预算案",
+          "url": "https://wallstreetcn.com/livenews/3221036",
+          "source": "华尔街见闻-快讯",
+          "ranks": [
+            6
+          ],
+          "is_new": true,
+          "appearance_count": 1,
+          "time_info": "23时39分"
+        },
+        {
+          "title": "伊朗陆军地面部队司令称已装备各类第一视角（FPV）无人机。（伊朗媒体Fars News）",
+          "url": "https://wallstreetcn.com/livenews/3220561",
+          "source": "华尔街见闻-快讯",
+          "ranks": [
+            7
+          ],
+          "is_new": false,
+          "appearance_count": 1,
+          "time_info": "03时54分"
+        },
+        {
+          "title": "伊朗外长：反对美国以任何形式介入高加索及中亚地区",
+          "url": "https://wallstreetcn.com/livenews/3221035",
+          "source": "华尔街见闻-快讯",
+          "ranks": [
+            7
+          ],
+          "is_new": true,
+          "appearance_count": 1,
+          "time_info": "23时39分"
+        },
+        {
+          "title": "伊朗议长卡利巴夫：美国已意识到无法单靠军事手段实现其目标",
+          "url": "https://flash.jin10.com/detail/20261225225332670800",
+          "source": "金十数据",
+          "ranks": [
+            11
+          ],
+          "is_new": true,
+          "appearance_count": 1,
+          "time_info": "23时39分"
+        },
+        {
+          "title": "伊朗议长指责美国将谈判作为欺骗工具",
+          "url": "https://flash.jin10.com/detail/20261225225118888800",
+          "source": "金十数据",
+          "ranks": [
+            13
+          ],
+          "is_new": true,
+          "appearance_count": 1,
+          "time_info": "23时39分"
+        },
+        {
+          "title": "伊朗外长表示，我们反对美国以任何形式出现在高加索和中亚地区。我们不干涉地区国家的内政，但会作为一个友好邻国与他们分享我们的看法。",
+          "url": "https://flash.jin10.com/detail/20261225224905984800",
+          "source": "金十数据",
+          "ranks": [
+            14
+          ],
+          "is_new": true,
+          "appearance_count": 1,
+          "time_info": "23时39分"
+        },
+        {
+          "title": "伊朗议长卡利巴夫：伊朗石油出口短期或受美国封锁影响，但预计不久后恢复正常",
+          "url": "https://flash.jin10.com/detail/20261225224504594800",
+          "source": "金十数据",
+          "ranks": [
+            15
+          ],
+          "is_new": true,
+          "appearance_count": 1,
+          "time_info": "23时39分"
+        },
+        {
+          "title": "伊朗称过去两天12艘船在霍尔木兹海峡以东触雷起火",
+          "url": "https://wallstreetcn.com/livenews/3220549",
+          "source": "华尔街见闻-快讯",
+          "ranks": [
+            18
+          ],
+          "is_new": false,
+          "appearance_count": 1,
+          "time_info": "03时54分"
+        },
+        {
+          "title": "伊朗拟将能源交易所出售石油纳入2027年预算案",
+          "url": "https://flash.jin10.com/detail/20261225223525217800",
+          "source": "金十数据",
+          "ranks": [
+            19
+          ],
+          "is_new": true,
+          "appearance_count": 1,
+          "time_info": "23时39分"
+        },
+        {
+          "title": "伊朗外长：经济制裁是一项失败的政策",
+          "url": "https://flash.jin10.com/detail/20261225145212116800",
+          "source": "金十数据",
+          "ranks": [
+            21
+          ],
+          "is_new": false,
+          "appearance_count": 1,
+          "time_info": "15时36分"
+        },
+        {
+          "title": "伊朗称又击落一架美军MQ-9无人机",
+          "url": "https://wallstreetcn.com/livenews/3220536",
+          "source": "华尔街见闻-快讯",
+          "ranks": [
+            29
+          ],
+          "is_new": false,
+          "appearance_count": 1,
+          "time_info": "03时54分"
+        }
+      ]
+    },
+    {
       "keyword_group": "美股",
       "match_count": 11,
       "titles": [
@@ -367,8 +627,8 @@
             2
           ],
           "is_new": false,
-          "appearance_count": 3,
-          "time_info": "[08时03分 ~ 15时36分]"
+          "appearance_count": 5,
+          "time_info": "[08时03分 ~ 23时39分]"
         },
         {
           "title": "市场聚焦贸易信号，芯片股领涨美股，稀土股冲高回落，Anthropic大涨11%，油价大跌",
@@ -484,114 +744,58 @@
       ]
     },
     {
-      "keyword_group": "伊朗",
-      "match_count": 9,
+      "keyword_group": "金价",
+      "match_count": 4,
       "titles": [
         {
-          "title": "美媒称伊朗无人机芯片通过中国中间商供应，中方回应",
-          "url": "https://news.ifeng.com/c/8z7OOElfp3s",
-          "source": "凤凰网",
-          "ranks": [
-            1,
-            4
-          ],
-          "is_new": false,
-          "appearance_count": 2,
-          "time_info": "[03时54分 ~ 08时03分]"
-        },
-        {
-          "title": "据伊朗媒体Fars News：伊朗陆军地面部队司令称已装备各类第一人称视角（FPV）无人机。",
-          "url": "https://flash.jin10.com/detail/20261225030739070800",
+          "title": "金十图示：2026年12月25日（周五）上海金午盘价为780.63元/克，较国际金价(781.67元/克)，低1.04元/克",
+          "url": "https://flash.jin10.com/detail/20261225150642431800",
           "source": "金十数据",
           "ranks": [
-            4
+            1
           ],
           "is_new": false,
-          "appearance_count": 1,
-          "time_info": "03时54分"
-        },
-        {
-          "title": "贝森特：伊朗关于“油轮在霍尔木兹海峡触雷”的说法是谎言",
-          "url": "https://wallstreetcn.com/livenews/3220564",
-          "source": "华尔街见闻-快讯",
-          "ranks": [
-            4
-          ],
-          "is_new": false,
-          "appearance_count": 1,
-          "time_info": "03时54分"
-        },
-        {
-          "title": "两名安全消息人士称，伊拉克境内受伊朗支持的真主党旅的两辆车辆在朱尔夫萨哈尔遭袭，造成五人死亡。",
-          "url": "https://flash.jin10.com/detail/20261225025609162800",
-          "source": "金十数据",
-          "ranks": [
-            5
-          ],
-          "is_new": false,
-          "appearance_count": 1,
-          "time_info": "03时54分"
-        },
-        {
-          "title": "伊朗议长接受凤凰采访：为中国船只提供了特殊安排，突破美方封锁",
-          "url": "https://original.ifeng.com/c/8z8dqWJpZ1A",
-          "source": "凤凰网",
-          "ranks": [
-            6
-          ],
-          "is_new": false,
-          "appearance_count": 2,
-          "time_info": "[15时35分 ~ 15时36分]"
-        },
-        {
-          "title": "伊朗陆军地面部队司令称已装备各类第一视角（FPV）无人机。（伊朗媒体Fars News）",
-          "url": "https://wallstreetcn.com/livenews/3220561",
-          "source": "华尔街见闻-快讯",
-          "ranks": [
-            7
-          ],
-          "is_new": false,
-          "appearance_count": 1,
-          "time_info": "03时54分"
-        },
-        {
-          "title": "伊朗称过去两天12艘船在霍尔木兹海峡以东触雷起火",
-          "url": "https://wallstreetcn.com/livenews/3220549",
-          "source": "华尔街见闻-快讯",
-          "ranks": [
-            18
-          ],
-          "is_new": false,
-          "appearance_count": 1,
-          "time_info": "03时54分"
-        },
-        {
-          "title": "伊朗外长：经济制裁是一项失败的政策",
-          "url": "https://flash.jin10.com/detail/20261225145212116800",
-          "source": "金十数据",
-          "ranks": [
-            21
-          ],
-          "is_new": true,
           "appearance_count": 1,
           "time_info": "15时36分"
         },
         {
-          "title": "伊朗称又击落一架美军MQ-9无人机",
-          "url": "https://wallstreetcn.com/livenews/3220536",
-          "source": "华尔街见闻-快讯",
+          "title": "金价将创13年来最大年度跌幅，华尔街预计明年底将回升至4500美元",
+          "url": "https://flash.jin10.com/detail/20261225230422499800",
+          "source": "金十数据",
           "ranks": [
-            29
+            4
           ],
-          "is_new": false,
+          "is_new": true,
           "appearance_count": 1,
-          "time_info": "03时54分"
+          "time_info": "23时39分"
+        },
+        {
+          "title": "StoneX：预计2027年底金价升至4700美元，市场不确定性或利好黄金",
+          "url": "https://flash.jin10.com/detail/20261225230130049800",
+          "source": "金十数据",
+          "ranks": [
+            7
+          ],
+          "is_new": true,
+          "appearance_count": 1,
+          "time_info": "23时39分"
+        },
+        {
+          "title": "华尔街看好黄金2027年反弹，多家银行预计金价重返5000美元",
+          "url": "https://flash.jin10.com/detail/20261225225945348800",
+          "source": "金十数据",
+          "ranks": [
+            9
+          ],
+          "is_new": true,
+          "appearance_count": 1,
+          "time_info": "23时39分"
         }
       ]
     },
     {
       "keyword_group": "DeepSeek 梁文锋",
-      "match_count": 2,
+      "match_count": 3,
       "titles": [
         {
           "title": "同题实测DeepSeek V4.1Flash",
@@ -615,6 +819,17 @@
           "is_new": false,
           "appearance_count": 2,
           "time_info": "[03时54分 ~ 08时03分]"
+        },
+        {
+          "title": "DeepSeek Search API支持图片搜索",
+          "url": "https://wallstreetcn.com/livenews/3221008",
+          "source": "华尔街见闻-快讯",
+          "ranks": [
+            22
+          ],
+          "is_new": true,
+          "appearance_count": 1,
+          "time_info": "23时39分"
         }
       ]
     },
@@ -661,23 +876,6 @@
           "is_new": false,
           "appearance_count": 4,
           "time_info": "[03时54分 ~ 15时36分]"
-        }
-      ]
-    },
-    {
-      "keyword_group": "金价",
-      "match_count": 1,
-      "titles": [
-        {
-          "title": "金十图示：2026年12月25日（周五）上海金午盘价为780.63元/克，较国际金价(781.67元/克)，低1.04元/克",
-          "url": "https://flash.jin10.com/detail/20261225150642431800",
-          "source": "金十数据",
-          "ranks": [
-            1
-          ],
-          "is_new": true,
-          "appearance_count": 1,
-          "time_info": "15时36分"
         }
       ]
     },
