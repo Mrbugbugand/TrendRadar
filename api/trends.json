@@ -1,22 +1,56 @@
 {
-  "generated_at": "2026-12-25T08:03:32.355268+08:00",
-  "total_titles_processed": 446,
+  "generated_at": "2026-12-25T15:36:14.253639+08:00",
+  "total_titles_processed": 697,
   "failed_sources": [],
   "trends": [
     {
       "keyword_group": "特朗普",
-      "match_count": 27,
+      "match_count": 31,
       "titles": [
         {
           "title": "特朗普将签署芯片出口管制法案，中使馆回应",
           "url": "https://original.ifeng.com/c/8z8UUfZZESE",
           "source": "凤凰网",
           "ranks": [
+            1,
+            2
+          ],
+          "is_new": false,
+          "appearance_count": 3,
+          "time_info": "[08时03分 ~ 15时36分]"
+        },
+        {
+          "title": "特朗普称将签署芯片管制法案，虽持保留态度但“不会否决”，芯片股指跌幅扩大、稀土股拉升",
+          "url": "https://wallstreetcn.com/articles/3788855",
+          "source": "华尔街见闻",
+          "ranks": [
             1
           ],
-          "is_new": true,
-          "appearance_count": 1,
-          "time_info": "08时03分"
+          "is_new": false,
+          "appearance_count": 2,
+          "time_info": "[15时35分 ~ 15时36分]"
+        },
+        {
+          "title": "特朗普称不会否决芯片管制法案，此前他表示该法案会引发大规模贸易战，原因有哪些？还可能有什么影响？",
+          "url": "https://www.zhihu.com/question/2119701216980759875",
+          "source": "知乎",
+          "ranks": [
+            2
+          ],
+          "is_new": false,
+          "appearance_count": 2,
+          "time_info": "[15时35分 ~ 15时36分]"
+        },
+        {
+          "title": "特朗普威胁动武，古巴：误判的代价将是“地狱”",
+          "url": "https://news.ifeng.com/c/8z8qmIwW9BU",
+          "source": "凤凰网",
+          "ranks": [
+            3
+          ],
+          "is_new": false,
+          "appearance_count": 2,
+          "time_info": "[15时35分 ~ 15时36分]"
         },
         {
           "title": "特朗普对华芯片管控态度为何生变",
@@ -36,7 +70,7 @@
           "ranks": [
             2
           ],
-          "is_new": true,
+          "is_new": false,
           "appearance_count": 1,
           "time_info": "08时03分"
         },
@@ -47,7 +81,7 @@
           "ranks": [
             3
           ],
-          "is_new": true,
+          "is_new": false,
           "appearance_count": 1,
           "time_info": "08时03分"
         },
@@ -58,7 +92,7 @@
           "ranks": [
             4
           ],
-          "is_new": true,
+          "is_new": false,
           "appearance_count": 1,
           "time_info": "08时03分"
         },
@@ -69,7 +103,7 @@
           "ranks": [
             4
           ],
-          "is_new": true,
+          "is_new": false,
           "appearance_count": 1,
           "time_info": "08时03分"
         },
@@ -80,7 +114,7 @@
           "ranks": [
             4
           ],
-          "is_new": true,
+          "is_new": false,
           "appearance_count": 1,
           "time_info": "08时03分"
         },
@@ -91,7 +125,7 @@
           "ranks": [
             5
           ],
-          "is_new": true,
+          "is_new": false,
           "appearance_count": 1,
           "time_info": "08时03分"
         },
@@ -118,6 +152,17 @@
           "is_new": false,
           "appearance_count": 2,
           "time_info": "[03时54分 ~ 08时03分]"
+        },
+        {
+          "title": "欧股平安夜实现六连涨 特朗普称将在几周内决定是否对古巴采取军事行动 | 环球市场",
+          "url": "https://www.cls.cn/detail/2572296",
+          "source": "财联社热门",
+          "ranks": [
+            8
+          ],
+          "is_new": false,
+          "appearance_count": 2,
+          "time_info": "[15时35分 ~ 15时36分]"
         },
         {
           "title": "特朗普准备否决MATCH法案？预测市场押注概率升至65%",
@@ -193,7 +238,7 @@
           "ranks": [
             18
           ],
-          "is_new": true,
+          "is_new": false,
           "appearance_count": 1,
           "time_info": "08时03分"
         },
@@ -204,7 +249,7 @@
           "ranks": [
             19
           ],
-          "is_new": true,
+          "is_new": false,
           "appearance_count": 1,
           "time_info": "08时03分"
         },
@@ -215,7 +260,7 @@
           "ranks": [
             19
           ],
-          "is_new": true,
+          "is_new": false,
           "appearance_count": 1,
           "time_info": "08时03分"
         },
@@ -226,7 +271,7 @@
           "ranks": [
             22
           ],
-          "is_new": true,
+          "is_new": false,
           "appearance_count": 1,
           "time_info": "08时03分"
         },
@@ -237,7 +282,7 @@
           "ranks": [
             23
           ],
-          "is_new": true,
+          "is_new": false,
           "appearance_count": 1,
           "time_info": "08时03分"
         },
@@ -248,7 +293,7 @@
           "ranks": [
             25
           ],
-          "is_new": true,
+          "is_new": false,
           "appearance_count": 1,
           "time_info": "08时03分"
         },
@@ -259,7 +304,7 @@
           "ranks": [
             25
           ],
-          "is_new": true,
+          "is_new": false,
           "appearance_count": 1,
           "time_info": "08时03分"
         },
@@ -270,7 +315,7 @@
           "ranks": [
             26
           ],
-          "is_new": true,
+          "is_new": false,
           "appearance_count": 1,
           "time_info": "08时03分"
         },
@@ -292,7 +337,7 @@
           "ranks": [
             29
           ],
-          "is_new": true,
+          "is_new": false,
           "appearance_count": 1,
           "time_info": "08时03分"
         },
@@ -303,7 +348,7 @@
           "ranks": [
             30
           ],
-          "is_new": true,
+          "is_new": false,
           "appearance_count": 1,
           "time_info": "08时03分"
         }
@@ -313,6 +358,18 @@
       "keyword_group": "美股",
       "match_count": 11,
       "titles": [
+        {
+          "title": "无视芯片股承压，美股指两连阳，Anthropic一度涨近6%，中概股走强，稀土股由跌转涨",
+          "url": "https://wallstreetcn.com/articles/3788839",
+          "source": "华尔街见闻",
+          "ranks": [
+            3,
+            2
+          ],
+          "is_new": false,
+          "appearance_count": 3,
+          "time_info": "[08时03分 ~ 15时36分]"
+        },
         {
           "title": "市场聚焦贸易信号，芯片股领涨美股，稀土股冲高回落，Anthropic大涨11%，油价大跌",
           "url": "https://wallstreetcn.com/articles/3788746",
@@ -325,26 +382,16 @@
           "time_info": "03时54分"
         },
         {
-          "title": "无视芯片股承压，美股指两连阳，Anthropic一度涨近6%，中概股走强，稀土股由跌转涨",
-          "url": "https://wallstreetcn.com/articles/3788839",
-          "source": "华尔街见闻",
-          "ranks": [
-            3
-          ],
-          "is_new": true,
-          "appearance_count": 1,
-          "time_info": "08时03分"
-        },
-        {
           "title": "美股收盘：三大指数齐涨迎圣诞 芯片股逆势走弱 Anthropic创上市新高",
           "url": "https://www.cls.cn/detail/2572282",
           "source": "财联社热门",
           "ranks": [
-            4
+            4,
+            6
           ],
-          "is_new": true,
-          "appearance_count": 1,
-          "time_info": "08时03分"
+          "is_new": false,
+          "appearance_count": 3,
+          "time_info": "[08时03分 ~ 15时36分]"
         },
         {
           "title": "华尔街对2027年美股前景严重分化！标普500目标位相差2000点，AI成最大变数",
@@ -353,7 +400,7 @@
           "ranks": [
             6
           ],
-          "is_new": true,
+          "is_new": false,
           "appearance_count": 1,
           "time_info": "08时03分"
         },
@@ -438,7 +485,7 @@
     },
     {
       "keyword_group": "伊朗",
-      "match_count": 7,
+      "match_count": 9,
       "titles": [
         {
           "title": "美媒称伊朗无人机芯片通过中国中间商供应，中方回应",
@@ -486,6 +533,17 @@
           "time_info": "03时54分"
         },
         {
+          "title": "伊朗议长接受凤凰采访：为中国船只提供了特殊安排，突破美方封锁",
+          "url": "https://original.ifeng.com/c/8z8dqWJpZ1A",
+          "source": "凤凰网",
+          "ranks": [
+            6
+          ],
+          "is_new": false,
+          "appearance_count": 2,
+          "time_info": "[15时35分 ~ 15时36分]"
+        },
+        {
           "title": "伊朗陆军地面部队司令称已装备各类第一视角（FPV）无人机。（伊朗媒体Fars News）",
           "url": "https://wallstreetcn.com/livenews/3220561",
           "source": "华尔街见闻-快讯",
@@ -508,6 +566,17 @@
           "time_info": "03时54分"
         },
         {
+          "title": "伊朗外长：经济制裁是一项失败的政策",
+          "url": "https://flash.jin10.com/detail/20261225145212116800",
+          "source": "金十数据",
+          "ranks": [
+            21
+          ],
+          "is_new": true,
+          "appearance_count": 1,
+          "time_info": "15时36分"
+        },
+        {
           "title": "伊朗称又击落一架美军MQ-9无人机",
           "url": "https://wallstreetcn.com/livenews/3220536",
           "source": "华尔街见闻-快讯",
@@ -517,6 +586,35 @@
           "is_new": false,
           "appearance_count": 1,
           "time_info": "03时54分"
+        }
+      ]
+    },
+    {
+      "keyword_group": "DeepSeek 梁文锋",
+      "match_count": 2,
+      "titles": [
+        {
+          "title": "同题实测DeepSeek V4.1Flash",
+          "url": "https://search.bilibili.com/all?keyword=%E5%AE%9E%E6%B5%8BDeepSeek%20V4.1Flash",
+          "source": "bilibili 热搜",
+          "ranks": [
+            1
+          ],
+          "is_new": false,
+          "appearance_count": 2,
+          "time_info": "[15时35分 ~ 15时36分]"
+        },
+        {
+          "title": "如何看待 Deepseek 拿着最少的卡却被抱着最大的期望？",
+          "url": "https://www.zhihu.com/question/2119460478824996971",
+          "source": "知乎",
+          "ranks": [
+            3,
+            9
+          ],
+          "is_new": false,
+          "appearance_count": 2,
+          "time_info": "[03时54分 ~ 08时03分]"
         }
       ]
     },
@@ -542,27 +640,9 @@
           "ranks": [
             21
           ],
-          "is_new": true,
+          "is_new": false,
           "appearance_count": 1,
           "time_info": "08时03分"
-        }
-      ]
-    },
-    {
-      "keyword_group": "DeepSeek 梁文锋",
-      "match_count": 1,
-      "titles": [
-        {
-          "title": "如何看待 Deepseek 拿着最少的卡却被抱着最大的期望？",
-          "url": "https://www.zhihu.com/question/2119460478824996971",
-          "source": "知乎",
-          "ranks": [
-            3,
-            9
-          ],
-          "is_new": false,
-          "appearance_count": 2,
-          "time_info": "[03时54分 ~ 08时03分]"
         }
       ]
     },
@@ -579,8 +659,25 @@
             5
           ],
           "is_new": false,
-          "appearance_count": 2,
-          "time_info": "[03时54分 ~ 08时03分]"
+          "appearance_count": 4,
+          "time_info": "[03时54分 ~ 15时36分]"
+        }
+      ]
+    },
+    {
+      "keyword_group": "金价",
+      "match_count": 1,
+      "titles": [
+        {
+          "title": "金十图示：2026年12月25日（周五）上海金午盘价为780.63元/克，较国际金价(781.67元/克)，低1.04元/克",
+          "url": "https://flash.jin10.com/detail/20261225150642431800",
+          "source": "金十数据",
+          "ranks": [
+            1
+          ],
+          "is_new": true,
+          "appearance_count": 1,
+          "time_info": "15时36分"
         }
       ]
     },
