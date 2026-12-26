@@ -1,12 +1,34 @@
 {
-  "generated_at": "2026-12-27T00:13:53.693609+08:00",
-  "total_titles_processed": 306,
+  "generated_at": "2026-12-27T04:46:39.542748+08:00",
+  "total_titles_processed": 385,
   "failed_sources": [],
   "trends": [
     {
       "keyword_group": "伊朗",
-      "match_count": 11,
+      "match_count": 14,
       "titles": [
+        {
+          "title": "伊通社（IRNA）：伊朗外长阿拉格齐表达了伊朗政府对伊拉克近期局势的关切，并强调了在伊拉克国内保持平静、稳定及国家凝聚力的必要性。",
+          "url": "https://wallstreetcn.com/livenews/3221270",
+          "source": "华尔街见闻-快讯",
+          "ranks": [
+            3
+          ],
+          "is_new": false,
+          "appearance_count": 2,
+          "time_info": "[00时13分 ~ 04时46分]"
+        },
+        {
+          "title": "伊朗议长称仔细研究过中国“十五五”规划，有不少契合之处",
+          "url": "https://original.ifeng.com/c/8zAJeN6oG7N",
+          "source": "凤凰网",
+          "ranks": [
+            5
+          ],
+          "is_new": false,
+          "appearance_count": 2,
+          "time_info": "[00时13分 ~ 04时46分]"
+        },
         {
           "title": "伊拉克与伊朗两国外长通话，强调避免局势升级",
           "url": "https://flash.jin10.com/detail/20261226230747729800",
@@ -19,37 +41,16 @@
           "time_info": "00时13分"
         },
         {
-          "title": "伊通社（IRNA）：伊朗外长阿拉格齐表达了伊朗政府对伊拉克近期局势的关切，并强调了在伊拉克国内保持平静、稳定及国家凝聚力的必要性。",
-          "url": "https://wallstreetcn.com/livenews/3221270",
-          "source": "华尔街见闻-快讯",
-          "ranks": [
-            3
-          ],
-          "is_new": false,
-          "appearance_count": 1,
-          "time_info": "00时13分"
-        },
-        {
-          "title": "伊朗议长称仔细研究过中国“十五五”规划，有不少契合之处",
-          "url": "https://original.ifeng.com/c/8zAJeN6oG7N",
-          "source": "凤凰网",
-          "ranks": [
-            5
-          ],
-          "is_new": false,
-          "appearance_count": 1,
-          "time_info": "00时13分"
-        },
-        {
           "title": "伊朗警告美国勿发动攻击",
           "url": "https://www.douyin.com/hot/2836818",
           "source": "抖音",
           "ranks": [
-            6
+            6,
+            1
           ],
           "is_new": false,
-          "appearance_count": 1,
-          "time_info": "00时13分"
+          "appearance_count": 2,
+          "time_info": "[00时13分 ~ 04时46分]"
         },
         {
           "title": "普京签署总统令征兵28.6万人 伊朗称一天内数艘油轮在霍尔木兹海峡触雷起火 | 环球市场",
@@ -59,8 +60,31 @@
             8
           ],
           "is_new": false,
-          "appearance_count": 1,
-          "time_info": "00时13分"
+          "appearance_count": 2,
+          "time_info": "[00时13分 ~ 04时46分]"
+        },
+        {
+          "title": "伊朗再现定点暗杀 冲突退回灰色地带",
+          "url": "https://www.toutiao.com/trending/7723581447340035627/",
+          "source": "今日头条",
+          "ranks": [
+            22,
+            13
+          ],
+          "is_new": false,
+          "appearance_count": 2,
+          "time_info": "[00时13分 ~ 04时46分]"
+        },
+        {
+          "title": "伊拉克特使：一个高级政治与安全代表团已从巴格达抵达伊朗德黑兰。",
+          "url": "https://wallstreetcn.com/livenews/3221252",
+          "source": "华尔街见闻-快讯",
+          "ranks": [
+            18
+          ],
+          "is_new": false,
+          "appearance_count": 2,
+          "time_info": "[00时13分 ~ 04时46分]"
         },
         {
           "title": "伊拉克国家通讯社：伊拉克外长接到伊朗外长电话。",
@@ -96,6 +120,17 @@
           "time_info": "00时13分"
         },
         {
+          "title": "伊朗外长阿拉格齐：当《不扩散核武器条约》未能保护我们的和平核设施时，我们面临的问题是，继续留在该条约中是否还有意义？",
+          "url": "https://flash.jin10.com/detail/20261227023550830800",
+          "source": "金十数据",
+          "ranks": [
+            16
+          ],
+          "is_new": true,
+          "appearance_count": 1,
+          "time_info": "04时46分"
+        },
+        {
           "title": "伊通社（IRNA）：伊朗外长与伊拉克外长进行电话交谈。",
           "url": "https://flash.jin10.com/detail/20261226214110652800",
           "source": "金十数据",
@@ -107,26 +142,76 @@
           "time_info": "00时13分"
         },
         {
-          "title": "伊拉克特使：一个高级政治与安全代表团已从巴格达抵达伊朗德黑兰。",
-          "url": "https://wallstreetcn.com/livenews/3221252",
-          "source": "华尔街见闻-快讯",
+          "title": "伊朗外长阿拉格齐表示，尽管伊朗是《核不扩散条约》的坚定签署国，但其核设施在最近的战争中遭到攻击，而没有一个西方国家认为有必要谴责这一袭击。",
+          "url": "https://flash.jin10.com/detail/20261227023511942800",
+          "source": "金十数据",
           "ranks": [
-            18
+            17
           ],
-          "is_new": false,
+          "is_new": true,
           "appearance_count": 1,
-          "time_info": "00时13分"
+          "time_info": "04时46分"
         },
         {
-          "title": "伊朗再现定点暗杀 冲突退回灰色地带",
-          "url": "https://www.toutiao.com/trending/7723581447340035627/",
-          "source": "今日头条",
+          "title": "伊朗陆军指挥官：武装力量坚定捍卫国家的领土完整、独立和国家主权。",
+          "url": "https://flash.jin10.com/detail/20261227010250153800",
+          "source": "金十数据",
+          "ranks": [
+            24
+          ],
+          "is_new": true,
+          "appearance_count": 1,
+          "time_info": "04时46分"
+        }
+      ]
+    },
+    {
+      "keyword_group": "特朗普",
+      "match_count": 4,
+      "titles": [
+        {
+          "title": "特朗普转发批评纽约地铁文章，提及梁杰财遇袭案",
+          "url": "https://news.ifeng.com/c/8zAnAYYqYcv",
+          "source": "凤凰网",
+          "ranks": [
+            8
+          ],
+          "is_new": false,
+          "appearance_count": 2,
+          "time_info": "[00时13分 ~ 04时46分]"
+        },
+        {
+          "title": "特朗普称将在几周内决定是否「对古巴采取军事行动」，其动机是什么？如战争爆发会影响国际经济吗？",
+          "url": "https://www.zhihu.com/question/2119730504316490898",
+          "source": "知乎",
+          "ranks": [
+            13
+          ],
+          "is_new": false,
+          "appearance_count": 2,
+          "time_info": "[00时13分 ~ 04时46分]"
+        },
+        {
+          "title": "美国民主党人批特朗普借对古巴动武转移焦点",
+          "url": "https://flash.jin10.com/detail/20261227034818586800",
+          "source": "金十数据",
+          "ranks": [
+            7
+          ],
+          "is_new": true,
+          "appearance_count": 1,
+          "time_info": "04时46分"
+        },
+        {
+          "title": "特朗普权衡对古巴动武之际，美军加油机降落佛罗里达州",
+          "url": "https://flash.jin10.com/detail/20261227012335033800",
+          "source": "金十数据",
           "ranks": [
             22
           ],
-          "is_new": false,
+          "is_new": true,
           "appearance_count": 1,
-          "time_info": "00时13分"
+          "time_info": "04时46分"
         }
       ]
     },
@@ -139,11 +224,12 @@
           "url": "https://www.zhihu.com/question/2119826990555517875",
           "source": "知乎",
           "ranks": [
-            3
+            3,
+            2
           ],
           "is_new": false,
-          "appearance_count": 1,
-          "time_info": "00时13分"
+          "appearance_count": 2,
+          "time_info": "[00时13分 ~ 04时46分]"
         },
         {
           "title": "每次都想对 DeepSeek 说谢谢是什么毛病？",
@@ -167,11 +253,12 @@
           "url": "https://www.cls.cn/detail/2573493",
           "source": "财联社热门",
           "ranks": [
-            12
+            12,
+            13
           ],
           "is_new": false,
-          "appearance_count": 1,
-          "time_info": "00时13分"
+          "appearance_count": 2,
+          "time_info": "[00时13分 ~ 04时46分]"
         },
         {
           "title": "OpenAI与Anthropic撕掉普惠面具",
@@ -179,34 +266,6 @@
           "source": "今日头条",
           "ranks": [
             30
-          ],
-          "is_new": false,
-          "appearance_count": 1,
-          "time_info": "00时13分"
-        }
-      ]
-    },
-    {
-      "keyword_group": "特朗普",
-      "match_count": 2,
-      "titles": [
-        {
-          "title": "特朗普转发批评纽约地铁文章，提及梁杰财遇袭案",
-          "url": "https://news.ifeng.com/c/8zAnAYYqYcv",
-          "source": "凤凰网",
-          "ranks": [
-            8
-          ],
-          "is_new": false,
-          "appearance_count": 1,
-          "time_info": "00时13分"
-        },
-        {
-          "title": "特朗普称将在几周内决定是否「对古巴采取军事行动」，其动机是什么？如战争爆发会影响国际经济吗？",
-          "url": "https://www.zhihu.com/question/2119730504316490898",
-          "source": "知乎",
-          "ranks": [
-            13
           ],
           "is_new": false,
           "appearance_count": 1,
@@ -223,11 +282,12 @@
           "url": "https://m.thepaper.cn/newsDetail_forward_34790484",
           "source": "澎湃新闻",
           "ranks": [
-            11
+            11,
+            14
           ],
           "is_new": false,
-          "appearance_count": 1,
-          "time_info": "00时13分"
+          "appearance_count": 2,
+          "time_info": "[00时13分 ~ 04时46分]"
         }
       ]
     }
