@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-27T04:46:39.542748+08:00",
-  "total_titles_processed": 385,
+  "generated_at": "2026-12-27T08:33:47.516592+08:00",
+  "total_titles_processed": 473,
   "failed_sources": [],
   "trends": [
     {
@@ -15,8 +15,8 @@
             3
           ],
           "is_new": false,
-          "appearance_count": 2,
-          "time_info": "[00时13分 ~ 04时46分]"
+          "appearance_count": 3,
+          "time_info": "[00时13分 ~ 08时33分]"
         },
         {
           "title": "伊朗议长称仔细研究过中国“十五五”规划，有不少契合之处",
@@ -26,8 +26,21 @@
             5
           ],
           "is_new": false,
-          "appearance_count": 2,
-          "time_info": "[00时13分 ~ 04时46分]"
+          "appearance_count": 3,
+          "time_info": "[00时13分 ~ 08时33分]"
+        },
+        {
+          "title": "伊朗警告美国勿发动攻击",
+          "url": "https://www.douyin.com/hot/2836818",
+          "source": "抖音",
+          "ranks": [
+            6,
+            1,
+            2
+          ],
+          "is_new": false,
+          "appearance_count": 3,
+          "time_info": "[00时13分 ~ 08时33分]"
         },
         {
           "title": "伊拉克与伊朗两国外长通话，强调避免局势升级",
@@ -41,27 +54,27 @@
           "time_info": "00时13分"
         },
         {
-          "title": "伊朗警告美国勿发动攻击",
-          "url": "https://www.douyin.com/hot/2836818",
-          "source": "抖音",
-          "ranks": [
-            6,
-            1
-          ],
-          "is_new": false,
-          "appearance_count": 2,
-          "time_info": "[00时13分 ~ 04时46分]"
-        },
-        {
           "title": "普京签署总统令征兵28.6万人 伊朗称一天内数艘油轮在霍尔木兹海峡触雷起火 | 环球市场",
           "url": "https://www.cls.cn/detail/2573382",
           "source": "财联社热门",
           "ranks": [
-            8
+            8,
+            9
           ],
           "is_new": false,
-          "appearance_count": 2,
-          "time_info": "[00时13分 ~ 04时46分]"
+          "appearance_count": 3,
+          "time_info": "[00时13分 ~ 08时33分]"
+        },
+        {
+          "title": "伊拉克特使：一个高级政治与安全代表团已从巴格达抵达伊朗德黑兰。",
+          "url": "https://wallstreetcn.com/livenews/3221252",
+          "source": "华尔街见闻-快讯",
+          "ranks": [
+            18
+          ],
+          "is_new": false,
+          "appearance_count": 3,
+          "time_info": "[00时13分 ~ 08时33分]"
         },
         {
           "title": "伊朗再现定点暗杀 冲突退回灰色地带",
@@ -70,17 +83,6 @@
           "ranks": [
             22,
             13
-          ],
-          "is_new": false,
-          "appearance_count": 2,
-          "time_info": "[00时13分 ~ 04时46分]"
-        },
-        {
-          "title": "伊拉克特使：一个高级政治与安全代表团已从巴格达抵达伊朗德黑兰。",
-          "url": "https://wallstreetcn.com/livenews/3221252",
-          "source": "华尔街见闻-快讯",
-          "ranks": [
-            18
           ],
           "is_new": false,
           "appearance_count": 2,
@@ -126,7 +128,7 @@
           "ranks": [
             16
           ],
-          "is_new": true,
+          "is_new": false,
           "appearance_count": 1,
           "time_info": "04时46分"
         },
@@ -148,7 +150,7 @@
           "ranks": [
             17
           ],
-          "is_new": true,
+          "is_new": false,
           "appearance_count": 1,
           "time_info": "04时46分"
         },
@@ -159,7 +161,7 @@
           "ranks": [
             24
           ],
-          "is_new": true,
+          "is_new": false,
           "appearance_count": 1,
           "time_info": "04时46分"
         }
@@ -177,8 +179,20 @@
             8
           ],
           "is_new": false,
+          "appearance_count": 3,
+          "time_info": "[00时13分 ~ 08时33分]"
+        },
+        {
+          "title": "美国民主党人批特朗普借对古巴动武转移焦点",
+          "url": "https://flash.jin10.com/detail/20261227034818586800",
+          "source": "金十数据",
+          "ranks": [
+            7,
+            25
+          ],
+          "is_new": false,
           "appearance_count": 2,
-          "time_info": "[00时13分 ~ 04时46分]"
+          "time_info": "[04时46分 ~ 08时33分]"
         },
         {
           "title": "特朗普称将在几周内决定是否「对古巴采取军事行动」，其动机是什么？如战争爆发会影响国际经济吗？",
@@ -192,24 +206,13 @@
           "time_info": "[00时13分 ~ 04时46分]"
         },
         {
-          "title": "美国民主党人批特朗普借对古巴动武转移焦点",
-          "url": "https://flash.jin10.com/detail/20261227034818586800",
-          "source": "金十数据",
-          "ranks": [
-            7
-          ],
-          "is_new": true,
-          "appearance_count": 1,
-          "time_info": "04时46分"
-        },
-        {
           "title": "特朗普权衡对古巴动武之际，美军加油机降落佛罗里达州",
           "url": "https://flash.jin10.com/detail/20261227012335033800",
           "source": "金十数据",
           "ranks": [
             22
           ],
-          "is_new": true,
+          "is_new": false,
           "appearance_count": 1,
           "time_info": "04时46分"
         }
@@ -225,11 +228,12 @@
           "source": "知乎",
           "ranks": [
             3,
-            2
+            2,
+            8
           ],
           "is_new": false,
-          "appearance_count": 2,
-          "time_info": "[00时13分 ~ 04时46分]"
+          "appearance_count": 3,
+          "time_info": "[00时13分 ~ 08时33分]"
         },
         {
           "title": "每次都想对 DeepSeek 说谢谢是什么毛病？",
