@@ -1,23 +1,12 @@
 {
-  "generated_at": "2026-12-27T08:33:47.516592+08:00",
-  "total_titles_processed": 473,
+  "generated_at": "2026-12-27T15:01:16.174174+08:00",
+  "total_titles_processed": 706,
   "failed_sources": [],
   "trends": [
     {
       "keyword_group": "伊朗",
-      "match_count": 14,
+      "match_count": 19,
       "titles": [
-        {
-          "title": "伊通社（IRNA）：伊朗外长阿拉格齐表达了伊朗政府对伊拉克近期局势的关切，并强调了在伊拉克国内保持平静、稳定及国家凝聚力的必要性。",
-          "url": "https://wallstreetcn.com/livenews/3221270",
-          "source": "华尔街见闻-快讯",
-          "ranks": [
-            3
-          ],
-          "is_new": false,
-          "appearance_count": 3,
-          "time_info": "[00时13分 ~ 08时33分]"
-        },
         {
           "title": "伊朗议长称仔细研究过中国“十五五”规划，有不少契合之处",
           "url": "https://original.ifeng.com/c/8zAJeN6oG7N",
@@ -43,6 +32,18 @@
           "time_info": "[00时13分 ~ 08时33分]"
         },
         {
+          "title": "伊通社（IRNA）：伊朗外长阿拉格齐表达了伊朗政府对伊拉克近期局势的关切，并强调了在伊拉克国内保持平静、稳定及国家凝聚力的必要性。",
+          "url": "https://wallstreetcn.com/livenews/3221270",
+          "source": "华尔街见闻-快讯",
+          "ranks": [
+            3,
+            26
+          ],
+          "is_new": false,
+          "appearance_count": 4,
+          "time_info": "[00时13分 ~ 15时01分]"
+        },
+        {
           "title": "伊拉克与伊朗两国外长通话，强调避免局势升级",
           "url": "https://flash.jin10.com/detail/20261226230747729800",
           "source": "金十数据",
@@ -54,16 +55,39 @@
           "time_info": "00时13分"
         },
         {
+          "title": "据伊朗塔斯尼姆通讯社：伊朗海军公共关系部门表示，今天清晨，两艘油轮在无视警告的情况下，违规进入了霍尔木兹海峡以东的禁航区，随后触碰水雷并起火。美国的支持无法保障这些船只的安全。要实现安全通行，必须遵守既定指令和相关规定。",
+          "url": "https://flash.jin10.com/detail/20261227143943810800",
+          "source": "金十数据",
+          "ranks": [
+            3
+          ],
+          "is_new": true,
+          "appearance_count": 1,
+          "time_info": "15时01分"
+        },
+        {
+          "title": "伊朗总统：武装部队预算将增加约13%",
+          "url": "https://flash.jin10.com/detail/20261227143753088800",
+          "source": "金十数据",
+          "ranks": [
+            4
+          ],
+          "is_new": true,
+          "appearance_count": 1,
+          "time_info": "15时01分"
+        },
+        {
           "title": "普京签署总统令征兵28.6万人 伊朗称一天内数艘油轮在霍尔木兹海峡触雷起火 | 环球市场",
           "url": "https://www.cls.cn/detail/2573382",
           "source": "财联社热门",
           "ranks": [
             8,
-            9
+            9,
+            10
           ],
           "is_new": false,
-          "appearance_count": 3,
-          "time_info": "[00时13分 ~ 08时33分]"
+          "appearance_count": 5,
+          "time_info": "[00时13分 ~ 15时01分]"
         },
         {
           "title": "伊拉克特使：一个高级政治与安全代表团已从巴格达抵达伊朗德黑兰。",
@@ -89,6 +113,28 @@
           "time_info": "[00时13分 ~ 04时46分]"
         },
         {
+          "title": "卡利巴夫：通过减少天然气消耗，伊朗人民挫败了敌人强加不合理要求的企图",
+          "url": "https://flash.jin10.com/detail/20261227142859821800",
+          "source": "金十数据",
+          "ranks": [
+            7
+          ],
+          "is_new": true,
+          "appearance_count": 1,
+          "time_info": "15时01分"
+        },
+        {
+          "title": "伊朗总统：明年将不会在汽油和柴油进口上花费一美元",
+          "url": "https://flash.jin10.com/detail/20261227141216887800",
+          "source": "金十数据",
+          "ranks": [
+            10
+          ],
+          "is_new": true,
+          "appearance_count": 1,
+          "time_info": "15时01分"
+        },
+        {
           "title": "伊拉克国家通讯社：伊拉克外长接到伊朗外长电话。",
           "url": "https://flash.jin10.com/detail/20261226220954128800",
           "source": "金十数据",
@@ -98,6 +144,17 @@
           "is_new": false,
           "appearance_count": 1,
           "time_info": "00时13分"
+        },
+        {
+          "title": "据伊朗塔斯尼姆通讯社：伊朗总统前往议会，提交2027财年预算案。",
+          "url": "https://flash.jin10.com/detail/20261227134237084800",
+          "source": "金十数据",
+          "ranks": [
+            12
+          ],
+          "is_new": true,
+          "appearance_count": 1,
+          "time_info": "15时01分"
         },
         {
           "title": "市场消息：伊朗外长阿拉格齐敦促伊拉克各方保持克制并寻求和平对话，并表示伊朗愿提供协助，以促进各方达成共识。",
@@ -169,8 +226,19 @@
     },
     {
       "keyword_group": "特朗普",
-      "match_count": 4,
+      "match_count": 6,
       "titles": [
+        {
+          "title": "特朗普涉古巴表态遭普京智囊反击",
+          "url": "https://www.toutiao.com/trending/7723031292991864875/",
+          "source": "今日头条",
+          "ranks": [
+            4
+          ],
+          "is_new": false,
+          "appearance_count": 2,
+          "time_info": "[15时00分 ~ 15时01分]"
+        },
         {
           "title": "特朗普转发批评纽约地铁文章，提及梁杰财遇袭案",
           "url": "https://news.ifeng.com/c/8zAnAYYqYcv",
@@ -206,6 +274,17 @@
           "time_info": "[00时13分 ~ 04时46分]"
         },
         {
+          "title": "特朗普放话下一个古巴 普京智囊反击",
+          "url": "https://www.baidu.com/s?wd=%E7%89%B9%E6%9C%97%E6%99%AE%E6%94%BE%E8%AF%9D%E4%B8%8B%E4%B8%80%E4%B8%AA%E5%8F%A4%E5%B7%B4+%E6%99%AE%E4%BA%AC%E6%99%BA%E5%9B%8A%E5%8F%8D%E5%87%BB",
+          "source": "百度热搜",
+          "ranks": [
+            24
+          ],
+          "is_new": false,
+          "appearance_count": 2,
+          "time_info": "[15时00分 ~ 15时01分]"
+        },
+        {
           "title": "特朗普权衡对古巴动武之际，美军加油机降落佛罗里达州",
           "url": "https://flash.jin10.com/detail/20261227012335033800",
           "source": "金十数据",
@@ -220,7 +299,7 @@
     },
     {
       "keyword_group": "DeepSeek 梁文锋",
-      "match_count": 2,
+      "match_count": 4,
       "titles": [
         {
           "title": "如何评价 DeepSeek 在 DeepSWE 所得 80 分中有 50 分为假阳性，修正后得分不足 GPT 一半？",
@@ -234,6 +313,28 @@
           "is_new": false,
           "appearance_count": 3,
           "time_info": "[00时13分 ~ 08时33分]"
+        },
+        {
+          "title": "DeepSeek Harness",
+          "url": "https://s.weibo.com/weibo?q=DeepSeek%20Harness&t=31&band_rank=9&Refer=top",
+          "source": "微博",
+          "ranks": [
+            9
+          ],
+          "is_new": false,
+          "appearance_count": 2,
+          "time_info": "[15时00分 ~ 15时01分]"
+        },
+        {
+          "title": "Deepseek Harness",
+          "url": "https://www.baidu.com/s?wd=Deepseek+Harness",
+          "source": "百度热搜",
+          "ranks": [
+            26
+          ],
+          "is_new": false,
+          "appearance_count": 2,
+          "time_info": "[15时00分 ~ 15时01分]"
         },
         {
           "title": "每次都想对 DeepSeek 说谢谢是什么毛病？",
@@ -261,8 +362,8 @@
             13
           ],
           "is_new": false,
-          "appearance_count": 2,
-          "time_info": "[00时13分 ~ 04时46分]"
+          "appearance_count": 4,
+          "time_info": "[00时13分 ~ 15时01分]"
         },
         {
           "title": "OpenAI与Anthropic撕掉普惠面具",
@@ -274,6 +375,23 @@
           "is_new": false,
           "appearance_count": 1,
           "time_info": "00时13分"
+        }
+      ]
+    },
+    {
+      "keyword_group": "谷歌 google gemini",
+      "match_count": 1,
+      "titles": [
+        {
+          "title": "马斯克：Grok 4.8在多个基准测试中的表现都超过了Gemini Neon。不过，如果Neon 2公布的数据准确，我们可能需要3.6T参数的模型才能与Neon 2匹敌。",
+          "url": "https://flash.jin10.com/detail/20261227123536989800",
+          "source": "金十数据",
+          "ranks": [
+            22
+          ],
+          "is_new": true,
+          "appearance_count": 1,
+          "time_info": "15时01分"
         }
       ]
     },
