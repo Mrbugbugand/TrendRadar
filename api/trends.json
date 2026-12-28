@@ -1,12 +1,67 @@
 {
-  "generated_at": "2026-12-28T07:41:43.193381+08:00",
-  "total_titles_processed": 407,
+  "generated_at": "2026-12-28T13:57:13.279038+08:00",
+  "total_titles_processed": 647,
   "failed_sources": [],
   "trends": [
     {
       "keyword_group": "特朗普",
-      "match_count": 15,
+      "match_count": 30,
       "titles": [
+        {
+          "title": "本周重磅日程：美联储纪要、中国PMI、特朗普签署芯片法案的最后期限",
+          "url": "https://wallstreetcn.com/articles/3788982",
+          "source": "华尔街见闻",
+          "ranks": [
+            1
+          ],
+          "is_new": false,
+          "appearance_count": 2,
+          "time_info": "[13时56分 ~ 13时57分]"
+        },
+        {
+          "title": "特朗普改口：严重损害美中关系，我不签",
+          "url": "https://news.ifeng.com/c/8zDRBaZXLUI",
+          "source": "凤凰网",
+          "ranks": [
+            1
+          ],
+          "is_new": false,
+          "appearance_count": 2,
+          "time_info": "[13时56分 ~ 13时57分]"
+        },
+        {
+          "title": "特朗普：所有人都视台湾为中国一部分",
+          "url": "https://www.toutiao.com/trending/7724158536858471972/",
+          "source": "今日头条",
+          "ranks": [
+            2
+          ],
+          "is_new": false,
+          "appearance_count": 2,
+          "time_info": "[13时56分 ~ 13时57分]"
+        },
+        {
+          "title": "特朗普拒签AI芯片出口法案",
+          "url": "https://tieba.baidu.com/hottopic/browse/hottopic?topic_id=28384484&amp;topic_name=%E7%89%B9%E6%9C%97%E6%99%AE%E6%8B%92%E7%AD%BEAI%E8%8A%AF%E7%89%87%E5%87%BA%E5%8F%A3%E6%B3%95%E6%A1%88",
+          "source": "贴吧",
+          "ranks": [
+            2
+          ],
+          "is_new": false,
+          "appearance_count": 2,
+          "time_info": "[13时56分 ~ 13时57分]"
+        },
+        {
+          "title": "特朗普称不会签署芯片管制法案",
+          "url": "https://www.douyin.com/hot/2839517",
+          "source": "抖音",
+          "ranks": [
+            2
+          ],
+          "is_new": false,
+          "appearance_count": 2,
+          "time_info": "[13时56分 ~ 13时57分]"
+        },
         {
           "title": "下周重磅日程：美联储纪要、中国PMI、特朗普签署芯片法案的最后期限",
           "url": "https://wallstreetcn.com/articles/3788982",
@@ -18,6 +73,17 @@
           "is_new": false,
           "appearance_count": 2,
           "time_info": "[03时36分 ~ 07时41分]"
+        },
+        {
+          "title": "6天4变？特朗普“再改口”：不会签署芯片管制法案，但会默许其推进生效",
+          "url": "https://wallstreetcn.com/articles/3789000",
+          "source": "华尔街见闻",
+          "ranks": [
+            3
+          ],
+          "is_new": false,
+          "appearance_count": 2,
+          "time_info": "[13时56分 ~ 13时57分]"
         },
         {
           "title": "胡锡进：古巴危机无论怎么发展，都很可能成为特朗普个人的失败",
@@ -48,7 +114,7 @@
           "ranks": [
             4
           ],
-          "is_new": true,
+          "is_new": false,
           "appearance_count": 1,
           "time_info": "07时41分"
         },
@@ -64,6 +130,61 @@
           "time_info": "03时36分"
         },
         {
+          "title": "特朗普：所有人都视台湾为中国一部分",
+          "url": "https://www.baidu.com/s?wd=%E7%89%B9%E6%9C%97%E6%99%AE%EF%BC%9A%E6%89%80%E6%9C%89%E4%BA%BA%E9%83%BD%E8%A7%86%E5%8F%B0%E6%B9%BE%E4%B8%BA%E4%B8%AD%E5%9B%BD%E4%B8%80%E9%83%A8%E5%88%86",
+          "source": "百度热搜",
+          "ranks": [
+            6
+          ],
+          "is_new": false,
+          "appearance_count": 2,
+          "time_info": "[13时56分 ~ 13时57分]"
+        },
+        {
+          "title": "特朗普拒签《2026 年出口管制现代化法案》，却允许其自动成为法律，意味着什么？释放了什么信号？",
+          "url": "https://www.zhihu.com/question/2120784037061194682",
+          "source": "知乎",
+          "ranks": [
+            6
+          ],
+          "is_new": false,
+          "appearance_count": 2,
+          "time_info": "[13时56分 ~ 13时57分]"
+        },
+        {
+          "title": "特朗普拒签芯片管制法案",
+          "url": "https://www.toutiao.com/trending/7722695119199145513/",
+          "source": "今日头条",
+          "ranks": [
+            7
+          ],
+          "is_new": false,
+          "appearance_count": 2,
+          "time_info": "[13时56分 ~ 13时57分]"
+        },
+        {
+          "title": "小特朗普：作为亿万富翁的儿子，我们是在建筑工地长大的",
+          "url": "https://news.ifeng.com/c/8zDa2VcfgIH",
+          "source": "凤凰网",
+          "ranks": [
+            7
+          ],
+          "is_new": false,
+          "appearance_count": 2,
+          "time_info": "[13时56分 ~ 13时57分]"
+        },
+        {
+          "title": "小特朗普：中国在考虑100年以后，美国政客却往往为了选举犯蠢",
+          "url": "https://news.ifeng.com/c/8zDTZbyK5fJ",
+          "source": "凤凰网",
+          "ranks": [
+            8
+          ],
+          "is_new": false,
+          "appearance_count": 2,
+          "time_info": "[13时56分 ~ 13时57分]"
+        },
+        {
           "title": "特朗普政府会下令对古巴开战吗",
           "url": "https://www.baidu.com/s?wd=%E7%89%B9%E6%9C%97%E6%99%AE%E6%94%BF%E5%BA%9C%E4%BC%9A%E4%B8%8B%E4%BB%A4%E5%AF%B9%E5%8F%A4%E5%B7%B4%E5%BC%80%E6%88%98%E5%90%97",
           "source": "百度热搜",
@@ -75,13 +196,57 @@
           "time_info": "[03时36分 ~ 07时41分]"
         },
         {
+          "title": "特朗普称不会签署芯片管制法案：对美国有害，会严重损害美中关系",
+          "url": "https://m.thepaper.cn/newsDetail_forward_34799835",
+          "source": "澎湃新闻",
+          "ranks": [
+            10
+          ],
+          "is_new": false,
+          "appearance_count": 2,
+          "time_info": "[13时56分 ~ 13时57分]"
+        },
+        {
+          "title": "特朗普拒签芯片管制法案",
+          "url": "https://search.bilibili.com/all?keyword=%E7%89%B9%E6%9C%97%E6%99%AE%E6%8B%92%E7%AD%BE%E8%8A%AF%E7%89%87%E7%AE%A1%E5%88%B6%E6%B3%95%E6%A1%88",
+          "source": "bilibili 热搜",
+          "ranks": [
+            10
+          ],
+          "is_new": false,
+          "appearance_count": 2,
+          "time_info": "[13时56分 ~ 13时57分]"
+        },
+        {
+          "title": "特朗普披露拒签芯片管制法案原因",
+          "url": "https://www.toutiao.com/trending/7724134869273415204/",
+          "source": "今日头条",
+          "ranks": [
+            27
+          ],
+          "is_new": false,
+          "appearance_count": 2,
+          "time_info": "[13时56分 ~ 13时57分]"
+        },
+        {
+          "title": "特朗普拒签芯片管制法案",
+          "url": "https://s.weibo.com/weibo?q=%23%E7%89%B9%E6%9C%97%E6%99%AE%E6%8B%92%E7%AD%BE%E8%8A%AF%E7%89%87%E7%AE%A1%E5%88%B6%E6%B3%95%E6%A1%88%23&t=31&band_rank=28&Refer=top",
+          "source": "微博",
+          "ranks": [
+            28
+          ],
+          "is_new": false,
+          "appearance_count": 2,
+          "time_info": "[13时56分 ~ 13时57分]"
+        },
+        {
           "title": "特朗普称古巴拥有并正在生产导弹和无人机",
           "url": "https://wallstreetcn.com/livenews/3221350",
           "source": "华尔街见闻-快讯",
           "ranks": [
             13
           ],
-          "is_new": true,
+          "is_new": false,
           "appearance_count": 1,
           "time_info": "07时41分"
         },
@@ -103,7 +268,7 @@
           "ranks": [
             14
           ],
-          "is_new": true,
+          "is_new": false,
           "appearance_count": 1,
           "time_info": "07时41分"
         },
@@ -125,7 +290,7 @@
           "ranks": [
             15
           ],
-          "is_new": true,
+          "is_new": false,
           "appearance_count": 1,
           "time_info": "07时41分"
         },
@@ -136,7 +301,7 @@
           "ranks": [
             16
           ],
-          "is_new": true,
+          "is_new": false,
           "appearance_count": 1,
           "time_info": "07时41分"
         },
@@ -147,7 +312,7 @@
           "ranks": [
             22
           ],
-          "is_new": true,
+          "is_new": false,
           "appearance_count": 1,
           "time_info": "07时41分"
         },
@@ -158,7 +323,7 @@
           "ranks": [
             27
           ],
-          "is_new": true,
+          "is_new": false,
           "appearance_count": 1,
           "time_info": "07时41分"
         },
@@ -169,7 +334,7 @@
           "ranks": [
             29
           ],
-          "is_new": true,
+          "is_new": false,
           "appearance_count": 1,
           "time_info": "07时41分"
         }
@@ -177,8 +342,19 @@
     },
     {
       "keyword_group": "伊朗",
-      "match_count": 8,
+      "match_count": 11,
       "titles": [
+        {
+          "title": "贝森特“祝贺”：伊朗货币成为今年全球最弱货币",
+          "url": "https://news.ifeng.com/c/8zDcrI61jd9",
+          "source": "凤凰网",
+          "ranks": [
+            2
+          ],
+          "is_new": false,
+          "appearance_count": 2,
+          "time_info": "[13时56分 ~ 13时57分]"
+        },
         {
           "title": "一年内食品价格翻倍，新年来临之际伊朗人的餐桌却缩水了",
           "url": "https://original.ifeng.com/c/8zCVDGoxViB",
@@ -224,6 +400,17 @@
           "time_info": "03时36分"
         },
         {
+          "title": "伊朗称霍尔木兹海峡以东有3艘油轮触雷起火",
+          "url": "https://flash.jin10.com/detail/20261228130438725800",
+          "source": "金十数据",
+          "ranks": [
+            15
+          ],
+          "is_new": true,
+          "appearance_count": 1,
+          "time_info": "13时57分"
+        },
+        {
           "title": "纽约时报：美国空军秘密报告揭露对伊朗战争初期准备不足",
           "url": "https://flash.jin10.com/detail/20261228010307347800",
           "source": "金十数据",
@@ -266,13 +453,35 @@
           "is_new": false,
           "appearance_count": 1,
           "time_info": "03时36分"
+        },
+        {
+          "title": "伊朗称击落一架美军MQM-170无人机",
+          "url": "https://wallstreetcn.com/livenews/3221465",
+          "source": "华尔街见闻-快讯",
+          "ranks": [
+            29
+          ],
+          "is_new": true,
+          "appearance_count": 1,
+          "time_info": "13时57分"
         }
       ]
     },
     {
       "keyword_group": "DeepSeek 梁文锋",
-      "match_count": 1,
+      "match_count": 4,
       "titles": [
+        {
+          "title": "DeepSeek研究员自曝将失业",
+          "url": "https://s.weibo.com/weibo?q=DeepSeek%E7%A0%94%E7%A9%B6%E5%91%98%E8%87%AA%E6%9B%9D%E5%B0%86%E5%A4%B1%E4%B8%9A&t=31&band_rank=4&Refer=top",
+          "source": "微博",
+          "ranks": [
+            4
+          ],
+          "is_new": false,
+          "appearance_count": 2,
+          "time_info": "[13时56分 ~ 13时57分]"
+        },
         {
           "title": "DeepSeek Harness 0.4.0 首个候选版本发布，新增会话全文搜索等，哪些亮点值得关注？",
           "url": "https://www.zhihu.com/question/2120502745593671812",
@@ -283,13 +492,68 @@
           "is_new": false,
           "appearance_count": 2,
           "time_info": "[03时36分 ~ 07时41分]"
+        },
+        {
+          "title": "华尔街为何没出DeepSeek？",
+          "url": "https://wallstreetcn.com/articles/3789001",
+          "source": "华尔街见闻",
+          "ranks": [
+            10
+          ],
+          "is_new": false,
+          "appearance_count": 2,
+          "time_info": "[13时56分 ~ 13时57分]"
+        },
+        {
+          "title": "DeepSeek研究员称不能大睡",
+          "url": "https://s.weibo.com/weibo?q=DeepSeek%E7%A0%94%E7%A9%B6%E5%91%98%E7%A7%B0%E4%B8%8D%E8%83%BD%E5%A4%A7%E7%9D%A1&t=31&band_rank=27&Refer=top",
+          "source": "微博",
+          "ranks": [
+            27
+          ],
+          "is_new": false,
+          "appearance_count": 2,
+          "time_info": "[13时56分 ~ 13时57分]"
         }
       ]
     },
     {
       "keyword_group": "chatgpt openai",
-      "match_count": 1,
+      "match_count": 4,
       "titles": [
+        {
+          "title": "据悉OpenAI的营收增速已经放缓 Q4业绩未达目标",
+          "url": "https://flash.jin10.com/detail/20261228131127773800",
+          "source": "金十数据",
+          "ranks": [
+            10
+          ],
+          "is_new": true,
+          "appearance_count": 1,
+          "time_info": "13时57分"
+        },
+        {
+          "title": "据英国金融时报，OpenAI营收增长放缓，落后于自设的四季度目标。",
+          "url": "https://wallstreetcn.com/livenews/3221501",
+          "source": "华尔街见闻-快讯",
+          "ranks": [
+            11
+          ],
+          "is_new": true,
+          "appearance_count": 1,
+          "time_info": "13时57分"
+        },
+        {
+          "title": "据英国金融时报：知情人士透露，OpenAI的营收增速已经放缓，第四季度业绩未能达到其目标。",
+          "url": "https://flash.jin10.com/detail/20261228130621098800",
+          "source": "金十数据",
+          "ranks": [
+            14
+          ],
+          "is_new": true,
+          "appearance_count": 1,
+          "time_info": "13时57分"
+        },
         {
           "title": "如何看待 OpenAI 连发 8 篇数学手稿，声称通过新的上同调理论证明完整 BSD 猜想？",
           "url": "https://www.zhihu.com/question/2120539458550358185",
@@ -304,6 +568,40 @@
       ]
     },
     {
+      "keyword_group": "金价",
+      "match_count": 1,
+      "titles": [
+        {
+          "title": "金价大幅回落 水贝柜台前人挤人",
+          "url": "https://www.toutiao.com/trending/7723546135708647460/",
+          "source": "今日头条",
+          "ranks": [
+            20
+          ],
+          "is_new": false,
+          "appearance_count": 2,
+          "time_info": "[13时56分 ~ 13时57分]"
+        }
+      ]
+    },
+    {
+      "keyword_group": "美债",
+      "match_count": 1,
+      "titles": [
+        {
+          "title": "财报真空叠加1830亿美元美债拍卖，美股收官周面临流动性考验",
+          "url": "https://flash.jin10.com/detail/20261228130436258800",
+          "source": "金十数据",
+          "ranks": [
+            16
+          ],
+          "is_new": true,
+          "appearance_count": 1,
+          "time_info": "13时57分"
+        }
+      ]
+    },
+    {
       "keyword_group": "美股",
       "match_count": 1,
       "titles": [
@@ -314,7 +612,7 @@
           "ranks": [
             1
           ],
-          "is_new": true,
+          "is_new": false,
           "appearance_count": 1,
           "time_info": "07时41分"
         }
@@ -331,7 +629,7 @@
           "ranks": [
             25
           ],
-          "is_new": true,
+          "is_new": false,
           "appearance_count": 1,
           "time_info": "07时41分"
         }
