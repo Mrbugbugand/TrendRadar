@@ -1,11 +1,11 @@
 {
-  "generated_at": "2026-12-30T01:07:04.538307+08:00",
-  "total_titles_processed": 310,
+  "generated_at": "2026-12-30T07:25:29.908625+08:00",
+  "total_titles_processed": 423,
   "failed_sources": [],
   "trends": [
     {
       "keyword_group": "特朗普",
-      "match_count": 11,
+      "match_count": 15,
       "titles": [
         {
           "title": "特朗普威胁古巴“并未结束”",
@@ -15,8 +15,8 @@
             2
           ],
           "is_new": false,
-          "appearance_count": 2,
-          "time_info": "[01时06分 ~ 01时07分]"
+          "appearance_count": 3,
+          "time_info": "[01时06分 ~ 07时25分]"
         },
         {
           "title": "美国打击古巴后，遭特朗普裁撤的美国之音紧急召回西语记者",
@@ -26,8 +26,19 @@
             5
           ],
           "is_new": false,
-          "appearance_count": 2,
-          "time_info": "[01时06分 ~ 01时07分]"
+          "appearance_count": 3,
+          "time_info": "[01时06分 ~ 07时25分]"
+        },
+        {
+          "title": "特朗普高级顾问库什纳：Affinity Partners（库什纳创立的私募股权公司）从未考察、评估或考虑过任何在古巴的投资。",
+          "url": "https://flash.jin10.com/detail/20261230065155806800",
+          "source": "金十数据",
+          "ranks": [
+            5
+          ],
+          "is_new": true,
+          "appearance_count": 1,
+          "time_info": "07时25分"
         },
         {
           "title": "在特朗普眼里，古巴已经沦为转移矛盾的“流量耗材”",
@@ -37,19 +48,8 @@
             7
           ],
           "is_new": false,
-          "appearance_count": 2,
-          "time_info": "[01时06分 ~ 01时07分]"
-        },
-        {
-          "title": "赖清德炮轰特朗普是假把式还是真翻脸",
-          "url": "https://www.toutiao.com/trending/7724652436845249051/",
-          "source": "今日头条",
-          "ranks": [
-            8
-          ],
-          "is_new": false,
-          "appearance_count": 2,
-          "time_info": "[01时06分 ~ 01时07分]"
+          "appearance_count": 3,
+          "time_info": "[01时06分 ~ 07时25分]"
         },
         {
           "title": "特朗普称已干掉“两个半伊朗政权”",
@@ -59,8 +59,20 @@
             8
           ],
           "is_new": false,
-          "appearance_count": 2,
-          "time_info": "[01时06分 ~ 01时07分]"
+          "appearance_count": 3,
+          "time_info": "[01时06分 ~ 07时25分]"
+        },
+        {
+          "title": "赖清德炮轰特朗普是假把式还是真翻脸",
+          "url": "https://www.toutiao.com/trending/7724652436845249051/",
+          "source": "今日头条",
+          "ranks": [
+            8,
+            17
+          ],
+          "is_new": false,
+          "appearance_count": 3,
+          "time_info": "[01时06分 ~ 07时25分]"
         },
         {
           "title": "特朗普把台湾放进括号里",
@@ -70,8 +82,8 @@
             11
           ],
           "is_new": false,
-          "appearance_count": 2,
-          "time_info": "[01时06分 ~ 01时07分]"
+          "appearance_count": 3,
+          "time_info": "[01时06分 ~ 07时25分]"
         },
         {
           "title": "特朗普谈拒签芯片管制法案原因",
@@ -81,8 +93,8 @@
             12
           ],
           "is_new": false,
-          "appearance_count": 2,
-          "time_info": "[01时06分 ~ 01时07分]"
+          "appearance_count": 3,
+          "time_info": "[01时06分 ~ 07时25分]"
         },
         {
           "title": "特朗普已对古巴发动“精准打击”",
@@ -92,8 +104,8 @@
             19
           ],
           "is_new": false,
-          "appearance_count": 2,
-          "time_info": "[01时06分 ~ 01时07分]"
+          "appearance_count": 3,
+          "time_info": "[01时06分 ~ 07时25分]"
         },
         {
           "title": "古巴没多少石油特朗普为何还要动手",
@@ -107,13 +119,24 @@
           "time_info": "[01时06分 ~ 01时07分]"
         },
         {
+          "title": "美国法官裁定付费优先获取特朗普帖文或违宪",
+          "url": "https://flash.jin10.com/detail/20261230061807015800",
+          "source": "金十数据",
+          "ranks": [
+            12
+          ],
+          "is_new": true,
+          "appearance_count": 1,
+          "time_info": "07时25分"
+        },
+        {
           "title": "美国参议员桑德斯：特朗普每天在伊朗的非法战争上花费20亿美元。据估计，这场战争的总成本将超过1万亿美元。与其投资更多的炸弹和无休止的战争，我有个更好的主意：让我们在国内建造更多的住房、学校和医院。",
           "url": "https://flash.jin10.com/detail/20261230003042330800",
           "source": "金十数据",
           "ranks": [
             14
           ],
-          "is_new": true,
+          "is_new": false,
           "appearance_count": 1,
           "time_info": "01时07分"
         },
@@ -124,15 +147,122 @@
           "ranks": [
             21
           ],
-          "is_new": true,
+          "is_new": false,
           "appearance_count": 1,
           "time_info": "01时07分"
+        },
+        {
+          "title": "报道：特朗普曾获以色列情报指古巴无人机构成威胁",
+          "url": "https://wallstreetcn.com/livenews/3222836",
+          "source": "华尔街见闻-快讯",
+          "ranks": [
+            22
+          ],
+          "is_new": true,
+          "appearance_count": 1,
+          "time_info": "07时25分"
+        },
+        {
+          "title": "报道：特朗普曾获以色列情报称伊朗向古巴提供无人机",
+          "url": "https://flash.jin10.com/detail/20261230054832908800",
+          "source": "金十数据",
+          "ranks": [
+            24
+          ],
+          "is_new": true,
+          "appearance_count": 1,
+          "time_info": "07时25分"
+        }
+      ]
+    },
+    {
+      "keyword_group": "美股",
+      "match_count": 7,
+      "titles": [
+        {
+          "title": "美袭古巴冲击“圣诞行情”，美股三大指数收跌，芯片股逆势收涨，美元走强，大宗商品承压",
+          "url": "https://wallstreetcn.com/articles/3789038",
+          "source": "华尔街见闻",
+          "ranks": [
+            2,
+            1
+          ],
+          "is_new": false,
+          "appearance_count": 3,
+          "time_info": "[01时06分 ~ 07时25分]"
+        },
+        {
+          "title": "美股网安巨头再冲历史新高 欧股剑指八连涨 | 今夜看点",
+          "url": "https://www.cls.cn/detail/2576173",
+          "source": "财联社热门",
+          "ranks": [
+            9,
+            10
+          ],
+          "is_new": false,
+          "appearance_count": 3,
+          "time_info": "[01时06分 ~ 07时25分]"
+        },
+        {
+          "title": "【早报】深夜全线走弱，美股、原油、黄金齐跌；2027年“国补”政策来了；事关央企稳市，国资委重磅发声",
+          "url": "https://www.cls.cn/detail/2576325",
+          "source": "财联社热门",
+          "ranks": [
+            13
+          ],
+          "is_new": true,
+          "appearance_count": 1,
+          "time_info": "07时25分"
+        },
+        {
+          "title": "周二（12月29日）纽约尾盘，现货黄金跌1.4%，报3543.31美元/盎司，亚太盘初以来平缓地上扬、北京时间16:40刷新日高至3624.10美元，美股开盘以来显著下跌。 现货白银跌1.73%，报41.1735美元/盎司，全天冲高回落、16:42刷新日高至42.9568美元。 COMEX铜期货跌0.28%，报5.4380美元/磅。 在美股时段交易的费城金银指数收跌1.79%，原材料指数收跌0.34%，金属与矿业指数收跌0.10%。 在全球市场全天交易的纽约证交所ARCA金矿开采商指数跌1.69%，报2196.23点，亚太盘初至美股开盘维持微幅下跌状态——窄幅震荡于2230点上方，之后显著扩大跌幅。",
+          "url": "https://wallstreetcn.com/livenews/3222842",
+          "source": "华尔街见闻-快讯",
+          "ranks": [
+            17
+          ],
+          "is_new": true,
+          "appearance_count": 1,
+          "time_info": "07时25分"
+        },
+        {
+          "title": "美股连续第二日收跌 AI交易再遭冲击",
+          "url": "https://www.toutiao.com/trending/7724861178370854415/",
+          "source": "今日头条",
+          "ranks": [
+            26
+          ],
+          "is_new": true,
+          "appearance_count": 1,
+          "time_info": "07时25分"
+        },
+        {
+          "title": "黄金ETF、布油基金收跌超1.4%，领跌美股大类资产类ETF",
+          "url": "https://wallstreetcn.com/livenews/3222828",
+          "source": "华尔街见闻-快讯",
+          "ranks": [
+            29
+          ],
+          "is_new": true,
+          "appearance_count": 1,
+          "time_info": "07时25分"
+        },
+        {
+          "title": "周二（12月29日），美股行业ETF普遍收跌，半导体ETF跌1.68%，全球科技股指数ETF、全球航空业ETF、科技行业ETF至多跌0.76%，医疗业ETF涨0.21%，能源业ETF涨1.3%。 标普500指数的11个板块中，电信板块收跌1.16%，房地产板块跌0.78%，信息技术/科技板块跌0.67%，能源板块涨1.26%。 所有成分股中，美光科技、Reddit、泰瑞达、优步领跌，莫德纳领涨，Fortinet、思科、派拓网络PANW等五只成分股创历史新高。",
+          "url": "https://wallstreetcn.com/livenews/3222827",
+          "source": "华尔街见闻-快讯",
+          "ranks": [
+            30
+          ],
+          "is_new": true,
+          "appearance_count": 1,
+          "time_info": "07时25分"
         }
       ]
     },
     {
       "keyword_group": "伊朗",
-      "match_count": 5,
+      "match_count": 7,
       "titles": [
         {
           "title": "伊朗外交部：伊朗外长阿拉格齐本周与伊拉克外长福阿德·侯赛因进行了第二次电话交谈。双方讨论了地区最新事态发展及部分双边议题。两国外长还就伊拉克国内最新进展交换了意见。",
@@ -141,7 +271,7 @@
           "ranks": [
             4
           ],
-          "is_new": true,
+          "is_new": false,
           "appearance_count": 1,
           "time_info": "01时07分"
         },
@@ -152,7 +282,7 @@
           "ranks": [
             12
           ],
-          "is_new": true,
+          "is_new": false,
           "appearance_count": 1,
           "time_info": "01时07分"
         },
@@ -163,7 +293,7 @@
           "ranks": [
             20
           ],
-          "is_new": true,
+          "is_new": false,
           "appearance_count": 1,
           "time_info": "01时07分"
         },
@@ -174,7 +304,7 @@
           "ranks": [
             22
           ],
-          "is_new": true,
+          "is_new": false,
           "appearance_count": 1,
           "time_info": "01时07分"
         },
@@ -185,37 +315,70 @@
           "ranks": [
             24
           ],
-          "is_new": true,
+          "is_new": false,
           "appearance_count": 1,
           "time_info": "01时07分"
+        },
+        {
+          "title": "美国财长贝森特：美国财政部与泰国官员合作叫停相关航班，使得在泰国普吉岛度假的伊朗伊斯兰革命卫队成员、家属及协助者滞留当地。",
+          "url": "https://flash.jin10.com/detail/20261230054523370800",
+          "source": "金十数据",
+          "ranks": [
+            25
+          ],
+          "is_new": true,
+          "appearance_count": 1,
+          "time_info": "07时25分"
+        },
+        {
+          "title": "伊朗外交部发言人警告称，若韩国参与美国制造的危机，将承担危险后果的责任。",
+          "url": "https://wallstreetcn.com/livenews/3222830",
+          "source": "华尔街见闻-快讯",
+          "ranks": [
+            27
+          ],
+          "is_new": true,
+          "appearance_count": 1,
+          "time_info": "07时25分"
         }
       ]
     },
     {
-      "keyword_group": "美股",
-      "match_count": 2,
+      "keyword_group": "美债",
+      "match_count": 3,
       "titles": [
         {
-          "title": "美袭古巴冲击“圣诞行情”，美股三大指数收跌，芯片股逆势收涨，美元走强，大宗商品承压",
-          "url": "https://wallstreetcn.com/articles/3789038",
+          "title": "AI担忧与美债收益率双重施压，标普500年内首次“死亡交叉”，网络安全股普涨，黄金两连跌",
+          "url": "https://wallstreetcn.com/articles/3789121",
           "source": "华尔街见闻",
           "ranks": [
-            2
+            4
+          ],
+          "is_new": true,
+          "appearance_count": 1,
+          "time_info": "07时25分"
+        },
+        {
+          "title": "古巴局势扰动，美股半导体指数跌1%，量子计算股上涨，金油齐涨，美债下挫",
+          "url": "https://wallstreetcn.com/articles/3789121",
+          "source": "华尔街见闻",
+          "ranks": [
+            7
           ],
           "is_new": false,
           "appearance_count": 2,
           "time_info": "[01时06分 ~ 01时07分]"
         },
         {
-          "title": "美股网安巨头再冲历史新高 欧股剑指八连涨 | 今夜看点",
-          "url": "https://www.cls.cn/detail/2576173",
+          "title": "美股收盘：三大指数连续第二日收跌 AI交易再遭冲击 美债收益率升破5%",
+          "url": "https://www.cls.cn/detail/2576307",
           "source": "财联社热门",
           "ranks": [
-            9
+            8
           ],
-          "is_new": false,
-          "appearance_count": 2,
-          "time_info": "[01时06分 ~ 01时07分]"
+          "is_new": true,
+          "appearance_count": 1,
+          "time_info": "07时25分"
         }
       ]
     },
@@ -228,11 +391,12 @@
           "url": "https://www.zhihu.com/question/2120922892573660117",
           "source": "知乎",
           "ranks": [
-            19
+            19,
+            14
           ],
           "is_new": false,
-          "appearance_count": 2,
-          "time_info": "[01时06分 ~ 01时07分]"
+          "appearance_count": 3,
+          "time_info": "[01时06分 ~ 07时25分]"
         }
       ]
     },
@@ -248,25 +412,8 @@
             11
           ],
           "is_new": false,
-          "appearance_count": 2,
-          "time_info": "[01时06分 ~ 01时07分]"
-        }
-      ]
-    },
-    {
-      "keyword_group": "美债",
-      "match_count": 1,
-      "titles": [
-        {
-          "title": "古巴局势扰动，美股半导体指数跌1%，量子计算股上涨，金油齐涨，美债下挫",
-          "url": "https://wallstreetcn.com/articles/3789121",
-          "source": "华尔街见闻",
-          "ranks": [
-            7
-          ],
-          "is_new": false,
-          "appearance_count": 2,
-          "time_info": "[01时06分 ~ 01时07分]"
+          "appearance_count": 3,
+          "time_info": "[01时06分 ~ 07时25分]"
         }
       ]
     }
