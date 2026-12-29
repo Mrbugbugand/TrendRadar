@@ -1,11 +1,11 @@
 {
-  "generated_at": "2026-12-29T00:16:49.824765+08:00",
-  "total_titles_processed": 311,
+  "generated_at": "2026-12-29T09:03:41.364576+08:00",
+  "total_titles_processed": 489,
   "failed_sources": [],
   "trends": [
     {
       "keyword_group": "特朗普",
-      "match_count": 52,
+      "match_count": 65,
       "titles": [
         {
           "title": "美军对古巴实施“精准打击”！哈瓦那港军事设施遭摧毁，特朗普称行动“完全成功”“不会再次打击”",
@@ -15,19 +15,68 @@
             1
           ],
           "is_new": false,
-          "appearance_count": 1,
-          "time_info": "00时16分"
+          "appearance_count": 2,
+          "time_info": "[00时16分 ~ 09时03分]"
+        },
+        {
+          "title": "美国总统特朗普称对古巴的打击完全成功，所有进攻性武器均已被摧毁，有哪些信息值得关注？",
+          "url": "https://www.zhihu.com/question/2120901671320666347",
+          "source": "知乎",
+          "ranks": [
+            1,
+            2
+          ],
+          "is_new": false,
+          "appearance_count": 2,
+          "time_info": "[00时16分 ~ 09时03分]"
+        },
+        {
+          "title": "特朗普已对古巴发动“精准打击”",
+          "url": "https://tieba.baidu.com/hottopic/browse/hottopic?topic_id=28384540&amp;topic_name=%E7%89%B9%E6%9C%97%E6%99%AE%E5%B7%B2%E5%AF%B9%E5%8F%A4%E5%B7%B4%E5%8F%91%E5%8A%A8%E2%80%9C%E7%B2%BE%E5%87%86%E6%89%93%E5%87%BB%E2%80%9D",
+          "source": "贴吧",
+          "ranks": [
+            3,
+            1
+          ],
+          "is_new": false,
+          "appearance_count": 2,
+          "time_info": "[00时16分 ~ 09时03分]"
         },
         {
           "title": "特朗普称美军已对古巴发动精确打击",
           "url": "https://m.thepaper.cn/newsDetail_forward_34802212",
           "source": "澎湃新闻",
           "ranks": [
-            1
+            1,
+            4
           ],
           "is_new": false,
-          "appearance_count": 1,
-          "time_info": "00时16分"
+          "appearance_count": 2,
+          "time_info": "[00时16分 ~ 09时03分]"
+        },
+        {
+          "title": "美古关系骤然紧张！古巴宣布与美国断交、誓言军事回击，特朗普威胁追加打击",
+          "url": "https://wallstreetcn.com/articles/3789045",
+          "source": "华尔街见闻",
+          "ranks": [
+            5,
+            4
+          ],
+          "is_new": false,
+          "appearance_count": 2,
+          "time_info": "[00时16分 ~ 09时03分]"
+        },
+        {
+          "title": "美国打击古巴，古巴宣布将予以军事回应，特朗普称或发动更多军事打击，以古巴的军事力量能撑多久？",
+          "url": "https://www.zhihu.com/question/2120904374054675917",
+          "source": "知乎",
+          "ranks": [
+            4,
+            5
+          ],
+          "is_new": false,
+          "appearance_count": 2,
+          "time_info": "[00时16分 ~ 09时03分]"
         },
         {
           "title": "特朗普称美军已对古巴发动精确打击",
@@ -52,20 +101,20 @@
           "time_info": "00时16分"
         },
         {
-          "title": "美国多名国会议员批评特朗普政府军事打击古巴",
-          "url": "https://wallstreetcn.com/livenews/3221964",
-          "source": "华尔街见闻-快讯",
+          "title": "实时更新丨特朗普决定军事打击古巴内幕曝光",
+          "url": "https://news.ifeng.com/loc/timeline/event/8zE00zrtypy",
+          "source": "凤凰网",
           "ranks": [
             1
           ],
-          "is_new": false,
+          "is_new": true,
           "appearance_count": 1,
-          "time_info": "00时16分"
+          "time_info": "09时03分"
         },
         {
-          "title": "美国总统特朗普称对古巴的打击完全成功，所有进攻性武器均已被摧毁，有哪些信息值得关注？",
-          "url": "https://www.zhihu.com/question/2120901671320666347",
-          "source": "知乎",
+          "title": "美国多名国会议员批评特朗普政府军事打击古巴",
+          "url": "https://wallstreetcn.com/livenews/3221964",
+          "source": "华尔街见闻-快讯",
           "ranks": [
             1
           ],
@@ -96,6 +145,17 @@
           "time_info": "00时16分"
         },
         {
+          "title": "特朗普还没下令，又有人押中了美军空袭古巴",
+          "url": "https://news.ifeng.com/c/8zF9A8xdp7t",
+          "source": "凤凰网",
+          "ranks": [
+            2
+          ],
+          "is_new": true,
+          "appearance_count": 1,
+          "time_info": "09时03分"
+        },
+        {
           "title": "美国多名国会议员批评特朗普政府军事打击古巴",
           "url": "https://flash.jin10.com/detail/20261229000508833800",
           "source": "金十数据",
@@ -118,42 +178,9 @@
           "time_info": "00时16分"
         },
         {
-          "title": "特朗普已对古巴发动“精准打击”",
-          "url": "https://tieba.baidu.com/hottopic/browse/hottopic?topic_id=28384540&amp;topic_name=%E7%89%B9%E6%9C%97%E6%99%AE%E5%B7%B2%E5%AF%B9%E5%8F%A4%E5%B7%B4%E5%8F%91%E5%8A%A8%E2%80%9C%E7%B2%BE%E5%87%86%E6%89%93%E5%87%BB%E2%80%9D",
-          "source": "贴吧",
-          "ranks": [
-            3
-          ],
-          "is_new": false,
-          "appearance_count": 1,
-          "time_info": "00时16分"
-        },
-        {
-          "title": "中方回应特朗普称台湾为中国一部分",
-          "url": "https://www.toutiao.com/trending/7723946394256261174/",
-          "source": "今日头条",
-          "ranks": [
-            4
-          ],
-          "is_new": false,
-          "appearance_count": 1,
-          "time_info": "00时16分"
-        },
-        {
           "title": "6天4变？特朗普“再改口”：不会签署芯片管制法案，但会默许其推进生效",
           "url": "https://wallstreetcn.com/articles/3789000",
           "source": "华尔街见闻",
-          "ranks": [
-            4
-          ],
-          "is_new": false,
-          "appearance_count": 1,
-          "time_info": "00时16分"
-        },
-        {
-          "title": "特朗普称不会签署芯片管制法案：对美国有害，会严重损害美中关系",
-          "url": "https://m.thepaper.cn/newsDetail_forward_34799835",
-          "source": "澎湃新闻",
           "ranks": [
             4
           ],
@@ -173,26 +200,118 @@
           "time_info": "00时16分"
         },
         {
-          "title": "美国打击古巴，古巴宣布将予以军事回应，特朗普称或发动更多军事打击，以古巴的军事力量能撑多久？",
-          "url": "https://www.zhihu.com/question/2120904374054675917",
-          "source": "知乎",
-          "ranks": [
-            4
-          ],
-          "is_new": false,
-          "appearance_count": 1,
-          "time_info": "00时16分"
-        },
-        {
-          "title": "美古关系骤然紧张！古巴宣布与美国断交、誓言军事回击，特朗普威胁追加打击",
-          "url": "https://wallstreetcn.com/articles/3789045",
-          "source": "华尔街见闻",
+          "title": "特朗普把台湾放进括号里",
+          "url": "https://www.toutiao.com/trending/7724502966199242291/",
+          "source": "今日头条",
           "ranks": [
             5
           ],
-          "is_new": false,
+          "is_new": true,
           "appearance_count": 1,
-          "time_info": "00时16分"
+          "time_info": "09时03分"
+        },
+        {
+          "title": "特朗普称对古巴军事目标已达成",
+          "url": "https://search.bilibili.com/all?keyword=%E7%89%B9%E6%9C%97%E6%99%AE%E7%A7%B0%E5%AF%B9%E5%8F%A4%E5%B7%B4%E5%86%9B%E4%BA%8B%E7%9B%AE%E6%A0%87%E5%B7%B2%E8%BE%BE%E6%88%90",
+          "source": "bilibili 热搜",
+          "ranks": [
+            5
+          ],
+          "is_new": true,
+          "appearance_count": 1,
+          "time_info": "09时03分"
+        },
+        {
+          "title": "特朗普称不会签署芯片管制法案：对美国有害，会严重损害美中关系",
+          "url": "https://m.thepaper.cn/newsDetail_forward_34799835",
+          "source": "澎湃新闻",
+          "ranks": [
+            4,
+            9
+          ],
+          "is_new": false,
+          "appearance_count": 2,
+          "time_info": "[00时16分 ~ 09时03分]"
+        },
+        {
+          "title": "中方回应特朗普称台湾为中国一部分",
+          "url": "https://www.toutiao.com/trending/7723946394256261174/",
+          "source": "今日头条",
+          "ranks": [
+            4,
+            15
+          ],
+          "is_new": false,
+          "appearance_count": 2,
+          "time_info": "[00时16分 ~ 09时03分]"
+        },
+        {
+          "title": "小特朗普：作为亿万富翁的儿子，我们是在建筑工地长大的",
+          "url": "https://news.ifeng.com/c/8zDa2VcfgIH",
+          "source": "凤凰网",
+          "ranks": [
+            8
+          ],
+          "is_new": false,
+          "appearance_count": 2,
+          "time_info": "[00时16分 ~ 09时03分]"
+        },
+        {
+          "title": "小特朗普：中国在考虑100年以后，美国政客却往往为了选举犯蠢",
+          "url": "https://news.ifeng.com/c/8zDTZbyK5fJ",
+          "source": "凤凰网",
+          "ranks": [
+            9
+          ],
+          "is_new": false,
+          "appearance_count": 2,
+          "time_info": "[00时16分 ~ 09时03分]"
+        },
+        {
+          "title": "特朗普把台湾放进括号里，民进党“吓跪”了",
+          "url": "https://news.ifeng.com/c/8zEDJYo3p11",
+          "source": "凤凰网",
+          "ranks": [
+            10
+          ],
+          "is_new": false,
+          "appearance_count": 2,
+          "time_info": "[00时16分 ~ 09时03分]"
+        },
+        {
+          "title": "特朗普称对古巴的打击“完全成功”",
+          "url": "https://www.baidu.com/s?wd=%E7%89%B9%E6%9C%97%E6%99%AE%E7%A7%B0%E5%AF%B9%E5%8F%A4%E5%B7%B4%E7%9A%84%E6%89%93%E5%87%BB%E2%80%9C%E5%AE%8C%E5%85%A8%E6%88%90%E5%8A%9F%E2%80%9D",
+          "source": "百度热搜",
+          "ranks": [
+            13,
+            26
+          ],
+          "is_new": false,
+          "appearance_count": 2,
+          "time_info": "[00时16分 ~ 09时03分]"
+        },
+        {
+          "title": "特朗普拒签AI芯片出口法案",
+          "url": "https://tieba.baidu.com/hottopic/browse/hottopic?topic_id=28384484&amp;topic_name=%E7%89%B9%E6%9C%97%E6%99%AE%E6%8B%92%E7%AD%BEAI%E8%8A%AF%E7%89%87%E5%87%BA%E5%8F%A3%E6%B3%95%E6%A1%88",
+          "source": "贴吧",
+          "ranks": [
+            15
+          ],
+          "is_new": false,
+          "appearance_count": 2,
+          "time_info": "[00时16分 ~ 09时03分]"
+        },
+        {
+          "title": "特朗普称有机会“解放古巴”，古巴国家主席：绝不会投降",
+          "url": "https://m.thepaper.cn/newsDetail_forward_34801428",
+          "source": "澎湃新闻",
+          "ranks": [
+            17,
+            20
+          ],
+          "is_new": false,
+          "appearance_count": 2,
+          "time_info": "[00时16分 ~ 09时03分]"
         },
         {
           "title": "本周重磅日程：美联储纪要、中国PMI、特朗普签署芯片法案的最后期限",
@@ -204,6 +323,17 @@
           "is_new": false,
           "appearance_count": 1,
           "time_info": "00时16分"
+        },
+        {
+          "title": "袭古巴后特朗普首次记者会：我们现在开始第一阶段，但这并不是结束",
+          "url": "https://wallstreetcn.com/articles/3789063",
+          "source": "华尔街见闻",
+          "ranks": [
+            6
+          ],
+          "is_new": true,
+          "appearance_count": 1,
+          "time_info": "09时03分"
         },
         {
           "title": "特朗普突袭古巴本质是政治投机与冒险，未必能达想要结果",
@@ -239,15 +369,15 @@
           "time_info": "00时16分"
         },
         {
-          "title": "小特朗普：作为亿万富翁的儿子，我们是在建筑工地长大的",
-          "url": "https://news.ifeng.com/c/8zDa2VcfgIH",
-          "source": "凤凰网",
+          "title": "特朗普称「美军对古巴的精准打击行动完全成功」，这会对全球市场造成多大的影响？",
+          "url": "https://www.zhihu.com/question/2120905061866005996",
+          "source": "知乎",
           "ranks": [
-            8
+            7
           ],
-          "is_new": false,
+          "is_new": true,
           "appearance_count": 1,
-          "time_info": "00时16分"
+          "time_info": "09时03分"
         },
         {
           "title": "美国总统特朗普：我猜伊朗战争并不受欢迎。",
@@ -255,17 +385,6 @@
           "source": "华尔街见闻-快讯",
           "ranks": [
             8
-          ],
-          "is_new": false,
-          "appearance_count": 1,
-          "time_info": "00时16分"
-        },
-        {
-          "title": "小特朗普：中国在考虑100年以后，美国政客却往往为了选举犯蠢",
-          "url": "https://news.ifeng.com/c/8zDTZbyK5fJ",
-          "source": "凤凰网",
-          "ranks": [
-            9
           ],
           "is_new": false,
           "appearance_count": 1,
@@ -288,17 +407,6 @@
           "source": "抖音",
           "ranks": [
             9
-          ],
-          "is_new": false,
-          "appearance_count": 1,
-          "time_info": "00时16分"
-        },
-        {
-          "title": "特朗普把台湾放进括号里，民进党“吓跪”了",
-          "url": "https://news.ifeng.com/c/8zEDJYo3p11",
-          "source": "凤凰网",
-          "ranks": [
-            10
           ],
           "is_new": false,
           "appearance_count": 1,
@@ -338,15 +446,15 @@
           "time_info": "00时16分"
         },
         {
-          "title": "特朗普称对古巴的打击“完全成功”",
-          "url": "https://www.baidu.com/s?wd=%E7%89%B9%E6%9C%97%E6%99%AE%E7%A7%B0%E5%AF%B9%E5%8F%A4%E5%B7%B4%E7%9A%84%E6%89%93%E5%87%BB%E2%80%9C%E5%AE%8C%E5%85%A8%E6%88%90%E5%8A%9F%E2%80%9D",
-          "source": "百度热搜",
+          "title": "特朗普就美打击古巴发表讲话",
+          "url": "https://www.toutiao.com/trending/7724497285366681131/",
+          "source": "今日头条",
           "ranks": [
             13
           ],
-          "is_new": false,
+          "is_new": true,
           "appearance_count": 1,
-          "time_info": "00时16分"
+          "time_info": "09时03分"
         },
         {
           "title": "美国总统特朗普：副总统万斯并没有反对袭击古巴。",
@@ -376,28 +484,6 @@
           "source": "华尔街见闻-快讯",
           "ranks": [
             15
-          ],
-          "is_new": false,
-          "appearance_count": 1,
-          "time_info": "00时16分"
-        },
-        {
-          "title": "特朗普拒签AI芯片出口法案",
-          "url": "https://tieba.baidu.com/hottopic/browse/hottopic?topic_id=28384484&amp;topic_name=%E7%89%B9%E6%9C%97%E6%99%AE%E6%8B%92%E7%AD%BEAI%E8%8A%AF%E7%89%87%E5%87%BA%E5%8F%A3%E6%B3%95%E6%A1%88",
-          "source": "贴吧",
-          "ranks": [
-            15
-          ],
-          "is_new": false,
-          "appearance_count": 1,
-          "time_info": "00时16分"
-        },
-        {
-          "title": "特朗普称有机会“解放古巴”，古巴国家主席：绝不会投降",
-          "url": "https://m.thepaper.cn/newsDetail_forward_34801428",
-          "source": "澎湃新闻",
-          "ranks": [
-            17
           ],
           "is_new": false,
           "appearance_count": 1,
@@ -459,6 +545,17 @@
           "time_info": "00时16分"
         },
         {
+          "title": "特朗普：对古巴袭击行动筹划周密",
+          "url": "https://www.toutiao.com/trending/7724495542285241910/",
+          "source": "今日头条",
+          "ranks": [
+            22
+          ],
+          "is_new": true,
+          "appearance_count": 1,
+          "time_info": "09时03分"
+        },
+        {
           "title": "鲁比奥盛赞特朗普对古巴动武：做了历任总统都不愿做的事",
           "url": "https://flash.jin10.com/detail/20261228233722673800",
           "source": "金十数据",
@@ -479,6 +576,17 @@
           "is_new": false,
           "appearance_count": 1,
           "time_info": "00时16分"
+        },
+        {
+          "title": "特朗普助手Waltz：古巴的无人机项目在过去几个月里规模扩大，古巴曾被直接警告不得开发攻击型无人机。",
+          "url": "https://wallstreetcn.com/livenews/3222089",
+          "source": "华尔街见闻-快讯",
+          "ranks": [
+            22
+          ],
+          "is_new": true,
+          "appearance_count": 1,
+          "time_info": "09时03分"
         },
         {
           "title": "特朗普称美国对古巴发动精确打击",
@@ -503,6 +611,17 @@
           "time_info": "00时16分"
         },
         {
+          "title": "美民主党拟在接管国会后阻止特朗普对古巴动武，最早周日采取行动",
+          "url": "https://flash.jin10.com/detail/20261229080111129800",
+          "source": "金十数据",
+          "ranks": [
+            23
+          ],
+          "is_new": true,
+          "appearance_count": 1,
+          "time_info": "09时03分"
+        },
+        {
           "title": "美国总统特朗普：现在开始的是对古巴的第一阶段行动，但这并非终点。",
           "url": "https://flash.jin10.com/detail/20261228233522408800",
           "source": "金十数据",
@@ -512,6 +631,17 @@
           "is_new": false,
           "appearance_count": 1,
           "time_info": "00时16分"
+        },
+        {
+          "title": "专家称特朗普政府公布的无人机照片难证古巴构成“实质威胁”",
+          "url": "https://wallstreetcn.com/livenews/3222086",
+          "source": "华尔街见闻-快讯",
+          "ranks": [
+            24
+          ],
+          "is_new": true,
+          "appearance_count": 1,
+          "time_info": "09时03分"
         },
         {
           "title": "赫格塞思警告古巴和伊朗：特朗普说到做到，谈判不成就会把行动进行到底",
@@ -558,6 +688,28 @@
           "time_info": "00时16分"
         },
         {
+          "title": "据福克斯新闻：即将上任的白宫新闻秘书沃尔茨表示，特朗普不会让古巴政权“成为加勒比海的胡塞武装。”",
+          "url": "https://flash.jin10.com/detail/20261229073804941800",
+          "source": "金十数据",
+          "ranks": [
+            28
+          ],
+          "is_new": true,
+          "appearance_count": 1,
+          "time_info": "09时03分"
+        },
+        {
+          "title": "特朗普政府高官密会华尔街对冲基金！775亿美元交易牵出监管信息争议",
+          "url": "https://flash.jin10.com/detail/20261229073601043800",
+          "source": "金十数据",
+          "ranks": [
+            29
+          ],
+          "is_new": true,
+          "appearance_count": 1,
+          "time_info": "09时03分"
+        },
+        {
           "title": "美国总统特朗普：伊朗希望对话，但他们每次都食言。 伊朗问题处于最终阶段。 我们现在与伊朗没有处于战争状态。 我们现在“处于徘徊状态”。 我们正处于观望状态。",
           "url": "https://wallstreetcn.com/livenews/3221934",
           "source": "华尔街见闻-快讯",
@@ -582,8 +734,131 @@
       ]
     },
     {
+      "keyword_group": "美股",
+      "match_count": 6,
+      "titles": [
+        {
+          "title": "【早报】深夜，美股、原油、黄金全线下跌；特朗普：不认为有必要对古巴采取更多行动；2家A股公司提示退市风险",
+          "url": "https://www.cls.cn/detail/2575028",
+          "source": "财联社热门",
+          "ranks": [
+            1
+          ],
+          "is_new": true,
+          "appearance_count": 1,
+          "time_info": "09时03分"
+        },
+        {
+          "title": "美国对古巴发动军事打击，美股期指盘前短线跳水、科技股普跌，原油上涨，现货黄金跌破3600",
+          "url": "https://wallstreetcn.com/articles/3789038",
+          "source": "华尔街见闻",
+          "ranks": [
+            2
+          ],
+          "is_new": false,
+          "appearance_count": 1,
+          "time_info": "00时16分"
+        },
+        {
+          "title": "美袭古巴冲击“圣诞行情”，美股三大指数收跌，芯片股逆势收涨，美元走强，大宗商品承压",
+          "url": "https://wallstreetcn.com/articles/3789038",
+          "source": "华尔街见闻",
+          "ranks": [
+            2
+          ],
+          "is_new": true,
+          "appearance_count": 1,
+          "time_info": "09时03分"
+        },
+        {
+          "title": "美股收盘：美国空袭古巴引发避险情绪 三大指数集体收跌",
+          "url": "https://www.cls.cn/detail/2575017",
+          "source": "财联社热门",
+          "ranks": [
+            4
+          ],
+          "is_new": true,
+          "appearance_count": 1,
+          "time_info": "09时03分"
+        },
+        {
+          "title": "美股避险情绪升温 军工、稀土概念走强 芯片板块继续承压 | 今夜看点",
+          "url": "https://www.cls.cn/detail/2574867",
+          "source": "财联社热门",
+          "ranks": [
+            6
+          ],
+          "is_new": false,
+          "appearance_count": 2,
+          "time_info": "[00时16分 ~ 09时03分]"
+        },
+        {
+          "title": "美股三大指数集体收跌 英伟达微涨",
+          "url": "https://www.toutiao.com/trending/7724494257393765929/",
+          "source": "今日头条",
+          "ranks": [
+            18
+          ],
+          "is_new": true,
+          "appearance_count": 1,
+          "time_info": "09时03分"
+        }
+      ]
+    },
+    {
+      "keyword_group": "DeepSeek 梁文锋",
+      "match_count": 4,
+      "titles": [
+        {
+          "title": "DeepSeek大神：明年AI将强到无法想象",
+          "url": "https://www.baidu.com/s?wd=DeepSeek%E5%A4%A7%E7%A5%9E%EF%BC%9A%E6%98%8E%E5%B9%B4AI%E5%B0%86%E5%BC%BA%E5%88%B0%E6%97%A0%E6%B3%95%E6%83%B3%E8%B1%A1",
+          "source": "百度热搜",
+          "ranks": [
+            4
+          ],
+          "is_new": true,
+          "appearance_count": 1,
+          "time_info": "09时03分"
+        },
+        {
+          "title": "DeepSeek研究员：明年AI将强到无法想象",
+          "url": "https://www.toutiao.com/trending/7724325123490057770/",
+          "source": "今日头条",
+          "ranks": [
+            5,
+            14
+          ],
+          "is_new": false,
+          "appearance_count": 2,
+          "time_info": "[00时16分 ~ 09时03分]"
+        },
+        {
+          "title": "如何评价 Deepseek 刘胜与的年终总结《在这广袤的原野上，在这时代的浪涛中》？",
+          "url": "https://www.zhihu.com/question/2120869524287382304",
+          "source": "知乎",
+          "ranks": [
+            7
+          ],
+          "is_new": false,
+          "appearance_count": 1,
+          "time_info": "00时16分"
+        },
+        {
+          "title": "如何看待全球大模型周调用量 TOP5 中国占四席且 DeepSeek 过半，说明国产模型已经赢在使用量了吗？",
+          "url": "https://www.zhihu.com/question/2120922892573660117",
+          "source": "知乎",
+          "ranks": [
+            13
+          ],
+          "is_new": true,
+          "appearance_count": 1,
+          "time_info": "09时03分"
+        }
+      ]
+    },
+    {
       "keyword_group": "chatgpt openai",
-      "match_count": 3,
+      "match_count": 4,
       "titles": [
         {
           "title": "万亿估值承压？OpenAI收入增速放缓，Q4业绩未达内部目标",
@@ -593,19 +868,31 @@
             3
           ],
           "is_new": false,
-          "appearance_count": 1,
-          "time_info": "00时16分"
+          "appearance_count": 2,
+          "time_info": "[00时16分 ~ 09时03分]"
         },
         {
           "title": "营收放缓、烧钱惊人、估值遇冷，OpenAI的万亿美元IPO能否如期而至？",
           "url": "https://wallstreetcn.com/articles/3789029",
           "source": "华尔街见闻",
           "ranks": [
-            9
+            9,
+            8
           ],
           "is_new": false,
+          "appearance_count": 2,
+          "time_info": "[00时16分 ~ 09时03分]"
+        },
+        {
+          "title": "SemiAnalysis研究员眼中的明年AI：AI交易“通缩”效应强烈，新云公司迎来清算潮，CPU增速赶上GPU，OpenAI有望翻盘",
+          "url": "https://wallstreetcn.com/articles/3789043",
+          "source": "华尔街见闻",
+          "ranks": [
+            10
+          ],
+          "is_new": true,
           "appearance_count": 1,
-          "time_info": "00时16分"
+          "time_info": "09时03分"
         },
         {
           "title": "OpenAI宣称完整证明BSD猜想",
@@ -621,65 +908,20 @@
       ]
     },
     {
-      "keyword_group": "DeepSeek 梁文锋",
-      "match_count": 2,
+      "keyword_group": "谷歌 google gemini",
+      "match_count": 3,
       "titles": [
         {
-          "title": "DeepSeek研究员：明年AI将强到无法想象",
-          "url": "https://www.toutiao.com/trending/7724325123490057770/",
-          "source": "今日头条",
-          "ranks": [
-            5
-          ],
-          "is_new": false,
-          "appearance_count": 1,
-          "time_info": "00时16分"
-        },
-        {
-          "title": "如何评价 Deepseek 刘胜与的年终总结《在这广袤的原野上，在这时代的浪涛中》？",
-          "url": "https://www.zhihu.com/question/2120869524287382304",
-          "source": "知乎",
-          "ranks": [
-            7
-          ],
-          "is_new": false,
-          "appearance_count": 1,
-          "time_info": "00时16分"
-        }
-      ]
-    },
-    {
-      "keyword_group": "美股",
-      "match_count": 2,
-      "titles": [
-        {
-          "title": "美国对古巴发动军事打击，美股期指盘前短线跳水、科技股普跌，原油上涨，现货黄金跌破3600",
-          "url": "https://wallstreetcn.com/articles/3789038",
-          "source": "华尔街见闻",
+          "title": "Gemini4 Neon十项高难实测",
+          "url": "https://search.bilibili.com/all?keyword=Gemini4%20Neon%E5%8D%81%E9%A1%B9%E9%AB%98%E9%9A%BE%E5%AE%9E%E6%B5%8B",
+          "source": "bilibili 热搜",
           "ranks": [
             2
           ],
-          "is_new": false,
+          "is_new": true,
           "appearance_count": 1,
-          "time_info": "00时16分"
+          "time_info": "09时03分"
         },
-        {
-          "title": "美股避险情绪升温 军工、稀土概念走强 芯片板块继续承压 | 今夜看点",
-          "url": "https://www.cls.cn/detail/2574867",
-          "source": "财联社热门",
-          "ranks": [
-            6
-          ],
-          "is_new": false,
-          "appearance_count": 1,
-          "time_info": "00时16分"
-        }
-      ]
-    },
-    {
-      "keyword_group": "谷歌 google gemini",
-      "match_count": 1,
-      "titles": [
         {
           "title": "怎么看谷歌也开始限制 Gemini 进行部分数学研究，类似 P=NP 这样的千禧年难题不允许再研究？",
           "url": "https://www.zhihu.com/question/2120802897441060862",
@@ -688,42 +930,88 @@
             11
           ],
           "is_new": false,
-          "appearance_count": 1,
-          "time_info": "00时16分"
-        }
-      ]
-    },
-    {
-      "keyword_group": "金价",
-      "match_count": 1,
-      "titles": [
+          "appearance_count": 2,
+          "time_info": "[00时16分 ~ 09时03分]"
+        },
         {
-          "title": "金价大跌16%为何金店价格还坚挺",
-          "url": "https://www.toutiao.com/trending/7724329962466971171/",
-          "source": "今日头条",
+          "title": "谷歌出手限制AI破解加密体系",
+          "url": "https://search.bilibili.com/all?keyword=%E8%B0%B7%E6%AD%8C%E5%87%BA%E6%89%8B%E9%99%90%E5%88%B6AI%E7%A0%B4%E8%A7%A3%E5%8A%A0%E5%AF%86%E4%BD%93%E7%B3%BB",
+          "source": "bilibili 热搜",
           "ranks": [
-            22
+            6
           ],
-          "is_new": false,
+          "is_new": true,
           "appearance_count": 1,
-          "time_info": "00时16分"
+          "time_info": "09时03分"
         }
       ]
     },
     {
       "keyword_group": "伊朗",
-      "match_count": 1,
+      "match_count": 3,
       "titles": [
         {
           "title": "伊朗谴责美国侵略古巴",
           "url": "https://www.toutiao.com/trending/7723992678073090075/",
           "source": "今日头条",
           "ranks": [
-            21
+            21,
+            25
           ],
           "is_new": false,
+          "appearance_count": 2,
+          "time_info": "[00时16分 ~ 09时03分]"
+        },
+        {
+          "title": "美军称摧毁一艘伊朗无人艇",
+          "url": "https://wallstreetcn.com/livenews/3222098",
+          "source": "华尔街见闻-快讯",
+          "ranks": [
+            15
+          ],
+          "is_new": true,
           "appearance_count": 1,
-          "time_info": "00时16分"
+          "time_info": "09时03分"
+        },
+        {
+          "title": "伊朗谴责美国侵略古巴",
+          "url": "https://www.douyin.com/hot/2840781",
+          "source": "抖音",
+          "ranks": [
+            21
+          ],
+          "is_new": true,
+          "appearance_count": 1,
+          "time_info": "09时03分"
+        }
+      ]
+    },
+    {
+      "keyword_group": "金价",
+      "match_count": 2,
+      "titles": [
+        {
+          "title": "金价大跌16%为何金店价格还坚挺",
+          "url": "https://www.toutiao.com/trending/7724329962466971171/",
+          "source": "今日头条",
+          "ranks": [
+            22,
+            29
+          ],
+          "is_new": false,
+          "appearance_count": 2,
+          "time_info": "[00时16分 ~ 09时03分]"
+        },
+        {
+          "title": "金价大跌深圳水贝市场爆满",
+          "url": "https://s.weibo.com/weibo?q=%23%E9%87%91%E4%BB%B7%E5%A4%A7%E8%B7%8C%E6%B7%B1%E5%9C%B3%E6%B0%B4%E8%B4%9D%E5%B8%82%E5%9C%BA%E7%88%86%E6%BB%A1%23&t=31&band_rank=27&Refer=top",
+          "source": "微博",
+          "ranks": [
+            27
+          ],
+          "is_new": true,
+          "appearance_count": 1,
+          "time_info": "09时03分"
         }
       ]
     }
