@@ -1,12 +1,24 @@
 {
-  "generated_at": "2026-12-31T10:25:29.739001+08:00",
-  "total_titles_processed": 512,
+  "generated_at": "2026-12-31T18:32:27.420383+08:00",
+  "total_titles_processed": 758,
   "failed_sources": [],
   "trends": [
     {
       "keyword_group": "特朗普",
-      "match_count": 23,
+      "match_count": 29,
       "titles": [
+        {
+          "title": "普京与特朗普通话，商定明年1月举行俄美乌三方会谈",
+          "url": "https://original.ifeng.com/c/8zIP51ei6Ff",
+          "source": "凤凰网",
+          "ranks": [
+            5,
+            2
+          ],
+          "is_new": false,
+          "appearance_count": 2,
+          "time_info": "[10时25分 ~ 18时32分]"
+        },
         {
           "title": "美媒：特朗普说鲁比奥“每小时都在和古巴谈”时，谈判根本没重启",
           "url": "https://news.ifeng.com/c/8zHj7MOv9Uk",
@@ -31,13 +43,24 @@
           "time_info": "05时13分"
         },
         {
+          "title": "中方回应“特朗普签署中国汽车禁令”",
+          "url": "https://www.toutiao.com/trending/7725364479608753693/",
+          "source": "今日头条",
+          "ranks": [
+            2
+          ],
+          "is_new": true,
+          "appearance_count": 1,
+          "time_info": "18时32分"
+        },
+        {
           "title": "白宫：美国总统特朗普签署行政令，禁止从美国或经由美国向索马里转账。",
           "url": "https://flash.jin10.com/detail/20261231101736046800",
           "source": "金十数据",
           "ranks": [
             2
           ],
-          "is_new": true,
+          "is_new": false,
           "appearance_count": 1,
           "time_info": "10时25分"
         },
@@ -64,15 +87,15 @@
           "time_info": "05时13分"
         },
         {
-          "title": "普京与特朗普通话，商定明年1月举行俄美乌三方会谈",
-          "url": "https://original.ifeng.com/c/8zIP51ei6Ff",
-          "source": "凤凰网",
+          "title": "金十数据整理：特朗普过去24小时都忙了什么？（2026-12-31）",
+          "url": "https://flash.jin10.com/detail/20261231182939331800",
+          "source": "金十数据",
           "ranks": [
-            5
+            4
           ],
           "is_new": true,
           "appearance_count": 1,
-          "time_info": "10时25分"
+          "time_info": "18时32分"
         },
         {
           "title": "特朗普签署法案，延长恐怖主义保险兜底机制。",
@@ -96,6 +119,18 @@
           "is_new": false,
           "appearance_count": 2,
           "time_info": "[05时13分 ~ 10时25分]"
+        },
+        {
+          "title": "普京与特朗普就乌克兰、古巴等问题进行电话交谈",
+          "url": "https://m.thepaper.cn/newsDetail_forward_34819160",
+          "source": "澎湃新闻",
+          "ranks": [
+            12,
+            7
+          ],
+          "is_new": false,
+          "appearance_count": 2,
+          "time_info": "[10时25分 ~ 18时32分]"
         },
         {
           "title": "岛内学者：特朗普强调“中国台湾”有三层目的",
@@ -154,15 +189,26 @@
           "time_info": "05时13分"
         },
         {
-          "title": "普京与特朗普就乌克兰、古巴等问题进行电话交谈",
-          "url": "https://m.thepaper.cn/newsDetail_forward_34819160",
-          "source": "澎湃新闻",
+          "title": "特朗普禁止中国汽车进入美国市场",
+          "url": "https://s.weibo.com/weibo?q=%23%E7%89%B9%E6%9C%97%E6%99%AE%E7%A6%81%E6%AD%A2%E4%B8%AD%E5%9B%BD%E6%B1%BD%E8%BD%A6%E8%BF%9B%E5%85%A5%E7%BE%8E%E5%9B%BD%E5%B8%82%E5%9C%BA%23&t=31&band_rank=12&Refer=top",
+          "source": "微博",
           "ranks": [
             12
           ],
           "is_new": true,
           "appearance_count": 1,
-          "time_info": "10时25分"
+          "time_info": "18时32分"
+        },
+        {
+          "title": "中方回应“特朗普签署中国汽车禁令”",
+          "url": "https://www.baidu.com/s?wd=%E4%B8%AD%E6%96%B9%E5%9B%9E%E5%BA%94%E2%80%9C%E7%89%B9%E6%9C%97%E6%99%AE%E7%AD%BE%E7%BD%B2%E4%B8%AD%E5%9B%BD%E6%B1%BD%E8%BD%A6%E7%A6%81%E4%BB%A4%E2%80%9D",
+          "source": "百度热搜",
+          "ranks": [
+            15
+          ],
+          "is_new": true,
+          "appearance_count": 1,
+          "time_info": "18时32分"
         },
         {
           "title": "美突袭古巴 万斯为何不在特朗普身边",
@@ -171,9 +217,20 @@
           "ranks": [
             16
           ],
-          "is_new": true,
+          "is_new": false,
           "appearance_count": 1,
           "time_info": "10时25分"
+        },
+        {
+          "title": "特朗普称与普京就乌克兰问题通电话",
+          "url": "https://m.thepaper.cn/newsDetail_forward_34817972",
+          "source": "澎湃新闻",
+          "ranks": [
+            16
+          ],
+          "is_new": true,
+          "appearance_count": 1,
+          "time_info": "18时32分"
         },
         {
           "title": "美国总统特朗普今天将召开内阁级会议讨论伊朗问题。（CBS）",
@@ -193,7 +250,7 @@
           "ranks": [
             18
           ],
-          "is_new": true,
+          "is_new": false,
           "appearance_count": 1,
           "time_info": "10时25分"
         },
@@ -226,9 +283,20 @@
           "ranks": [
             22
           ],
-          "is_new": true,
+          "is_new": false,
           "appearance_count": 1,
           "time_info": "10时25分"
+        },
+        {
+          "title": "特朗普称美国绝不会为动武道歉",
+          "url": "https://www.toutiao.com/trending/7724941233760158258/",
+          "source": "今日头条",
+          "ranks": [
+            24
+          ],
+          "is_new": true,
+          "appearance_count": 1,
+          "time_info": "18时32分"
         },
         {
           "title": "美媒：特朗普今日将召开内阁级会议讨论伊朗问题",
@@ -248,7 +316,7 @@
           "ranks": [
             24
           ],
-          "is_new": true,
+          "is_new": false,
           "appearance_count": 1,
           "time_info": "10时25分"
         },
@@ -267,7 +335,7 @@
     },
     {
       "keyword_group": "美股",
-      "match_count": 11,
+      "match_count": 13,
       "titles": [
         {
           "title": "AI模型争端与美联储鹰派信号共振，美股三连跌，美光八连跌，美元涨破107，美油五连跌",
@@ -276,9 +344,20 @@
           "ranks": [
             1
           ],
-          "is_new": true,
+          "is_new": false,
           "appearance_count": 1,
           "time_info": "10时25分"
+        },
+        {
+          "title": "AI交易担忧叠加美联储鹰派信号，美股三连跌，美光八连跌，美元涨破107，美油五连跌",
+          "url": "https://wallstreetcn.com/articles/3789207",
+          "source": "华尔街见闻",
+          "ranks": [
+            1
+          ],
+          "is_new": true,
+          "appearance_count": 1,
+          "time_info": "18时32分"
         },
         {
           "title": "【早报】连跌3天，美股、原油、黄金全线下行；美联储会议纪要：所有与会者均支持加息；“国家队”发声：坚定看好中国资本市场",
@@ -287,7 +366,7 @@
           "ranks": [
             1
           ],
-          "is_new": true,
+          "is_new": false,
           "appearance_count": 1,
           "time_info": "10时25分"
         },
@@ -309,7 +388,7 @@
           "ranks": [
             3
           ],
-          "is_new": true,
+          "is_new": false,
           "appearance_count": 1,
           "time_info": "10时25分"
         },
@@ -354,9 +433,20 @@
           "ranks": [
             9
           ],
-          "is_new": true,
+          "is_new": false,
           "appearance_count": 1,
           "time_info": "10时25分"
+        },
+        {
+          "title": "美股回调到什么程度，美联储才会在意？12月纪要透露了官员的容忍度",
+          "url": "https://wallstreetcn.com/articles/3789262",
+          "source": "华尔街见闻",
+          "ranks": [
+            9
+          ],
+          "is_new": true,
+          "appearance_count": 1,
+          "time_info": "18时32分"
         },
         {
           "title": "周三（12月30日）纽约尾盘，彭博谷物分类指数跌0.03%，报28.9515点，美股开盘以来呈现出V形走势。 CBOT玉米期货跌0.45%，CBOT小麦期货涨0.55%。 CBOT大豆期货跌0.1%，报12.60美元/蒲式耳，豆粕期货涨0.47%，豆油期货跌1.59%。",
@@ -395,8 +485,19 @@
     },
     {
       "keyword_group": "伊朗",
-      "match_count": 5,
+      "match_count": 8,
       "titles": [
+        {
+          "title": "伊朗外长：若美国抱有诚意 结束冲突存在方案",
+          "url": "https://flash.jin10.com/detail/20261231183124120800",
+          "source": "金十数据",
+          "ranks": [
+            1
+          ],
+          "is_new": true,
+          "appearance_count": 1,
+          "time_info": "18时32分"
+        },
         {
           "title": "鲁比奥豪赌古巴，万斯深困伊朗，2028“鲁万之争”暗流涌动",
           "url": "https://original.ifeng.com/c/8zHYeNIcMjG",
@@ -407,6 +508,18 @@
           "is_new": false,
           "appearance_count": 1,
           "time_info": "05时13分"
+        },
+        {
+          "title": "伊朗喊话向美国复仇",
+          "url": "https://www.toutiao.com/trending/7724204056440307746/",
+          "source": "今日头条",
+          "ranks": [
+            27,
+            20
+          ],
+          "is_new": false,
+          "appearance_count": 2,
+          "time_info": "[05时13分 ~ 18时32分]"
         },
         {
           "title": "伊朗称霍尔木兹海峡以东海域过去24小时内6艘油轮起火",
@@ -420,6 +533,17 @@
           "time_info": "05时13分"
         },
         {
+          "title": "伊朗外长：已做好准备应对战争",
+          "url": "https://wallstreetcn.com/livenews/3224200",
+          "source": "华尔街见闻-快讯",
+          "ranks": [
+            14
+          ],
+          "is_new": true,
+          "appearance_count": 1,
+          "time_info": "18时32分"
+        },
+        {
           "title": "伊朗Press TV发布了伊朗最高领袖的最新照片。",
           "url": "https://wallstreetcn.com/livenews/3223762",
           "source": "华尔街见闻-快讯",
@@ -431,6 +555,17 @@
           "time_info": "05时13分"
         },
         {
+          "title": "伊朗陆军总司令：伊朗将继续推进国防事业 绝不退缩",
+          "url": "https://flash.jin10.com/detail/20261231180042084800",
+          "source": "金十数据",
+          "ranks": [
+            21
+          ],
+          "is_new": true,
+          "appearance_count": 1,
+          "time_info": "18时32分"
+        },
+        {
           "title": "据伊朗媒体Fars News：伊朗革命卫队称，第六艘违规油轮在霍尔木兹海峡东部与水雷相撞，发生火灾。",
           "url": "https://flash.jin10.com/detail/20261231041242353800",
           "source": "金十数据",
@@ -440,23 +575,12 @@
           "is_new": false,
           "appearance_count": 1,
           "time_info": "05时13分"
-        },
-        {
-          "title": "伊朗喊话向美国复仇",
-          "url": "https://www.toutiao.com/trending/7724204056440307746/",
-          "source": "今日头条",
-          "ranks": [
-            27
-          ],
-          "is_new": false,
-          "appearance_count": 1,
-          "time_info": "05时13分"
         }
       ]
     },
     {
       "keyword_group": "谷歌 google gemini",
-      "match_count": 4,
+      "match_count": 5,
       "titles": [
         {
           "title": "如何看待谷歌代码被盗后，网友发现 Hugging Face 上疑似泄露的 Gemini 权重是随机数？",
@@ -465,7 +589,7 @@
           "ranks": [
             1
           ],
-          "is_new": true,
+          "is_new": false,
           "appearance_count": 1,
           "time_info": "10时25分"
         },
@@ -478,8 +602,8 @@
             8
           ],
           "is_new": false,
-          "appearance_count": 2,
-          "time_info": "[05时13分 ~ 10时25分]"
+          "appearance_count": 3,
+          "time_info": "[05时13分 ~ 18时32分]"
         },
         {
           "title": "平安夜被偷家，5TB截图疯传，谷歌到底丢了什么？最值钱的模型权重丢没丢？",
@@ -492,6 +616,17 @@
           "is_new": false,
           "appearance_count": 2,
           "time_info": "[05时13分 ~ 10时25分]"
+        },
+        {
+          "title": "AI巨头接连遇袭！报道：Anthropic遭遇类似谷歌的网络攻击，但黑客并未得逞",
+          "url": "https://wallstreetcn.com/articles/3789259",
+          "source": "华尔街见闻",
+          "ranks": [
+            10
+          ],
+          "is_new": true,
+          "appearance_count": 1,
+          "time_info": "18时32分"
         },
         {
           "title": "谷歌两款Gemini 4代码被盗",
