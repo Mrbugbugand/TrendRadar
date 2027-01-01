@@ -1,12 +1,35 @@
 {
-  "generated_at": "2027-01-01T08:15:26.640937+08:00",
-  "total_titles_processed": 454,
+  "generated_at": "2027-01-01T16:02:04.781260+08:00",
+  "total_titles_processed": 684,
   "failed_sources": [],
   "trends": [
     {
       "keyword_group": "特朗普",
-      "match_count": 24,
+      "match_count": 33,
       "titles": [
+        {
+          "title": "特朗普称伊朗欺骗美国51年，英媒追问：多出来的4年从何而来",
+          "url": "https://news.ifeng.com/c/8zJAi2yJigJ",
+          "source": "凤凰网",
+          "ranks": [
+            5,
+            2
+          ],
+          "is_new": false,
+          "appearance_count": 3,
+          "time_info": "[08时15分 ~ 16时02分]"
+        },
+        {
+          "title": "特朗普：美国正在撤侨",
+          "url": "https://news.ifeng.com/c/8zKLFQgQP4r",
+          "source": "凤凰网",
+          "ranks": [
+            1
+          ],
+          "is_new": false,
+          "appearance_count": 2,
+          "time_info": "[16时01分 ~ 16时02分]"
+        },
         {
           "title": "鲁比奥是美国打古巴背后重要推手？储殷：特朗普是为鲁比奥铺路",
           "url": "https://original.ifeng.com/c/8zJEMVaJDJO",
@@ -19,15 +42,38 @@
           "time_info": "[02时36分 ~ 08时15分]"
         },
         {
-          "title": "特朗普禁止中国汽车进入美国市场",
-          "url": "https://tieba.baidu.com/hottopic/browse/hottopic?topic_id=28389891&amp;topic_name=%E7%89%B9%E6%9C%97%E6%99%AE%E7%A6%81%E6%AD%A2%E4%B8%AD%E5%9B%BD%E6%B1%BD%E8%BD%A6%E8%BF%9B%E5%85%A5%E7%BE%8E%E5%9B%BD%E5%B8%82%E5%9C%BA",
-          "source": "贴吧",
+          "title": "特朗普跨年夜称和中国关系非常好",
+          "url": "https://www.toutiao.com/trending/7725699708210908712/",
+          "source": "今日头条",
           "ranks": [
             4
           ],
           "is_new": false,
           "appearance_count": 2,
-          "time_info": "[02时36分 ~ 08时15分]"
+          "time_info": "[16时01分 ~ 16时02分]"
+        },
+        {
+          "title": "特朗普禁止中国汽车进入美国市场",
+          "url": "https://tieba.baidu.com/hottopic/browse/hottopic?topic_id=28389891&amp;topic_name=%E7%89%B9%E6%9C%97%E6%99%AE%E7%A6%81%E6%AD%A2%E4%B8%AD%E5%9B%BD%E6%B1%BD%E8%BD%A6%E8%BF%9B%E5%85%A5%E7%BE%8E%E5%9B%BD%E5%B8%82%E5%9C%BA",
+          "source": "贴吧",
+          "ranks": [
+            4,
+            11
+          ],
+          "is_new": false,
+          "appearance_count": 4,
+          "time_info": "[02时36分 ~ 16时02分]"
+        },
+        {
+          "title": "特朗普称没听说伊朗多地爆炸",
+          "url": "https://wallstreetcn.com/livenews/3224607",
+          "source": "华尔街见闻-快讯",
+          "ranks": [
+            1
+          ],
+          "is_new": true,
+          "appearance_count": 1,
+          "time_info": "16时02分"
         },
         {
           "title": "特朗普：尚未就对伊朗发动新打击“做出决定”",
@@ -39,6 +85,18 @@
           "is_new": false,
           "appearance_count": 1,
           "time_info": "02时36分"
+        },
+        {
+          "title": "布油盘中涨超7%！特朗普被曝考虑再次大规模打击伊朗，后称尚未决定动武",
+          "url": "https://wallstreetcn.com/articles/3789298",
+          "source": "华尔街见闻",
+          "ranks": [
+            6,
+            2
+          ],
+          "is_new": false,
+          "appearance_count": 3,
+          "time_info": "[08时15分 ~ 16时02分]"
         },
         {
           "title": "普京与特朗普就乌克兰、古巴等问题进行电话交谈",
@@ -74,6 +132,18 @@
           "time_info": "02时36分"
         },
         {
+          "title": "【早报】国常会重磅部署，要深入实施就业优先战略；特朗普：尚未决定是否打击伊朗",
+          "url": "https://www.cls.cn/detail/2579095",
+          "source": "财联社热门",
+          "ranks": [
+            8,
+            4
+          ],
+          "is_new": false,
+          "appearance_count": 3,
+          "time_info": "[08时15分 ~ 16时02分]"
+        },
+        {
           "title": "特朗普突然改口，称伊朗欺骗美国51年，英媒追问：多出来的4年从何而来",
           "url": "https://news.ifeng.com/c/8zJAi2yJigJ",
           "source": "凤凰网",
@@ -85,26 +155,48 @@
           "time_info": "02时36分"
         },
         {
-          "title": "特朗普称伊朗欺骗美国51年，英媒追问：多出来的4年从何而来",
-          "url": "https://news.ifeng.com/c/8zJAi2yJigJ",
-          "source": "凤凰网",
+          "title": "美国弗吉尼亚州因网络攻击宣布进入紧急状态 特朗普称尚未决定是否再袭伊朗 | 环球市场",
+          "url": "https://www.cls.cn/detail/2579094",
+          "source": "财联社热门",
           "ranks": [
-            5
+            10
           ],
-          "is_new": true,
-          "appearance_count": 1,
-          "time_info": "08时15分"
+          "is_new": false,
+          "appearance_count": 2,
+          "time_info": "[16时01分 ~ 16时02分]"
         },
         {
-          "title": "布油盘中涨超7%！特朗普被曝考虑再次大规模打击伊朗，后称尚未决定动武",
-          "url": "https://wallstreetcn.com/articles/3789298",
-          "source": "华尔街见闻",
+          "title": "特朗普：我们与中国的关系非常好",
+          "url": "https://www.baidu.com/s?wd=%E7%89%B9%E6%9C%97%E6%99%AE%EF%BC%9A%E6%88%91%E4%BB%AC%E4%B8%8E%E4%B8%AD%E5%9B%BD%E7%9A%84%E5%85%B3%E7%B3%BB%E9%9D%9E%E5%B8%B8%E5%A5%BD",
+          "source": "百度热搜",
           "ranks": [
-            6
+            14
           ],
-          "is_new": true,
-          "appearance_count": 1,
-          "time_info": "08时15分"
+          "is_new": false,
+          "appearance_count": 2,
+          "time_info": "[16时01分 ~ 16时02分]"
+        },
+        {
+          "title": "特朗普跨年夜称和中国关系非常好",
+          "url": "https://s.weibo.com/weibo?q=%23%E7%89%B9%E6%9C%97%E6%99%AE%E8%B7%A8%E5%B9%B4%E5%A4%9C%E7%A7%B0%E5%92%8C%E4%B8%AD%E5%9B%BD%E5%85%B3%E7%B3%BB%E9%9D%9E%E5%B8%B8%E5%A5%BD%23&t=31&band_rank=19&Refer=top",
+          "source": "微博",
+          "ranks": [
+            19
+          ],
+          "is_new": false,
+          "appearance_count": 2,
+          "time_info": "[16时01分 ~ 16时02分]"
+        },
+        {
+          "title": "特朗普称美国正从古巴撤侨",
+          "url": "https://www.toutiao.com/trending/7725092977168908322/",
+          "source": "今日头条",
+          "ranks": [
+            21
+          ],
+          "is_new": false,
+          "appearance_count": 2,
+          "time_info": "[16时01分 ~ 16时02分]"
         },
         {
           "title": "据Politico：白宫解雇美国国务院政治任命官员，因其陪同批评伊朗战争的前特朗普政府官员出席活动。",
@@ -129,17 +221,6 @@
           "time_info": "02时36分"
         },
         {
-          "title": "【早报】国常会重磅部署，要深入实施就业优先战略；特朗普：尚未决定是否打击伊朗",
-          "url": "https://www.cls.cn/detail/2579095",
-          "source": "财联社热门",
-          "ranks": [
-            8
-          ],
-          "is_new": true,
-          "appearance_count": 1,
-          "time_info": "08时15分"
-        },
-        {
           "title": "特朗普六度打击“台独”",
           "url": "https://www.baidu.com/s?wd=%E7%89%B9%E6%9C%97%E6%99%AE%E5%85%AD%E5%BA%A6%E6%89%93%E5%87%BB%E2%80%9C%E5%8F%B0%E7%8B%AC%E2%80%9D",
           "source": "百度热搜",
@@ -157,7 +238,7 @@
           "ranks": [
             12
           ],
-          "is_new": true,
+          "is_new": false,
           "appearance_count": 1,
           "time_info": "08时15分"
         },
@@ -168,7 +249,7 @@
           "ranks": [
             13
           ],
-          "is_new": true,
+          "is_new": false,
           "appearance_count": 1,
           "time_info": "08时15分"
         },
@@ -184,13 +265,24 @@
           "time_info": "02时36分"
         },
         {
+          "title": "特朗普跨年夜称和中国关系非常好",
+          "url": "https://wallstreetcn.com/livenews/3224593",
+          "source": "华尔街见闻-快讯",
+          "ranks": [
+            14
+          ],
+          "is_new": true,
+          "appearance_count": 1,
+          "time_info": "16时02分"
+        },
+        {
           "title": "特朗普宣布任命李·泽尔丁为美国常驻联合国代理代表",
           "url": "https://wallstreetcn.com/livenews/3224542",
           "source": "华尔街见闻-快讯",
           "ranks": [
             15
           ],
-          "is_new": true,
+          "is_new": false,
           "appearance_count": 1,
           "time_info": "08时15分"
         },
@@ -201,7 +293,7 @@
           "ranks": [
             17
           ],
-          "is_new": true,
+          "is_new": false,
           "appearance_count": 1,
           "time_info": "08时15分"
         },
@@ -223,7 +315,7 @@
           "ranks": [
             24
           ],
-          "is_new": true,
+          "is_new": false,
           "appearance_count": 1,
           "time_info": "08时15分"
         },
@@ -234,7 +326,7 @@
           "ranks": [
             26
           ],
-          "is_new": true,
+          "is_new": false,
           "appearance_count": 1,
           "time_info": "08时15分"
         },
@@ -245,9 +337,20 @@
           "ranks": [
             28
           ],
-          "is_new": true,
+          "is_new": false,
           "appearance_count": 1,
           "time_info": "08时15分"
+        },
+        {
+          "title": "特朗普称正努力接回滞留古巴美国公民",
+          "url": "https://wallstreetcn.com/livenews/3224606",
+          "source": "华尔街见闻-快讯",
+          "ranks": [
+            28
+          ],
+          "is_new": true,
+          "appearance_count": 1,
+          "time_info": "16时02分"
         },
         {
           "title": "特朗普计划将加拿大汽车及零部件关税提高至35%",
@@ -256,7 +359,7 @@
           "ranks": [
             30
           ],
-          "is_new": true,
+          "is_new": false,
           "appearance_count": 1,
           "time_info": "08时15分"
         },
@@ -275,8 +378,19 @@
     },
     {
       "keyword_group": "伊朗",
-      "match_count": 11,
+      "match_count": 17,
       "titles": [
+        {
+          "title": "伊朗外长在废墟前答凤凰：看不到美方诚意，他们内部有些混乱",
+          "url": "https://original.ifeng.com/c/8zKFTGbLIIb",
+          "source": "凤凰网",
+          "ranks": [
+            3
+          ],
+          "is_new": false,
+          "appearance_count": 2,
+          "time_info": "[16时01分 ~ 16时02分]"
+        },
         {
           "title": "伊朗议长：美国一直把谈判当作骗人的工具，想的是吞并别国",
           "url": "https://original.ifeng.com/c/8zJTvkzegxb",
@@ -295,9 +409,53 @@
           "ranks": [
             3
           ],
-          "is_new": true,
+          "is_new": false,
           "appearance_count": 1,
           "time_info": "08时15分"
+        },
+        {
+          "title": "伊朗外长称已准备好应对战争",
+          "url": "https://wallstreetcn.com/livenews/3224602",
+          "source": "华尔街见闻-快讯",
+          "ranks": [
+            5
+          ],
+          "is_new": true,
+          "appearance_count": 1,
+          "time_info": "16时02分"
+        },
+        {
+          "title": "伊朗外长称已准备好应对战争",
+          "url": "https://www.baidu.com/s?wd=%E4%BC%8A%E6%9C%97%E5%A4%96%E9%95%BF%E7%A7%B0%E5%B7%B2%E5%87%86%E5%A4%87%E5%A5%BD%E5%BA%94%E5%AF%B9%E6%88%98%E4%BA%89",
+          "source": "百度热搜",
+          "ranks": [
+            19
+          ],
+          "is_new": false,
+          "appearance_count": 2,
+          "time_info": "[16时01分 ~ 16时02分]"
+        },
+        {
+          "title": "伊朗110应急计划曝光",
+          "url": "https://www.toutiao.com/trending/7725676031412142630/",
+          "source": "今日头条",
+          "ranks": [
+            26
+          ],
+          "is_new": false,
+          "appearance_count": 2,
+          "time_info": "[16时01分 ~ 16时02分]"
+        },
+        {
+          "title": "阿联酋总统外交顾问安瓦尔·加尔加什：外交、灵活性和现实主义是解决与伊朗分歧的基本途径。",
+          "url": "https://flash.jin10.com/detail/20270101151404130800",
+          "source": "金十数据",
+          "ranks": [
+            7
+          ],
+          "is_new": true,
+          "appearance_count": 1,
+          "time_info": "16时02分"
         },
         {
           "title": "伊朗称捣毁一涉摩萨德武器走私网络",
@@ -306,7 +464,7 @@
           "ranks": [
             8
           ],
-          "is_new": true,
+          "is_new": false,
           "appearance_count": 1,
           "time_info": "08时15分"
         },
@@ -317,7 +475,7 @@
           "ranks": [
             10
           ],
-          "is_new": true,
+          "is_new": false,
           "appearance_count": 1,
           "time_info": "08时15分"
         },
@@ -328,7 +486,7 @@
           "ranks": [
             12
           ],
-          "is_new": true,
+          "is_new": false,
           "appearance_count": 1,
           "time_info": "08时15分"
         },
@@ -339,7 +497,7 @@
           "ranks": [
             16
           ],
-          "is_new": true,
+          "is_new": false,
           "appearance_count": 1,
           "time_info": "08时15分"
         },
@@ -361,7 +519,7 @@
           "ranks": [
             19
           ],
-          "is_new": true,
+          "is_new": false,
           "appearance_count": 1,
           "time_info": "08时15分"
         },
@@ -372,9 +530,20 @@
           "ranks": [
             19
           ],
-          "is_new": true,
+          "is_new": false,
           "appearance_count": 1,
           "time_info": "08时15分"
+        },
+        {
+          "title": "伊朗战争能在今年结束吗？专家称美伊都认为拖下去对自己有利",
+          "url": "https://flash.jin10.com/detail/20270101140527829800",
+          "source": "金十数据",
+          "ranks": [
+            25
+          ],
+          "is_new": true,
+          "appearance_count": 1,
+          "time_info": "16时02分"
         },
         {
           "title": "据沙特阿拉伯阿拉比亚电视台：伊朗媒体报道，初步消息显示，位于伊斯法罕的伊朗空军第八战斗机基地遭到空袭。",
@@ -383,7 +552,7 @@
           "ranks": [
             26
           ],
-          "is_new": true,
+          "is_new": false,
           "appearance_count": 1,
           "time_info": "08时15分"
         },
@@ -394,7 +563,7 @@
           "ranks": [
             28
           ],
-          "is_new": true,
+          "is_new": false,
           "appearance_count": 1,
           "time_info": "08时15分"
         }
@@ -402,7 +571,7 @@
     },
     {
       "keyword_group": "美股",
-      "match_count": 9,
+      "match_count": 10,
       "titles": [
         {
           "title": "AI交易担忧叠加美联储鹰派信号，美股三连跌，美光八连跌，美元涨破107，美油五连跌",
@@ -416,6 +585,17 @@
           "time_info": "02时36分"
         },
         {
+          "title": "美股收盘：三大股指全年涨幅创四年来最小 AI交易疑虑与货币紧缩压制风险偏好",
+          "url": "https://www.cls.cn/detail/2579083",
+          "source": "财联社热门",
+          "ranks": [
+            6
+          ],
+          "is_new": false,
+          "appearance_count": 3,
+          "time_info": "[08时15分 ~ 16时02分]"
+        },
+        {
           "title": "美股矿业、油气板块逆势走强 网络安全牛股再冲新高 | 今夜看点",
           "url": "https://www.cls.cn/detail/2578933",
           "source": "财联社热门",
@@ -427,15 +607,15 @@
           "time_info": "[02时36分 ~ 08时15分]"
         },
         {
-          "title": "美股收盘：三大股指全年涨幅创四年来最小 AI交易疑虑与货币紧缩压制风险偏好",
-          "url": "https://www.cls.cn/detail/2579083",
-          "source": "财联社热门",
+          "title": "通胀担忧扼杀“圣诞行情”！美股年末四连跌，险创1996年以来最差收官日",
+          "url": "https://wallstreetcn.com/articles/3789343",
+          "source": "华尔街见闻",
           "ranks": [
-            6
+            10
           ],
-          "is_new": true,
-          "appearance_count": 1,
-          "time_info": "08时15分"
+          "is_new": false,
+          "appearance_count": 2,
+          "time_info": "[16时01分 ~ 16时02分]"
         },
         {
           "title": "美股回调到什么程度，美联储才会在意？12月纪要透露了官员的容忍度",
@@ -466,7 +646,7 @@
           "ranks": [
             11
           ],
-          "is_new": true,
+          "is_new": false,
           "appearance_count": 1,
           "time_info": "08时15分"
         },
@@ -488,7 +668,7 @@
           "ranks": [
             16
           ],
-          "is_new": true,
+          "is_new": false,
           "appearance_count": 1,
           "time_info": "08时15分"
         },
@@ -499,7 +679,7 @@
           "ranks": [
             17
           ],
-          "is_new": true,
+          "is_new": false,
           "appearance_count": 1,
           "time_info": "08时15分"
         }
@@ -514,11 +694,12 @@
           "url": "https://wallstreetcn.com/articles/3789302",
           "source": "华尔街见闻",
           "ranks": [
-            2
+            2,
+            1
           ],
-          "is_new": true,
-          "appearance_count": 1,
-          "time_info": "08时15分"
+          "is_new": false,
+          "appearance_count": 3,
+          "time_info": "[08时15分 ~ 16时02分]"
         },
         {
           "title": "特朗普据报考虑再度大规模打击伊朗，油价飙升6%，美股美债跌幅扩大，纽约铜一度暴涨18%",
@@ -538,7 +719,7 @@
           "ranks": [
             11
           ],
-          "is_new": true,
+          "is_new": false,
           "appearance_count": 1,
           "time_info": "08时15分"
         },
@@ -560,7 +741,7 @@
           "ranks": [
             28
           ],
-          "is_new": true,
+          "is_new": false,
           "appearance_count": 1,
           "time_info": "08时15分"
         }
@@ -568,8 +749,20 @@
     },
     {
       "keyword_group": "DeepSeek 梁文锋",
-      "match_count": 2,
+      "match_count": 3,
       "titles": [
+        {
+          "title": "如何评价 DeepSeek Harness 理科学习插件 DSH-Grind？",
+          "url": "https://www.zhihu.com/question/2121213492174905998",
+          "source": "知乎",
+          "ranks": [
+            17,
+            8
+          ],
+          "is_new": false,
+          "appearance_count": 3,
+          "time_info": "[08时15分 ~ 16时02分]"
+        },
         {
           "title": "DeepSeek 比 Kimi 好在哪里？",
           "url": "https://www.zhihu.com/question/1885121338173289950",
@@ -582,15 +775,15 @@
           "time_info": "[02时36分 ~ 08时15分]"
         },
         {
-          "title": "如何评价 DeepSeek Harness 理科学习插件 DSH-Grind？",
-          "url": "https://www.zhihu.com/question/2121213492174905998",
-          "source": "知乎",
+          "title": "知情人士：元戎启行调整研发架构，前DeepSeek核心研究员阮翀职责扩大",
+          "url": "https://flash.jin10.com/detail/20270101144305483800",
+          "source": "金十数据",
           "ranks": [
-            17
+            14
           ],
           "is_new": true,
           "appearance_count": 1,
-          "time_info": "08时15分"
+          "time_info": "16时02分"
         }
       ]
     },
@@ -619,6 +812,34 @@
           "is_new": false,
           "appearance_count": 1,
           "time_info": "02时36分"
+        }
+      ]
+    },
+    {
+      "keyword_group": "chatgpt openai",
+      "match_count": 2,
+      "titles": [
+        {
+          "title": "中国男子被困柬埔寨诈骗园区，偷偷向ChatGPT求助，成功逃脱",
+          "url": "https://news.ifeng.com/c/8zKPOgPbbWh",
+          "source": "凤凰网",
+          "ranks": [
+            9
+          ],
+          "is_new": false,
+          "appearance_count": 2,
+          "time_info": "[16时01分 ~ 16时02分]"
+        },
+        {
+          "title": "怎么看待 OpenAI 宣称证伪了宇宙监督猜想？",
+          "url": "https://www.zhihu.com/question/2122245020744996650",
+          "source": "知乎",
+          "ranks": [
+            16
+          ],
+          "is_new": false,
+          "appearance_count": 2,
+          "time_info": "[16时01分 ~ 16时02分]"
         }
       ]
     },
