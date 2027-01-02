@@ -1,11 +1,11 @@
 {
-  "generated_at": "2027-01-02T13:51:48.774182+08:00",
-  "total_titles_processed": 635,
+  "generated_at": "2027-01-02T21:29:17.576145+08:00",
+  "total_titles_processed": 868,
   "failed_sources": [],
   "trends": [
     {
       "keyword_group": "伊朗",
-      "match_count": 108,
+      "match_count": 183,
       "titles": [
         {
           "title": "凤凰记者夜访伊朗阿巴斯港，战争阴影下的人民向中国送上祝福",
@@ -19,15 +19,38 @@
           "time_info": "[01时16分 ~ 07时28分]"
         },
         {
+          "title": "美军公布向伊朗投放“炸弹之母”画面",
+          "url": "https://news.ifeng.com/c/8zLxJW2Foc7",
+          "source": "凤凰网",
+          "ranks": [
+            4,
+            3
+          ],
+          "is_new": false,
+          "appearance_count": 2,
+          "time_info": "[13时51分 ~ 21时29分]"
+        },
+        {
           "title": "直击美以重启伊朗战争最新进展",
           "url": "https://www.toutiao.com/trending/7725029975225204745/",
           "source": "今日头条",
           "ranks": [
             1
           ],
-          "is_new": true,
+          "is_new": false,
           "appearance_count": 1,
           "time_info": "13时51分"
+        },
+        {
+          "title": "美媒：重启打击后美国传话伊朗勿报复",
+          "url": "https://www.toutiao.com/trending/7726113115036716580/",
+          "source": "今日头条",
+          "ranks": [
+            1
+          ],
+          "is_new": true,
+          "appearance_count": 1,
+          "time_info": "21时29分"
         },
         {
           "title": "美国以色列再袭伊朗 为何是现在",
@@ -36,9 +59,20 @@
           "ranks": [
             1
           ],
-          "is_new": true,
+          "is_new": false,
           "appearance_count": 1,
           "time_info": "13时51分"
+        },
+        {
+          "title": "伊朗革命卫队总司令辟谣最高领袖遇害",
+          "url": "https://www.baidu.com/s?wd=%E4%BC%8A%E6%9C%97%E9%9D%A9%E5%91%BD%E5%8D%AB%E9%98%9F%E6%80%BB%E5%8F%B8%E4%BB%A4%E8%BE%9F%E8%B0%A3%E6%9C%80%E9%AB%98%E9%A2%86%E8%A2%96%E9%81%87%E5%AE%B3",
+          "source": "百度热搜",
+          "ranks": [
+            1
+          ],
+          "is_new": true,
+          "appearance_count": 1,
+          "time_info": "21时29分"
         },
         {
           "title": "实时更新丨以方评估认为伊朗最高领袖遇袭身亡",
@@ -47,7 +81,7 @@
           "ranks": [
             1
           ],
-          "is_new": true,
+          "is_new": false,
           "appearance_count": 1,
           "time_info": "13时51分"
         },
@@ -58,9 +92,20 @@
           "ranks": [
             1
           ],
-          "is_new": true,
+          "is_new": false,
           "appearance_count": 1,
           "time_info": "13时51分"
+        },
+        {
+          "title": "中东媒体称伊朗最高领袖身亡",
+          "url": "https://tieba.baidu.com/hottopic/browse/hottopic?topic_id=28390396&amp;topic_name=%E4%B8%AD%E4%B8%9C%E5%AA%92%E4%BD%93%E7%A7%B0%E4%BC%8A%E6%9C%97%E6%9C%80%E9%AB%98%E9%A2%86%E8%A2%96%E8%BA%AB%E4%BA%A1",
+          "source": "贴吧",
+          "ranks": [
+            1
+          ],
+          "is_new": true,
+          "appearance_count": 1,
+          "time_info": "21时29分"
         },
         {
           "title": "以色列声称伊朗最高领袖已身亡",
@@ -69,9 +114,20 @@
           "ranks": [
             1
           ],
-          "is_new": true,
+          "is_new": false,
           "appearance_count": 1,
           "time_info": "13时51分"
+        },
+        {
+          "title": "伊朗革命卫队总司令发声",
+          "url": "https://s.weibo.com/weibo?q=%23%E4%BC%8A%E6%9C%97%E9%9D%A9%E5%91%BD%E5%8D%AB%E9%98%9F%E6%80%BB%E5%8F%B8%E4%BB%A4%E5%8F%91%E5%A3%B0%23&t=31&band_rank=1&Refer=top",
+          "source": "微博",
+          "ranks": [
+            1
+          ],
+          "is_new": true,
+          "appearance_count": 1,
+          "time_info": "21时29分"
         },
         {
           "title": "美国对伊朗发动新一轮大规模空袭，德黑兰传出若干爆炸声，美国为何此时再次发动袭击？后续局势会怎样演变？",
@@ -80,9 +136,20 @@
           "ranks": [
             1
           ],
-          "is_new": true,
+          "is_new": false,
           "appearance_count": 1,
           "time_info": "13时51分"
+        },
+        {
+          "title": "以方政府暂无法确认伊朗最高领袖穆杰塔巴生死，以媒称其已遇害，伊朗军方否认遇害传闻，具体情况到底如何？",
+          "url": "https://www.zhihu.com/question/2122639702310384159",
+          "source": "知乎",
+          "ranks": [
+            1
+          ],
+          "is_new": true,
+          "appearance_count": 1,
+          "time_info": "21时29分"
         },
         {
           "title": "伊朗称击落以色列无人机",
@@ -91,7 +158,7 @@
           "ranks": [
             1
           ],
-          "is_new": true,
+          "is_new": false,
           "appearance_count": 1,
           "time_info": "13时51分"
         },
@@ -107,13 +174,46 @@
           "time_info": "07时28分"
         },
         {
+          "title": "新一届美国国会1月3日中午上任，民主党候任议长已放话：终结伊朗战争、暂停先进AI研发",
+          "url": "https://wallstreetcn.com/articles/3789388",
+          "source": "华尔街见闻",
+          "ranks": [
+            2
+          ],
+          "is_new": true,
+          "appearance_count": 1,
+          "time_info": "21时29分"
+        },
+        {
+          "title": "解读｜直指伊朗最高领袖：美以为何选在此时发动“斩首式”空袭？",
+          "url": "https://m.thepaper.cn/newsDetail_forward_34838650",
+          "source": "澎湃新闻",
+          "ranks": [
+            2
+          ],
+          "is_new": true,
+          "appearance_count": 1,
+          "time_info": "21时29分"
+        },
+        {
+          "title": "美以再袭伊朗，为何选在现在？",
+          "url": "https://news.ifeng.com/c/8zMLXZRFsys",
+          "source": "凤凰网",
+          "ranks": [
+            2
+          ],
+          "is_new": true,
+          "appearance_count": 1,
+          "time_info": "21时29分"
+        },
+        {
           "title": "曝以色列认为伊朗最高领袖穆杰塔巴·哈梅内伊已身亡，具体情况如何？若属实对伊朗及战事走势会有怎样的影响？",
           "url": "https://www.zhihu.com/question/2122639702310384159",
           "source": "知乎",
           "ranks": [
             2
           ],
-          "is_new": true,
+          "is_new": false,
           "appearance_count": 1,
           "time_info": "13时51分"
         },
@@ -135,7 +235,7 @@
           "ranks": [
             2
           ],
-          "is_new": true,
+          "is_new": false,
           "appearance_count": 1,
           "time_info": "13时51分"
         },
@@ -146,7 +246,7 @@
           "ranks": [
             3
           ],
-          "is_new": true,
+          "is_new": false,
           "appearance_count": 1,
           "time_info": "13时51分"
         },
@@ -157,7 +257,7 @@
           "ranks": [
             3
           ],
-          "is_new": true,
+          "is_new": false,
           "appearance_count": 1,
           "time_info": "13时51分"
         },
@@ -168,7 +268,7 @@
           "ranks": [
             3
           ],
-          "is_new": true,
+          "is_new": false,
           "appearance_count": 1,
           "time_info": "13时51分"
         },
@@ -190,9 +290,31 @@
           "ranks": [
             3
           ],
-          "is_new": true,
+          "is_new": false,
           "appearance_count": 1,
           "time_info": "13时51分"
+        },
+        {
+          "title": "伊朗称纳坦兹周边辐射水平未增加。",
+          "url": "https://wallstreetcn.com/livenews/3224949",
+          "source": "华尔街见闻-快讯",
+          "ranks": [
+            3
+          ],
+          "is_new": true,
+          "appearance_count": 1,
+          "time_info": "21时29分"
+        },
+        {
+          "title": "伊朗回应最高领袖遇害说法",
+          "url": "https://www.toutiao.com/trending/7726148018331992090/",
+          "source": "今日头条",
+          "ranks": [
+            4
+          ],
+          "is_new": true,
+          "appearance_count": 1,
+          "time_info": "21时29分"
         },
         {
           "title": "美以对伊朗境内多个目标发动袭击",
@@ -212,20 +334,42 @@
           "ranks": [
             4
           ],
-          "is_new": true,
+          "is_new": false,
           "appearance_count": 1,
           "time_info": "13时51分"
         },
         {
-          "title": "美军公布向伊朗投放“炸弹之母”画面",
-          "url": "https://news.ifeng.com/c/8zLxJW2Foc7",
-          "source": "凤凰网",
+          "title": "以色列媒体称评估认为伊朗最高领袖遇袭身亡",
+          "url": "https://m.thepaper.cn/newsDetail_forward_34838934",
+          "source": "澎湃新闻",
           "ranks": [
             4
           ],
           "is_new": true,
           "appearance_count": 1,
-          "time_info": "13时51分"
+          "time_info": "21时29分"
+        },
+        {
+          "title": "伊朗回应最高领袖遇害传言",
+          "url": "https://s.weibo.com/weibo?q=%23%E4%BC%8A%E6%9C%97%E5%9B%9E%E5%BA%94%E6%9C%80%E9%AB%98%E9%A2%86%E8%A2%96%E9%81%87%E5%AE%B3%E4%BC%A0%E8%A8%80%23&t=31&band_rank=4&Refer=top",
+          "source": "微博",
+          "ranks": [
+            4
+          ],
+          "is_new": true,
+          "appearance_count": 1,
+          "time_info": "21时29分"
+        },
+        {
+          "title": "直击伊朗遭空袭现场",
+          "url": "https://www.douyin.com/hot/2853431",
+          "source": "抖音",
+          "ranks": [
+            4
+          ],
+          "is_new": true,
+          "appearance_count": 1,
+          "time_info": "21时29分"
         },
         {
           "title": "伊朗革命卫队：伊朗航空航天防空部队击落一架以色列“赫尔墨斯450”无人机。",
@@ -234,7 +378,7 @@
           "ranks": [
             4
           ],
-          "is_new": true,
+          "is_new": false,
           "appearance_count": 1,
           "time_info": "13时51分"
         },
@@ -248,6 +392,28 @@
           "is_new": false,
           "appearance_count": 1,
           "time_info": "07时28分"
+        },
+        {
+          "title": "据伊朗迈赫尔通讯社：伊朗与伊拉克交界的沙拉姆切商业边境口岸遭袭。",
+          "url": "https://wallstreetcn.com/livenews/3224948",
+          "source": "华尔街见闻-快讯",
+          "ranks": [
+            4
+          ],
+          "is_new": true,
+          "appearance_count": 1,
+          "time_info": "21时29分"
+        },
+        {
+          "title": "伊朗称将给敌人永生难忘的教训",
+          "url": "https://www.toutiao.com/trending/7726043303730332169/",
+          "source": "今日头条",
+          "ranks": [
+            5
+          ],
+          "is_new": true,
+          "appearance_count": 1,
+          "time_info": "21时29分"
         },
         {
           "title": "伊朗武装部队已向敌方目标发射导弹",
@@ -267,9 +433,20 @@
           "ranks": [
             5
           ],
-          "is_new": true,
+          "is_new": false,
           "appearance_count": 1,
           "time_info": "13时51分"
+        },
+        {
+          "title": "伊朗情报部称已发现多个与美以有关联的武装团伙",
+          "url": "https://news.ifeng.com/c/8zMKacvAZxo",
+          "source": "凤凰网",
+          "ranks": [
+            5
+          ],
+          "is_new": true,
+          "appearance_count": 1,
+          "time_info": "21时29分"
         },
         {
           "title": "美国对伊朗发动大规模空袭",
@@ -289,7 +466,7 @@
           "ranks": [
             5
           ],
-          "is_new": true,
+          "is_new": false,
           "appearance_count": 1,
           "time_info": "13时51分"
         },
@@ -300,9 +477,31 @@
           "ranks": [
             5
           ],
-          "is_new": true,
+          "is_new": false,
           "appearance_count": 1,
           "time_info": "13时51分"
+        },
+        {
+          "title": "伊朗革命卫队海军指挥部：所有油轮必须在一小时内驶离波斯湾和阿曼湾的码头，并保持至少20海里（约37公里）的安全距离。",
+          "url": "https://flash.jin10.com/detail/20270102210250875800",
+          "source": "金十数据",
+          "ranks": [
+            5
+          ],
+          "is_new": true,
+          "appearance_count": 1,
+          "time_info": "21时29分"
+        },
+        {
+          "title": "以军发布视频：出动200多架战机，大规模空袭伊朗",
+          "url": "https://wallstreetcn.com/livenews/3224947",
+          "source": "华尔街见闻-快讯",
+          "ranks": [
+            5
+          ],
+          "is_new": true,
+          "appearance_count": 1,
+          "time_info": "21时29分"
         },
         {
           "title": "伊朗首都德黑兰发生爆炸",
@@ -317,6 +516,55 @@
           "time_info": "[07时28分 ~ 13时51分]"
         },
         {
+          "title": "美以突袭伊朗引爆新年首战！链上原油合约飙涨逾7%、比特币失守4.7万，全球市场紧盯周一开盘",
+          "url": "https://wallstreetcn.com/articles/3789389",
+          "source": "华尔街见闻",
+          "ranks": [
+            9,
+            4
+          ],
+          "is_new": false,
+          "appearance_count": 2,
+          "time_info": "[13时51分 ~ 21时29分]"
+        },
+        {
+          "title": "美媒称伊朗最高领袖位于马什哈德的地堡遭袭",
+          "url": "https://m.thepaper.cn/newsDetail_forward_34837605",
+          "source": "澎湃新闻",
+          "ranks": [
+            11,
+            5
+          ],
+          "is_new": false,
+          "appearance_count": 2,
+          "time_info": "[13时51分 ~ 21时29分]"
+        },
+        {
+          "title": "美国对伊朗发动大规模空袭",
+          "url": "https://www.douyin.com/hot/2853009",
+          "source": "抖音",
+          "ranks": [
+            8,
+            18,
+            26
+          ],
+          "is_new": false,
+          "appearance_count": 3,
+          "time_info": "[07时28分 ~ 21时29分]"
+        },
+        {
+          "title": "美军在对伊朗新一轮打击中投下 GBU-43「炸弹之母」，为何时隔十年再次启用这种炸弹？威力有多大？",
+          "url": "https://www.zhihu.com/question/2122629801613735227",
+          "source": "知乎",
+          "ranks": [
+            6,
+            11
+          ],
+          "is_new": false,
+          "appearance_count": 2,
+          "time_info": "[13时51分 ~ 21时29分]"
+        },
+        {
           "title": "美国称扣押数亿美元“关联伊朗”的加密货币资产",
           "url": "https://wallstreetcn.com/livenews/3224643",
           "source": "华尔街见闻-快讯",
@@ -329,16 +577,16 @@
           "time_info": "[01时17分 ~ 07时28分]"
         },
         {
-          "title": "美国对伊朗发动大规模空袭",
-          "url": "https://www.douyin.com/hot/2853009",
+          "title": "美军对伊朗使用“炸弹之母”",
+          "url": "https://www.douyin.com/hot/2853337",
           "source": "抖音",
           "ranks": [
-            8,
-            18
+            9,
+            22
           ],
           "is_new": false,
           "appearance_count": 2,
-          "time_info": "[07时28分 ~ 13时51分]"
+          "time_info": "[13时51分 ~ 21时29分]"
         },
         {
           "title": "伊朗称两艘超级油轮在霍尔木兹海峡附近发生爆炸",
@@ -353,6 +601,42 @@
           "time_info": "[01时17分 ~ 07时28分]"
         },
         {
+          "title": "新闻蒸馏器｜美以重启对伊朗大规模空袭：目标直指最高领袖与核设施",
+          "url": "https://m.thepaper.cn/newsDetail_forward_34837962",
+          "source": "澎湃新闻",
+          "ranks": [
+            14,
+            15
+          ],
+          "is_new": false,
+          "appearance_count": 2,
+          "time_info": "[13时51分 ~ 21时29分]"
+        },
+        {
+          "title": "伊朗称摧毁以色列国防部建筑",
+          "url": "https://www.douyin.com/hot/2853586",
+          "source": "抖音",
+          "ranks": [
+            14,
+            21
+          ],
+          "is_new": false,
+          "appearance_count": 2,
+          "time_info": "[13时51分 ~ 21时29分]"
+        },
+        {
+          "title": "伊朗最高领袖的地堡遭袭",
+          "url": "https://www.douyin.com/hot/2853276",
+          "source": "抖音",
+          "ranks": [
+            15,
+            24
+          ],
+          "is_new": false,
+          "appearance_count": 2,
+          "time_info": "[13时51分 ~ 21时29分]"
+        },
+        {
           "title": "伊朗否认向古巴提供无人机和进攻性武器",
           "url": "https://wallstreetcn.com/livenews/3224628",
           "source": "华尔街见闻-快讯",
@@ -363,6 +647,39 @@
           "is_new": false,
           "appearance_count": 2,
           "time_info": "[01时17分 ~ 07时28分]"
+        },
+        {
+          "title": "中东媒体：穆杰塔巴已身亡；英媒称伊朗最高领袖未在袭击中身亡",
+          "url": "https://wallstreetcn.com/articles/3789432",
+          "source": "华尔街见闻",
+          "ranks": [
+            6
+          ],
+          "is_new": true,
+          "appearance_count": 1,
+          "time_info": "21时29分"
+        },
+        {
+          "title": "美以为何再袭伊朗",
+          "url": "https://search.bilibili.com/all?keyword=%E7%BE%8E%E4%BB%A5%E4%B8%BA%E4%BD%95%E5%86%8D%E8%A2%AD%E4%BC%8A%E6%9C%97",
+          "source": "bilibili 热搜",
+          "ranks": [
+            6
+          ],
+          "is_new": true,
+          "appearance_count": 1,
+          "time_info": "21时29分"
+        },
+        {
+          "title": "美军公布最新对伊朗作战视频",
+          "url": "https://news.ifeng.com/c/8zMNWzalxes",
+          "source": "凤凰网",
+          "ranks": [
+            6
+          ],
+          "is_new": true,
+          "appearance_count": 1,
+          "time_info": "21时29分"
         },
         {
           "title": "美军空袭伊朗前的一幕再现",
@@ -376,15 +693,26 @@
           "time_info": "07时28分"
         },
         {
-          "title": "美军在对伊朗新一轮打击中投下 GBU-43「炸弹之母」，为何时隔十年再次启用这种炸弹？威力有多大？",
-          "url": "https://www.zhihu.com/question/2122629801613735227",
+          "title": "美以袭击致伊朗97死389伤",
+          "url": "https://s.weibo.com/weibo?q=%23%E7%BE%8E%E4%BB%A5%E8%A2%AD%E5%87%BB%E8%87%B4%E4%BC%8A%E6%9C%9797%E6%AD%BB389%E4%BC%A4%23&t=31&band_rank=6&Refer=top",
+          "source": "微博",
+          "ranks": [
+            6
+          ],
+          "is_new": true,
+          "appearance_count": 1,
+          "time_info": "21时29分"
+        },
+        {
+          "title": "伊朗总统称将对侵略者予以有力回击，凭伊朗现在的军事力量，能牵制美以吗？战争局势是否会进一步升级？",
+          "url": "https://www.zhihu.com/question/2122713012964554035",
           "source": "知乎",
           "ranks": [
             6
           ],
           "is_new": true,
           "appearance_count": 1,
-          "time_info": "13时51分"
+          "time_info": "21时29分"
         },
         {
           "title": "伊朗领空航班清空",
@@ -393,7 +721,7 @@
           "ranks": [
             6
           ],
-          "is_new": true,
+          "is_new": false,
           "appearance_count": 1,
           "time_info": "13时51分"
         },
@@ -404,9 +732,20 @@
           "ranks": [
             7
           ],
-          "is_new": true,
+          "is_new": false,
           "appearance_count": 1,
           "time_info": "13时51分"
+        },
+        {
+          "title": "伊朗前科学技术部长身亡",
+          "url": "https://www.toutiao.com/trending/7726132274932974107/",
+          "source": "今日头条",
+          "ranks": [
+            7
+          ],
+          "is_new": true,
+          "appearance_count": 1,
+          "time_info": "21时29分"
         },
         {
           "title": "伊朗多地传出爆炸声",
@@ -426,9 +765,20 @@
           "ranks": [
             7
           ],
-          "is_new": true,
+          "is_new": false,
           "appearance_count": 1,
           "time_info": "13时51分"
+        },
+        {
+          "title": "与伊朗核能研究、导弹开发有关联的前伊朗科学部长遇害",
+          "url": "https://news.ifeng.com/c/8zMUy0hpj6V",
+          "source": "凤凰网",
+          "ranks": [
+            7
+          ],
+          "is_new": true,
+          "appearance_count": 1,
+          "time_info": "21时29分"
         },
         {
           "title": "伊朗最高国家安全委员会副秘书身亡",
@@ -437,7 +787,7 @@
           "ranks": [
             7
           ],
-          "is_new": true,
+          "is_new": false,
           "appearance_count": 1,
           "time_info": "13时51分"
         },
@@ -459,7 +809,7 @@
           "ranks": [
             7
           ],
-          "is_new": true,
+          "is_new": false,
           "appearance_count": 1,
           "time_info": "13时51分"
         },
@@ -470,9 +820,31 @@
           "ranks": [
             7
           ],
-          "is_new": true,
+          "is_new": false,
           "appearance_count": 1,
           "time_info": "13时51分"
+        },
+        {
+          "title": "以色列声称伊朗最高领袖已身亡，尚无法确认",
+          "url": "https://m.thepaper.cn/newsDetail_forward_34838566",
+          "source": "澎湃新闻",
+          "ranks": [
+            8
+          ],
+          "is_new": true,
+          "appearance_count": 1,
+          "time_info": "21时29分"
+        },
+        {
+          "title": "国际原子能机构：伊朗证实福尔多核设施遭袭",
+          "url": "https://news.ifeng.com/c/8zMLs0Gjnt1",
+          "source": "凤凰网",
+          "ranks": [
+            8
+          ],
+          "is_new": true,
+          "appearance_count": 1,
+          "time_info": "21时29分"
         },
         {
           "title": "据开源情报研究团队Faytuks Network：以色列和美国战斗机在伊拉克东北部苏莱曼尼亚西北的皮拉马古恩上空活动频繁。几乎可以肯定，一个打击方案正在准备中，或许只是在等待攻击伊朗的绿灯。",
@@ -484,6 +856,17 @@
           "is_new": false,
           "appearance_count": 1,
           "time_info": "07时28分"
+        },
+        {
+          "title": "据以色列i24新闻报道，过去几分钟内，东地中海岛国塞浦路斯的利马索尔市上空传出两声爆炸声，可能与拦截伊朗导弹有关。",
+          "url": "https://flash.jin10.com/detail/20270102205916853800",
+          "source": "金十数据",
+          "ranks": [
+            8
+          ],
+          "is_new": true,
+          "appearance_count": 1,
+          "time_info": "21时29分"
         },
         {
           "title": "伊朗方面消息：预计伊朗的报复性打击将在几分钟内开始。",
@@ -503,31 +886,64 @@
           "ranks": [
             8
           ],
-          "is_new": true,
+          "is_new": false,
           "appearance_count": 1,
           "time_info": "13时51分"
         },
         {
-          "title": "美以突袭伊朗引爆新年首战！链上原油合约飙涨逾7%、比特币失守4.7万，全球市场紧盯周一开盘",
-          "url": "https://wallstreetcn.com/articles/3789389",
-          "source": "华尔街见闻",
+          "title": "黎真主党谴责美以对伊朗发动军事打击",
+          "url": "https://wallstreetcn.com/livenews/3224943",
+          "source": "华尔街见闻-快讯",
+          "ranks": [
+            8
+          ],
+          "is_new": true,
+          "appearance_count": 1,
+          "time_info": "21时29分"
+        },
+        {
+          "title": "若穆杰塔巴被证实身亡 伊朗会怎么做",
+          "url": "https://www.baidu.com/s?wd=%E8%8B%A5%E7%A9%86%E6%9D%B0%E5%A1%94%E5%B7%B4%E8%A2%AB%E8%AF%81%E5%AE%9E%E8%BA%AB%E4%BA%A1+%E4%BC%8A%E6%9C%97%E4%BC%9A%E6%80%8E%E4%B9%88%E5%81%9A",
+          "source": "百度热搜",
           "ranks": [
             9
           ],
           "is_new": true,
           "appearance_count": 1,
-          "time_info": "13时51分"
+          "time_info": "21时29分"
         },
         {
-          "title": "美军对伊朗使用“炸弹之母”",
-          "url": "https://www.douyin.com/hot/2853337",
-          "source": "抖音",
+          "title": "解读｜专家：美以已消除对伊朗战略分歧，“斩首”行动或刺激伊朗报复升级",
+          "url": "https://m.thepaper.cn/newsDetail_forward_34839572",
+          "source": "澎湃新闻",
           "ranks": [
             9
           ],
           "is_new": true,
           "appearance_count": 1,
-          "time_info": "13时51分"
+          "time_info": "21时29分"
+        },
+        {
+          "title": "以方消息称伊朗最高领袖已身亡",
+          "url": "https://search.bilibili.com/all?keyword=%E4%BB%A5%E6%96%B9%E6%B6%88%E6%81%AF%E7%A7%B0%E4%BC%8A%E6%9C%97%E6%9C%80%E9%AB%98%E9%A2%86%E8%A2%96%E5%B7%B2%E8%BA%AB%E4%BA%A1",
+          "source": "bilibili 热搜",
+          "ranks": [
+            9
+          ],
+          "is_new": true,
+          "appearance_count": 1,
+          "time_info": "21时29分"
+        },
+        {
+          "title": "伊朗米纳卜小学再遭美以袭击，10个月前遇袭致168名儿童遇害",
+          "url": "https://news.ifeng.com/c/8zMKZgyA2Ia",
+          "source": "凤凰网",
+          "ranks": [
+            9
+          ],
+          "is_new": true,
+          "appearance_count": 1,
+          "time_info": "21时29分"
         },
         {
           "title": "以军开始对伊朗军事设施发动新一轮打击",
@@ -536,9 +952,20 @@
           "ranks": [
             9
           ],
-          "is_new": true,
+          "is_new": false,
           "appearance_count": 1,
           "time_info": "13时51分"
+        },
+        {
+          "title": "伊朗卫队高级指挥官瓦希迪通过电话对国家电视台表示：否认有关莫杰塔巴·哈梅内伊在近期袭击中丧生的报道。",
+          "url": "https://wallstreetcn.com/livenews/3224942",
+          "source": "华尔街见闻-快讯",
+          "ranks": [
+            9
+          ],
+          "is_new": true,
+          "appearance_count": 1,
+          "time_info": "21时29分"
         },
         {
           "title": "伊朗称已向敌方发射导弹",
@@ -558,7 +985,7 @@
           "ranks": [
             10
           ],
-          "is_new": true,
+          "is_new": false,
           "appearance_count": 1,
           "time_info": "13时51分"
         },
@@ -569,7 +996,7 @@
           "ranks": [
             10
           ],
-          "is_new": true,
+          "is_new": false,
           "appearance_count": 1,
           "time_info": "13时51分"
         },
@@ -580,7 +1007,7 @@
           "ranks": [
             10
           ],
-          "is_new": true,
+          "is_new": false,
           "appearance_count": 1,
           "time_info": "13时51分"
         },
@@ -591,20 +1018,20 @@
           "ranks": [
             10
           ],
-          "is_new": true,
+          "is_new": false,
           "appearance_count": 1,
           "time_info": "13时51分"
         },
         {
-          "title": "美媒称伊朗最高领袖位于马什哈德的地堡遭袭",
-          "url": "https://m.thepaper.cn/newsDetail_forward_34837605",
-          "source": "澎湃新闻",
+          "title": "以色列政府发言人说目前无法确定伊朗最高领袖生死",
+          "url": "https://wallstreetcn.com/livenews/3224941",
+          "source": "华尔街见闻-快讯",
           "ranks": [
-            11
+            10
           ],
           "is_new": true,
           "appearance_count": 1,
-          "time_info": "13时51分"
+          "time_info": "21时29分"
         },
         {
           "title": "伊朗最高国家安全委员会秘书雷扎伊：伊朗武装部队已识别敌方所有弱点，并更新了针对敌方的打击目标清单。",
@@ -613,7 +1040,7 @@
           "ranks": [
             11
           ],
-          "is_new": true,
+          "is_new": false,
           "appearance_count": 1,
           "time_info": "13时51分"
         },
@@ -624,9 +1051,20 @@
           "ranks": [
             11
           ],
-          "is_new": true,
+          "is_new": false,
           "appearance_count": 1,
           "time_info": "13时51分"
+        },
+        {
+          "title": "媒体援引三名伊朗高级消息人士报道称，若最高领袖穆杰塔巴·哈梅内伊去世，伊朗的实际权力很可能掌握在最高国家安全委员会的资深成员手中。",
+          "url": "https://wallstreetcn.com/livenews/3224940",
+          "source": "华尔街见闻-快讯",
+          "ranks": [
+            11
+          ],
+          "is_new": true,
+          "appearance_count": 1,
+          "time_info": "21时29分"
         },
         {
           "title": "以媒称评估认为伊朗最高领袖遇袭身亡",
@@ -635,9 +1073,20 @@
           "ranks": [
             12
           ],
-          "is_new": true,
+          "is_new": false,
           "appearance_count": 1,
           "time_info": "13时51分"
+        },
+        {
+          "title": "英媒称伊朗最高领袖未在袭击中身亡",
+          "url": "https://www.baidu.com/s?wd=%E8%8B%B1%E5%AA%92%E7%A7%B0%E4%BC%8A%E6%9C%97%E6%9C%80%E9%AB%98%E9%A2%86%E8%A2%96%E6%9C%AA%E5%9C%A8%E8%A2%AD%E5%87%BB%E4%B8%AD%E8%BA%AB%E4%BA%A1",
+          "source": "百度热搜",
+          "ranks": [
+            12
+          ],
+          "is_new": true,
+          "appearance_count": 1,
+          "time_info": "21时29分"
         },
         {
           "title": "消息称以色列试图刺杀伊朗最高领袖，伊朗方面表示已向敌方目标发射导弹，本轮冲突可能会持续多久？",
@@ -646,7 +1095,7 @@
           "ranks": [
             12
           ],
-          "is_new": true,
+          "is_new": false,
           "appearance_count": 1,
           "time_info": "13时51分"
         },
@@ -657,9 +1106,20 @@
           "ranks": [
             12
           ],
-          "is_new": true,
+          "is_new": false,
           "appearance_count": 1,
           "time_info": "13时51分"
+        },
+        {
+          "title": "伊朗司法机构发言人就赛义德·贾利利及其妻子、子女遇难一事表示哀悼，并强调有必要通过法律和国际渠道追究这起罪行的责任。",
+          "url": "https://flash.jin10.com/detail/20270102205711832800",
+          "source": "金十数据",
+          "ranks": [
+            12
+          ],
+          "is_new": true,
+          "appearance_count": 1,
+          "time_info": "21时29分"
         },
         {
           "title": "据伊朗迈赫尔通讯社：伊朗最高国家安全委员会秘书致伊朗民众的视频讲话将于几分钟后发布。",
@@ -668,9 +1128,20 @@
           "ranks": [
             12
           ],
-          "is_new": true,
+          "is_new": false,
           "appearance_count": 1,
           "time_info": "13时51分"
+        },
+        {
+          "title": "伊朗发布反击视频 导弹飞向美以目标",
+          "url": "https://www.toutiao.com/trending/7726126434343010866/",
+          "source": "今日头条",
+          "ranks": [
+            13
+          ],
+          "is_new": true,
+          "appearance_count": 1,
+          "time_info": "21时29分"
         },
         {
           "title": "伊朗发动猛烈反击",
@@ -679,31 +1150,42 @@
           "ranks": [
             13
           ],
-          "is_new": true,
+          "is_new": false,
           "appearance_count": 1,
           "time_info": "13时51分"
         },
         {
-          "title": "新闻蒸馏器｜美以重启对伊朗大规模空袭：目标直指最高领袖与核设施",
-          "url": "https://m.thepaper.cn/newsDetail_forward_34837962",
-          "source": "澎湃新闻",
+          "title": "伊朗最高领袖穆杰塔巴生死成谜",
+          "url": "https://www.baidu.com/s?wd=%E4%BC%8A%E6%9C%97%E6%9C%80%E9%AB%98%E9%A2%86%E8%A2%96%E7%A9%86%E6%9D%B0%E5%A1%94%E5%B7%B4%E7%94%9F%E6%AD%BB%E6%88%90%E8%B0%9C",
+          "source": "百度热搜",
           "ranks": [
-            14
+            13
           ],
           "is_new": true,
           "appearance_count": 1,
-          "time_info": "13时51分"
+          "time_info": "21时29分"
         },
         {
-          "title": "伊朗称摧毁以色列国防部建筑",
-          "url": "https://www.douyin.com/hot/2853586",
-          "source": "抖音",
+          "title": "中东媒体称伊朗最高领袖身亡",
+          "url": "https://s.weibo.com/weibo?q=%23%E4%B8%AD%E4%B8%9C%E5%AA%92%E4%BD%93%E7%A7%B0%E4%BC%8A%E6%9C%97%E6%9C%80%E9%AB%98%E9%A2%86%E8%A2%96%E8%BA%AB%E4%BA%A1%23&t=31&band_rank=13&Refer=top",
+          "source": "微博",
           "ranks": [
-            14
+            13
           ],
           "is_new": true,
           "appearance_count": 1,
-          "time_info": "13时51分"
+          "time_info": "21时29分"
+        },
+        {
+          "title": "以色列国家安全事务发言人：伊朗目前不存在任何迫在眉睫的化学武器威胁，但其正在推进相关研发工作。",
+          "url": "https://flash.jin10.com/detail/20270102205557543800",
+          "source": "金十数据",
+          "ranks": [
+            13
+          ],
+          "is_new": true,
+          "appearance_count": 1,
+          "time_info": "21时29分"
         },
         {
           "title": "据伊朗媒体报道，伊朗萨韦市逮捕33名涉嫌参与2023年12月骚乱的人员。",
@@ -723,20 +1205,31 @@
           "ranks": [
             14
           ],
-          "is_new": true,
+          "is_new": false,
           "appearance_count": 1,
           "time_info": "13时51分"
         },
         {
-          "title": "伊朗最高领袖的地堡遭袭",
-          "url": "https://www.douyin.com/hot/2853276",
-          "source": "抖音",
+          "title": "美以再袭伊朗三大核设施，“镐山”设施暂未发现遭袭证据",
+          "url": "https://flash.jin10.com/detail/20270102205547377800",
+          "source": "金十数据",
+          "ranks": [
+            14
+          ],
+          "is_new": true,
+          "appearance_count": 1,
+          "time_info": "21时29分"
+        },
+        {
+          "title": "伊朗第一副总统发表声明",
+          "url": "https://www.toutiao.com/trending/7725447531467407411/",
+          "source": "今日头条",
           "ranks": [
             15
           ],
           "is_new": true,
           "appearance_count": 1,
-          "time_info": "13时51分"
+          "time_info": "21时29分"
         },
         {
           "title": "伊朗最高国家安全委员会秘书雷扎伊：我们将给予敌人沉重打击，其程度将是历史上前所未见的。在当前形势下，维护团结与凝聚力是最重要的事情。",
@@ -745,7 +1238,7 @@
           "ranks": [
             15
           ],
-          "is_new": true,
+          "is_new": false,
           "appearance_count": 1,
           "time_info": "13时51分"
         },
@@ -756,9 +1249,20 @@
           "ranks": [
             16
           ],
-          "is_new": true,
+          "is_new": false,
           "appearance_count": 1,
           "time_info": "13时51分"
+        },
+        {
+          "title": "伊朗最高领袖社媒账号再次更新动态",
+          "url": "https://www.toutiao.com/trending/7726130934491139638/",
+          "source": "今日头条",
+          "ranks": [
+            16
+          ],
+          "is_new": true,
+          "appearance_count": 1,
+          "time_info": "21时29分"
         },
         {
           "title": "伊朗前最高安全官员遇袭身亡",
@@ -767,7 +1271,7 @@
           "ranks": [
             16
           ],
-          "is_new": true,
+          "is_new": false,
           "appearance_count": 1,
           "time_info": "13时51分"
         },
@@ -789,7 +1293,7 @@
           "ranks": [
             16
           ],
-          "is_new": true,
+          "is_new": false,
           "appearance_count": 1,
           "time_info": "13时51分"
         },
@@ -800,9 +1304,42 @@
           "ranks": [
             16
           ],
-          "is_new": true,
+          "is_new": false,
           "appearance_count": 1,
           "time_info": "13时51分"
+        },
+        {
+          "title": "伊朗革命卫队总司令回应“最高领袖遇害”说法",
+          "url": "https://wallstreetcn.com/livenews/3224934",
+          "source": "华尔街见闻-快讯",
+          "ranks": [
+            16
+          ],
+          "is_new": true,
+          "appearance_count": 1,
+          "time_info": "21时29分"
+        },
+        {
+          "title": "伊朗最高领袖社媒账号再次更新动态",
+          "url": "https://www.baidu.com/s?wd=%E4%BC%8A%E6%9C%97%E6%9C%80%E9%AB%98%E9%A2%86%E8%A2%96%E7%A4%BE%E5%AA%92%E8%B4%A6%E5%8F%B7%E5%86%8D%E6%AC%A1%E6%9B%B4%E6%96%B0%E5%8A%A8%E6%80%81",
+          "source": "百度热搜",
+          "ranks": [
+            17
+          ],
+          "is_new": true,
+          "appearance_count": 1,
+          "time_info": "21时29分"
+        },
+        {
+          "title": "伊朗宣布进入跨境战争状态",
+          "url": "https://s.weibo.com/weibo?q=%23%E4%BC%8A%E6%9C%97%E5%AE%A3%E5%B8%83%E8%BF%9B%E5%85%A5%E8%B7%A8%E5%A2%83%E6%88%98%E4%BA%89%E7%8A%B6%E6%80%81%23&t=31&band_rank=17&Refer=top",
+          "source": "微博",
+          "ranks": [
+            17
+          ],
+          "is_new": true,
+          "appearance_count": 1,
+          "time_info": "21时29分"
         },
         {
           "title": "伊朗宣布暂时关闭领空",
@@ -811,7 +1348,7 @@
           "ranks": [
             17
           ],
-          "is_new": true,
+          "is_new": false,
           "appearance_count": 1,
           "time_info": "13时51分"
         },
@@ -833,9 +1370,31 @@
           "ranks": [
             17
           ],
-          "is_new": true,
+          "is_new": false,
           "appearance_count": 1,
           "time_info": "13时51分"
+        },
+        {
+          "title": "据伊朗迈赫尔通讯社：伊朗与伊拉克交界的沙拉姆切商业边境口岸遭袭。",
+          "url": "https://flash.jin10.com/detail/20270102205128931800",
+          "source": "金十数据",
+          "ranks": [
+            17
+          ],
+          "is_new": true,
+          "appearance_count": 1,
+          "time_info": "21时29分"
+        },
+        {
+          "title": "以官员称伊朗纳坦兹和福尔多核设施遭到“重大破坏”",
+          "url": "https://wallstreetcn.com/livenews/3224933",
+          "source": "华尔街见闻-快讯",
+          "ranks": [
+            17
+          ],
+          "is_new": true,
+          "appearance_count": 1,
+          "time_info": "21时29分"
         },
         {
           "title": "伊朗最高国家安全委员会副秘书身亡",
@@ -844,9 +1403,20 @@
           "ranks": [
             18
           ],
-          "is_new": true,
+          "is_new": false,
           "appearance_count": 1,
           "time_info": "13时51分"
+        },
+        {
+          "title": "伊朗革命卫队公布反击覆盖范围",
+          "url": "https://www.baidu.com/s?wd=%E4%BC%8A%E6%9C%97%E9%9D%A9%E5%91%BD%E5%8D%AB%E9%98%9F%E5%85%AC%E5%B8%83%E5%8F%8D%E5%87%BB%E8%A6%86%E7%9B%96%E8%8C%83%E5%9B%B4",
+          "source": "百度热搜",
+          "ranks": [
+            18
+          ],
+          "is_new": true,
+          "appearance_count": 1,
+          "time_info": "21时29分"
         },
         {
           "title": "美以联合打击伊朗画面曝光",
@@ -855,7 +1425,7 @@
           "ranks": [
             18
           ],
-          "is_new": true,
+          "is_new": false,
           "appearance_count": 1,
           "time_info": "13时51分"
         },
@@ -877,7 +1447,7 @@
           "ranks": [
             18
           ],
-          "is_new": true,
+          "is_new": false,
           "appearance_count": 1,
           "time_info": "13时51分"
         },
@@ -888,9 +1458,31 @@
           "ranks": [
             18
           ],
-          "is_new": true,
+          "is_new": false,
           "appearance_count": 1,
           "time_info": "13时51分"
+        },
+        {
+          "title": "伊朗革命卫队最高指挥官瓦希迪通过电话向国家电视台表示：敌人正在攻击部分基础设施，迫使伊朗采取对等行动。",
+          "url": "https://wallstreetcn.com/livenews/3224932",
+          "source": "华尔街见闻-快讯",
+          "ranks": [
+            18
+          ],
+          "is_new": true,
+          "appearance_count": 1,
+          "time_info": "21时29分"
+        },
+        {
+          "title": "伊朗革命卫队总司令通过伊媒发声",
+          "url": "https://www.toutiao.com/trending/7726139646182166025/",
+          "source": "今日头条",
+          "ranks": [
+            19
+          ],
+          "is_new": true,
+          "appearance_count": 1,
+          "time_info": "21时29分"
         },
         {
           "title": "伊朗称摧毁以色列国防部建筑",
@@ -899,7 +1491,7 @@
           "ranks": [
             19
           ],
-          "is_new": true,
+          "is_new": false,
           "appearance_count": 1,
           "time_info": "13时51分"
         },
@@ -910,9 +1502,20 @@
           "ranks": [
             19
           ],
-          "is_new": true,
+          "is_new": false,
           "appearance_count": 1,
           "time_info": "13时51分"
+        },
+        {
+          "title": "法国外长：面对美国和以色列对伊朗的军事行动，以及伊朗的反击，确保在该地区的法国公民的安全是我的首要任务。外交部的危机小组已被启动。今晚我将在外交部主持与我们在该地区所有大使馆的危机会议，以协调我们的外交行动并确保保护我们的同胞。",
+          "url": "https://flash.jin10.com/detail/20270102204911399800",
+          "source": "金十数据",
+          "ranks": [
+            19
+          ],
+          "is_new": true,
+          "appearance_count": 1,
+          "time_info": "21时29分"
         },
         {
           "title": "以色列媒体称评估认为伊朗最高领袖遇袭身亡",
@@ -921,9 +1524,31 @@
           "ranks": [
             19
           ],
-          "is_new": true,
+          "is_new": false,
           "appearance_count": 1,
           "time_info": "13时51分"
+        },
+        {
+          "title": "伊朗伊斯兰革命卫队总司令艾哈迈德·瓦希迪： 我正在接受你们的采访，这本身就说明了敌人的谎言有多么离谱。 敌人经常发表诸如此类毫无根据的言论，应该不予理会。 这是敌人试图给那些企图煽动动乱、破坏国家稳定的人带来希望。",
+          "url": "https://wallstreetcn.com/livenews/3224931",
+          "source": "华尔街见闻-快讯",
+          "ranks": [
+            19
+          ],
+          "is_new": true,
+          "appearance_count": 1,
+          "time_info": "21时29分"
+        },
+        {
+          "title": "一夜过去伊朗局势怎么样",
+          "url": "https://www.douyin.com/hot/2853822",
+          "source": "抖音",
+          "ranks": [
+            20
+          ],
+          "is_new": true,
+          "appearance_count": 1,
+          "time_info": "21时29分"
         },
         {
           "title": "据伊朗迈赫尔通讯社：伊朗最高国家安全委员会秘书致伊朗民众的视频讲话将于几分钟后发布。",
@@ -932,9 +1557,20 @@
           "ranks": [
             20
           ],
-          "is_new": true,
+          "is_new": false,
           "appearance_count": 1,
           "time_info": "13时51分"
+        },
+        {
+          "title": "穆杰塔巴生死未卜之际，伊朗安全层准备主导战局，雷扎伊或成主导",
+          "url": "https://flash.jin10.com/detail/20270102204719379800",
+          "source": "金十数据",
+          "ranks": [
+            20
+          ],
+          "is_new": true,
+          "appearance_count": 1,
+          "time_info": "21时29分"
         },
         {
           "title": "美军战机从航母上起飞 空袭伊朗",
@@ -943,9 +1579,20 @@
           "ranks": [
             21
           ],
-          "is_new": true,
+          "is_new": false,
           "appearance_count": 1,
           "time_info": "13时51分"
+        },
+        {
+          "title": "以媒称伊朗最高领袖已遇袭身亡",
+          "url": "https://www.baidu.com/s?wd=%E4%BB%A5%E5%AA%92%E7%A7%B0%E4%BC%8A%E6%9C%97%E6%9C%80%E9%AB%98%E9%A2%86%E8%A2%96%E5%B7%B2%E9%81%87%E8%A2%AD%E8%BA%AB%E4%BA%A1",
+          "source": "百度热搜",
+          "ranks": [
+            21
+          ],
+          "is_new": true,
+          "appearance_count": 1,
+          "time_info": "21时29分"
         },
         {
           "title": "伊朗最高国家安全委员会秘书雷扎伊：敌人应当知道，若再次侵略伊朗，将面对伊朗武装部队全新的力量和进攻能力，这是他们此前从未经历过的。由此引发的全球空前经济危机，责任将完全由你们承担。",
@@ -959,13 +1606,24 @@
           "time_info": "07时28分"
         },
         {
+          "title": "以色列国防安全发言人：我们发现伊朗试图招募以色列公民。（阿拉比亚电视台）",
+          "url": "https://flash.jin10.com/detail/20270102204635822800",
+          "source": "金十数据",
+          "ranks": [
+            21
+          ],
+          "is_new": true,
+          "appearance_count": 1,
+          "time_info": "21时29分"
+        },
+        {
           "title": "美军称两艘航母对伊朗开展军事行动",
           "url": "https://wallstreetcn.com/livenews/3224801",
           "source": "华尔街见闻-快讯",
           "ranks": [
             21
           ],
-          "is_new": true,
+          "is_new": false,
           "appearance_count": 1,
           "time_info": "13时51分"
         },
@@ -976,9 +1634,20 @@
           "ranks": [
             22
           ],
-          "is_new": true,
+          "is_new": false,
           "appearance_count": 1,
           "time_info": "13时51分"
+        },
+        {
+          "title": "多国谴责美以袭击伊朗",
+          "url": "https://www.toutiao.com/trending/7725431275657953295/",
+          "source": "今日头条",
+          "ranks": [
+            22
+          ],
+          "is_new": true,
+          "appearance_count": 1,
+          "time_info": "21时29分"
         },
         {
           "title": "伊朗议长称将对敌人实施毁灭性打击",
@@ -987,9 +1656,20 @@
           "ranks": [
             22
           ],
-          "is_new": true,
+          "is_new": false,
           "appearance_count": 1,
           "time_info": "13时51分"
+        },
+        {
+          "title": "美以袭击已致伊朗97死389伤",
+          "url": "https://www.baidu.com/s?wd=%E7%BE%8E%E4%BB%A5%E8%A2%AD%E5%87%BB%E5%B7%B2%E8%87%B4%E4%BC%8A%E6%9C%9797%E6%AD%BB389%E4%BC%A4",
+          "source": "百度热搜",
+          "ranks": [
+            22
+          ],
+          "is_new": true,
+          "appearance_count": 1,
+          "time_info": "21时29分"
         },
         {
           "title": "美军公布向伊朗投放炸弹之母画面",
@@ -998,7 +1678,7 @@
           "ranks": [
             22
           ],
-          "is_new": true,
+          "is_new": false,
           "appearance_count": 1,
           "time_info": "13时51分"
         },
@@ -1009,9 +1689,20 @@
           "ranks": [
             22
           ],
-          "is_new": true,
+          "is_new": false,
           "appearance_count": 1,
           "time_info": "13时51分"
+        },
+        {
+          "title": "以色列国家安全发言人：目前很难确定伊朗最高领袖穆杰塔巴·哈梅内伊的生死情况。",
+          "url": "https://flash.jin10.com/detail/20270102204304144800",
+          "source": "金十数据",
+          "ranks": [
+            22
+          ],
+          "is_new": true,
+          "appearance_count": 1,
+          "time_info": "21时29分"
         },
         {
           "title": "伊朗革命卫队对美以发动第4波打击",
@@ -1020,7 +1711,7 @@
           "ranks": [
             22
           ],
-          "is_new": true,
+          "is_new": false,
           "appearance_count": 1,
           "time_info": "13时51分"
         },
@@ -1031,9 +1722,20 @@
           "ranks": [
             23
           ],
-          "is_new": true,
+          "is_new": false,
           "appearance_count": 1,
           "time_info": "13时51分"
+        },
+        {
+          "title": "伊朗将进行毁灭性回击",
+          "url": "https://s.weibo.com/weibo?q=%23%E4%BC%8A%E6%9C%97%E5%B0%86%E8%BF%9B%E8%A1%8C%E6%AF%81%E7%81%AD%E6%80%A7%E5%9B%9E%E5%87%BB%23&t=31&band_rank=23&Refer=top",
+          "source": "微博",
+          "ranks": [
+            23
+          ],
+          "is_new": true,
+          "appearance_count": 1,
+          "time_info": "21时29分"
         },
         {
           "title": "伊朗阿瓦士市周边多地再遭美以导弹袭击",
@@ -1042,9 +1744,20 @@
           "ranks": [
             23
           ],
-          "is_new": true,
+          "is_new": false,
           "appearance_count": 1,
           "time_info": "13时51分"
+        },
+        {
+          "title": "据伊朗塔斯尼姆通讯社：伊朗伊斯兰革命卫队总司令瓦希迪目前正在伊朗新闻电视台（IRINN）进行电视直播访谈。",
+          "url": "https://wallstreetcn.com/livenews/3224927",
+          "source": "华尔街见闻-快讯",
+          "ranks": [
+            23
+          ],
+          "is_new": true,
+          "appearance_count": 1,
+          "time_info": "21时29分"
         },
         {
           "title": "伊朗发布红色网络警报",
@@ -1053,7 +1766,7 @@
           "ranks": [
             24
           ],
-          "is_new": true,
+          "is_new": false,
           "appearance_count": 1,
           "time_info": "13时51分"
         },
@@ -1064,9 +1777,31 @@
           "ranks": [
             24
           ],
-          "is_new": true,
+          "is_new": false,
           "appearance_count": 1,
           "time_info": "13时51分"
+        },
+        {
+          "title": "中方回应美以再次打击伊朗",
+          "url": "https://www.baidu.com/s?wd=%E4%B8%AD%E6%96%B9%E5%9B%9E%E5%BA%94%E7%BE%8E%E4%BB%A5%E5%86%8D%E6%AC%A1%E6%89%93%E5%87%BB%E4%BC%8A%E6%9C%97",
+          "source": "百度热搜",
+          "ranks": [
+            24
+          ],
+          "is_new": true,
+          "appearance_count": 1,
+          "time_info": "21时29分"
+        },
+        {
+          "title": "三位伊朗高级消息人士称，若伊朗最高领袖穆杰塔巴·哈梅内伊身亡，伊朗的实际权力很可能掌握在最高国家安全委员会的资深成员手中。",
+          "url": "https://flash.jin10.com/detail/20270102203949041800",
+          "source": "金十数据",
+          "ranks": [
+            24
+          ],
+          "is_new": true,
+          "appearance_count": 1,
+          "time_info": "21时29分"
         },
         {
           "title": "伊朗最高国家安全委员会副秘书阿里·巴盖里身亡",
@@ -1075,9 +1810,20 @@
           "ranks": [
             24
           ],
-          "is_new": true,
+          "is_new": false,
           "appearance_count": 1,
           "time_info": "13时51分"
+        },
+        {
+          "title": "沙特：伊朗导弹碎片造成利雅得12人丧生。",
+          "url": "https://wallstreetcn.com/livenews/3224925",
+          "source": "华尔街见闻-快讯",
+          "ranks": [
+            24
+          ],
+          "is_new": true,
+          "appearance_count": 1,
+          "time_info": "21时29分"
         },
         {
           "title": "伊朗外长：美国是一个流氓国家",
@@ -1086,9 +1832,20 @@
           "ranks": [
             25
           ],
-          "is_new": true,
+          "is_new": false,
           "appearance_count": 1,
           "time_info": "13时51分"
+        },
+        {
+          "title": "伊朗革命卫队总司令瓦希迪发声",
+          "url": "https://www.baidu.com/s?wd=%E4%BC%8A%E6%9C%97%E9%9D%A9%E5%91%BD%E5%8D%AB%E9%98%9F%E6%80%BB%E5%8F%B8%E4%BB%A4%E7%93%A6%E5%B8%8C%E8%BF%AA%E5%8F%91%E5%A3%B0",
+          "source": "百度热搜",
+          "ranks": [
+            25
+          ],
+          "is_new": true,
+          "appearance_count": 1,
+          "time_info": "21时29分"
         },
         {
           "title": "金十整理：不只是穆杰塔巴·哈梅内伊，美以还以哪些伊朗高层官员为目标？",
@@ -1097,9 +1854,53 @@
           "ranks": [
             25
           ],
-          "is_new": true,
+          "is_new": false,
           "appearance_count": 1,
           "time_info": "13时51分"
+        },
+        {
+          "title": "据阿拉比亚电视台：伊朗国家电视台引用的是伊朗伊斯兰革命卫队总司令艾哈迈德·瓦希迪的录音讲话。",
+          "url": "https://flash.jin10.com/detail/20270102203839805800",
+          "source": "金十数据",
+          "ranks": [
+            25
+          ],
+          "is_new": true,
+          "appearance_count": 1,
+          "time_info": "21时29分"
+        },
+        {
+          "title": "伊朗多家石化厂遭袭",
+          "url": "https://wallstreetcn.com/livenews/3224924",
+          "source": "华尔街见闻-快讯",
+          "ranks": [
+            25
+          ],
+          "is_new": true,
+          "appearance_count": 1,
+          "time_info": "21时29分"
+        },
+        {
+          "title": "英媒称伊朗最高领袖未在袭击中身亡",
+          "url": "https://s.weibo.com/weibo?q=%23%E8%8B%B1%E5%AA%92%E7%A7%B0%E4%BC%8A%E6%9C%97%E6%9C%80%E9%AB%98%E9%A2%86%E8%A2%96%E6%9C%AA%E5%9C%A8%E8%A2%AD%E5%87%BB%E4%B8%AD%E8%BA%AB%E4%BA%A1%23&t=31&band_rank=26&Refer=top",
+          "source": "微博",
+          "ranks": [
+            26
+          ],
+          "is_new": true,
+          "appearance_count": 1,
+          "time_info": "21时29分"
+        },
+        {
+          "title": "伊朗及其代理人已对9个国家发动攻击",
+          "url": "https://flash.jin10.com/detail/20270102203723347800",
+          "source": "金十数据",
+          "ranks": [
+            26
+          ],
+          "is_new": true,
+          "appearance_count": 1,
+          "time_info": "21时29分"
         },
         {
           "title": "伊朗将举行地区国家外长会议",
@@ -1119,9 +1920,20 @@
           "ranks": [
             27
           ],
-          "is_new": true,
+          "is_new": false,
           "appearance_count": 1,
           "time_info": "13时51分"
+        },
+        {
+          "title": "伊朗向以色列发射新波导弹。（塔斯尼姆通讯社）",
+          "url": "https://wallstreetcn.com/livenews/3224921",
+          "source": "华尔街见闻-快讯",
+          "ranks": [
+            27
+          ],
+          "is_new": true,
+          "appearance_count": 1,
+          "time_info": "21时29分"
         },
         {
           "title": "伊朗向以色列发射超30枚弹道导弹",
@@ -1130,7 +1942,7 @@
           "ranks": [
             28
           ],
-          "is_new": true,
+          "is_new": false,
           "appearance_count": 1,
           "time_info": "13时51分"
         },
@@ -1141,7 +1953,7 @@
           "ranks": [
             28
           ],
-          "is_new": true,
+          "is_new": false,
           "appearance_count": 1,
           "time_info": "13时51分"
         },
@@ -1152,9 +1964,20 @@
           "ranks": [
             28
           ],
-          "is_new": true,
+          "is_new": false,
           "appearance_count": 1,
           "time_info": "13时51分"
+        },
+        {
+          "title": "伊朗伊斯兰革命卫队：美国为袭击炼油厂和石化设施打开了大门。",
+          "url": "https://wallstreetcn.com/livenews/3224920",
+          "source": "华尔街见闻-快讯",
+          "ranks": [
+            28
+          ],
+          "is_new": true,
+          "appearance_count": 1,
+          "time_info": "21时29分"
         },
         {
           "title": "伊朗称侵略者必将承担严重后果",
@@ -1163,7 +1986,7 @@
           "ranks": [
             29
           ],
-          "is_new": true,
+          "is_new": false,
           "appearance_count": 1,
           "time_info": "13时51分"
         },
@@ -1174,7 +1997,7 @@
           "ranks": [
             29
           ],
-          "is_new": true,
+          "is_new": false,
           "appearance_count": 1,
           "time_info": "13时51分"
         },
@@ -1185,7 +2008,7 @@
           "ranks": [
             30
           ],
-          "is_new": true,
+          "is_new": false,
           "appearance_count": 1,
           "time_info": "13时51分"
         },
@@ -1196,15 +2019,26 @@
           "ranks": [
             30
           ],
-          "is_new": true,
+          "is_new": false,
           "appearance_count": 1,
           "time_info": "13时51分"
+        },
+        {
+          "title": "法国总统马克龙：美国和以色列对伊朗军事行动加剧中东不稳定局势",
+          "url": "https://wallstreetcn.com/livenews/3224918",
+          "source": "华尔街见闻-快讯",
+          "ranks": [
+            30
+          ],
+          "is_new": true,
+          "appearance_count": 1,
+          "time_info": "21时29分"
         }
       ]
     },
     {
       "keyword_group": "特朗普",
-      "match_count": 36,
+      "match_count": 40,
       "titles": [
         {
           "title": "特朗普：美国正在撤侨",
@@ -1240,16 +2074,28 @@
           "time_info": "[01时16分 ~ 07时28分]"
         },
         {
+          "title": "美伊局势升级！特朗普下令对伊发动新一轮空袭 伊朗强硬回击",
+          "url": "https://www.cls.cn/detail/2579338",
+          "source": "财联社热门",
+          "ranks": [
+            1
+          ],
+          "is_new": false,
+          "appearance_count": 2,
+          "time_info": "[13时51分 ~ 21时29分]"
+        },
+        {
           "title": "【早报】国常会重磅部署，要深入实施就业优先战略；特朗普：尚未决定是否打击伊朗",
           "url": "https://www.cls.cn/detail/2579095",
           "source": "财联社热门",
           "ranks": [
             5,
-            8
+            8,
+            12
           ],
           "is_new": false,
-          "appearance_count": 4,
-          "time_info": "[01时16分 ~ 13时51分]"
+          "appearance_count": 5,
+          "time_info": "[01时16分 ~ 21时29分]"
         },
         {
           "title": "特朗普下令对伊朗发动大规模空袭",
@@ -1261,17 +2107,6 @@
           "is_new": false,
           "appearance_count": 1,
           "time_info": "07时28分"
-        },
-        {
-          "title": "美伊局势升级！特朗普下令对伊发动新一轮空袭 伊朗强硬回击",
-          "url": "https://www.cls.cn/detail/2579338",
-          "source": "财联社热门",
-          "ranks": [
-            1
-          ],
-          "is_new": true,
-          "appearance_count": 1,
-          "time_info": "13时51分"
         },
         {
           "title": "美国总统特朗普周五下午与沙特阿拉伯通了电话。",
@@ -1291,9 +2126,20 @@
           "ranks": [
             2
           ],
-          "is_new": true,
+          "is_new": false,
           "appearance_count": 1,
           "time_info": "13时51分"
+        },
+        {
+          "title": "美以再袭伊朗内幕：特朗普押注“最后一击”谋求撤军，暂避能源设施防海湾遭报复",
+          "url": "https://wallstreetcn.com/articles/3789430",
+          "source": "华尔街见闻",
+          "ranks": [
+            3
+          ],
+          "is_new": true,
+          "appearance_count": 1,
+          "time_info": "21时29分"
         },
         {
           "title": "美国欧洲司令部发言人：应美国总统特朗普要求，各方商定的三次节日停火中的第二次——俄乌新年停火——已于今晚结束。",
@@ -1313,9 +2159,20 @@
           "ranks": [
             4
           ],
-          "is_new": true,
+          "is_new": false,
           "appearance_count": 1,
           "time_info": "13时51分"
+        },
+        {
+          "title": "特朗普政府传话伊朗“不要报复”，但报复已开始",
+          "url": "https://news.ifeng.com/c/8zMVKMF3CJL",
+          "source": "凤凰网",
+          "ranks": [
+            4
+          ],
+          "is_new": true,
+          "appearance_count": 1,
+          "time_info": "21时29分"
         },
         {
           "title": "特朗普称伊朗最高领袖大概率已死",
@@ -1324,7 +2181,7 @@
           "ranks": [
             4
           ],
-          "is_new": true,
+          "is_new": false,
           "appearance_count": 1,
           "time_info": "13时51分"
         },
@@ -1335,9 +2192,34 @@
           "ranks": [
             4
           ],
-          "is_new": true,
+          "is_new": false,
           "appearance_count": 1,
           "time_info": "13时51分"
+        },
+        {
+          "title": "特朗普禁止中国汽车进入美国市场",
+          "url": "https://tieba.baidu.com/hottopic/browse/hottopic?topic_id=28389891&amp;topic_name=%E7%89%B9%E6%9C%97%E6%99%AE%E7%A6%81%E6%AD%A2%E4%B8%AD%E5%9B%BD%E6%B1%BD%E8%BD%A6%E8%BF%9B%E5%85%A5%E7%BE%8E%E5%9B%BD%E5%B8%82%E5%9C%BA",
+          "source": "贴吧",
+          "ranks": [
+            15,
+            19,
+            18
+          ],
+          "is_new": false,
+          "appearance_count": 5,
+          "time_info": "[01时16分 ~ 21时29分]"
+        },
+        {
+          "title": "特朗普证实对伊朗发动新一轮军事打击",
+          "url": "https://m.thepaper.cn/newsDetail_forward_34837368",
+          "source": "澎湃新闻",
+          "ranks": [
+            9,
+            3
+          ],
+          "is_new": false,
+          "appearance_count": 2,
+          "time_info": "[13时51分 ~ 21时29分]"
         },
         {
           "title": "特朗普下令对伊朗发动大规模空袭",
@@ -1362,18 +2244,6 @@
           "is_new": false,
           "appearance_count": 2,
           "time_info": "[01时17分 ~ 07时28分]"
-        },
-        {
-          "title": "特朗普禁止中国汽车进入美国市场",
-          "url": "https://tieba.baidu.com/hottopic/browse/hottopic?topic_id=28389891&amp;topic_name=%E7%89%B9%E6%9C%97%E6%99%AE%E7%A6%81%E6%AD%A2%E4%B8%AD%E5%9B%BD%E6%B1%BD%E8%BD%A6%E8%BF%9B%E5%85%A5%E7%BE%8E%E5%9B%BD%E5%B8%82%E5%9C%BA",
-          "source": "贴吧",
-          "ranks": [
-            15,
-            19
-          ],
-          "is_new": false,
-          "appearance_count": 4,
-          "time_info": "[01时16分 ~ 13时51分]"
         },
         {
           "title": "美国弗吉尼亚州因网络攻击宣布进入紧急状态 特朗普称尚未决定是否再袭伊朗 | 环球市场",
@@ -1416,7 +2286,7 @@
           "ranks": [
             6
           ],
-          "is_new": true,
+          "is_new": false,
           "appearance_count": 1,
           "time_info": "13时51分"
         },
@@ -1427,9 +2297,20 @@
           "ranks": [
             6
           ],
-          "is_new": true,
+          "is_new": false,
           "appearance_count": 1,
           "time_info": "13时51分"
+        },
+        {
+          "title": "美国众议员称将于 1 月 3 日提交针对特朗普的弹劾条款，特朗普被弹劾的可能性有多大？",
+          "url": "https://www.zhihu.com/question/2122613819860185641",
+          "source": "知乎",
+          "ranks": [
+            8
+          ],
+          "is_new": true,
+          "appearance_count": 1,
+          "time_info": "21时29分"
         },
         {
           "title": "特朗普高级顾问库什纳：2027年仍有大量工作要做，以巩固这一进展，使其成为持久成果，并共同建设一个未来，让以色列和巴勒斯坦儿童都能在没有恐惧的环境中成长，并拥有充分实现自身潜力的机会。",
@@ -1441,17 +2322,6 @@
           "is_new": false,
           "appearance_count": 1,
           "time_info": "01时17分"
-        },
-        {
-          "title": "特朗普证实对伊朗发动新一轮军事打击",
-          "url": "https://m.thepaper.cn/newsDetail_forward_34837368",
-          "source": "澎湃新闻",
-          "ranks": [
-            9
-          ],
-          "is_new": true,
-          "appearance_count": 1,
-          "time_info": "13时51分"
         },
         {
           "title": "特朗普高级顾问库什纳：25年多来，首次出现加沙全年没有一枚火箭弹越境进入以色列的情况。这是经历多年苦难后取得的一项令人鼓舞的阶段性成果。",
@@ -1509,13 +2379,24 @@
           "time_info": "07时28分"
         },
         {
+          "title": "“特朗普跛脚前疯狂”",
+          "url": "https://www.baidu.com/s?wd=%E2%80%9C%E7%89%B9%E6%9C%97%E6%99%AE%E8%B7%9B%E8%84%9A%E5%89%8D%E7%96%AF%E7%8B%82%E2%80%9D",
+          "source": "百度热搜",
+          "ranks": [
+            19
+          ],
+          "is_new": true,
+          "appearance_count": 1,
+          "time_info": "21时29分"
+        },
+        {
           "title": "美使馆发安全警报，特朗普称美国正从古巴撤侨",
           "url": "https://m.thepaper.cn/newsDetail_forward_34834664",
           "source": "澎湃新闻",
           "ranks": [
             20
           ],
-          "is_new": true,
+          "is_new": false,
           "appearance_count": 1,
           "time_info": "13时51分"
         },
@@ -1581,7 +2462,7 @@
           "ranks": [
             25
           ],
-          "is_new": true,
+          "is_new": false,
           "appearance_count": 1,
           "time_info": "13时51分"
         },
@@ -1603,7 +2484,7 @@
           "ranks": [
             26
           ],
-          "is_new": true,
+          "is_new": false,
           "appearance_count": 1,
           "time_info": "13时51分"
         }
@@ -1611,8 +2492,20 @@
     },
     {
       "keyword_group": "chatgpt openai",
-      "match_count": 3,
+      "match_count": 4,
       "titles": [
+        {
+          "title": "纽约州AI安全新规正式生效！OpenAI、Anthropic等巨头须在72小时内报告重大事故",
+          "url": "https://www.cls.cn/detail/2579291",
+          "source": "财联社热门",
+          "ranks": [
+            9,
+            6
+          ],
+          "is_new": false,
+          "appearance_count": 2,
+          "time_info": "[13时51分 ~ 21时29分]"
+        },
         {
           "title": "鉴于 ChatGPT 频繁重置，这是否意味着算力成本已大幅降低？",
           "url": "https://www.zhihu.com/question/2120575641338880747",
@@ -1636,15 +2529,15 @@
           "time_info": "[01时16分 ~ 01时17分]"
         },
         {
-          "title": "纽约州AI安全新规正式生效！OpenAI、Anthropic等巨头须在72小时内报告重大事故",
-          "url": "https://www.cls.cn/detail/2579291",
-          "source": "财联社热门",
+          "title": "被曝打包上传用户隐私数据，OpenAI回应：系程序错误，已存储但未使用，正分批删除",
+          "url": "https://m.thepaper.cn/newsDetail_forward_34837581",
+          "source": "澎湃新闻",
           "ranks": [
-            9
+            18
           ],
           "is_new": true,
           "appearance_count": 1,
-          "time_info": "13时51分"
+          "time_info": "21时29分"
         }
       ]
     },
@@ -1659,7 +2552,7 @@
           "ranks": [
             6
           ],
-          "is_new": true,
+          "is_new": false,
           "appearance_count": 1,
           "time_info": "13时51分"
         },
@@ -1670,7 +2563,7 @@
           "ranks": [
             26
           ],
-          "is_new": true,
+          "is_new": false,
           "appearance_count": 1,
           "time_info": "13时51分"
         }
